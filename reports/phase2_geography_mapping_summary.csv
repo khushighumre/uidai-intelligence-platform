@@ -1,0 +1,715 @@
+category,entity_type,canonical_state,raw_value,canonical_value,mapping_type,rows_mapped
+biometric,state,Andaman And Nicobar Islands,Andaman & Nicobar Islands,Andaman And Nicobar Islands,punctuation_variant,502
+biometric,state,Andaman And Nicobar Islands,Andaman and Nicobar Islands,Andaman And Nicobar Islands,canonical,1190
+biometric,state,Chhattisgarh,Chhatisgarh,Chhattisgarh,spelling_variant,5
+biometric,state,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,92
+biometric,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut,310
+biometric,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli and Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,canonical,214
+biometric,state,Dadra And Nagar Haveli And Daman And Diu,Daman & Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,252
+biometric,state,Dadra And Nagar Haveli And Daman And Diu,Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut,394
+biometric,state,Jammu And Kashmir,Jammu & Kashmir,Jammu And Kashmir,punctuation_variant,346
+biometric,state,Jammu And Kashmir,Jammu and Kashmir,Jammu And Kashmir,canonical,18597
+biometric,state,Odisha,ODISHA,Odisha,canonical,25
+biometric,state,Odisha,Orissa,Odisha,historical_name,12767
+biometric,state,Puducherry,Pondicherry,Puducherry,historical_name,2240
+biometric,state,Tamil Nadu,Tamilnadu,Tamil Nadu,spacing_variant,1
+biometric,state,Uttarakhand,Uttaranchal,Uttarakhand,historical_name,2
+biometric,state,West Bengal,WEST BENGAL,West Bengal,canonical,31
+biometric,state,West Bengal,WESTBENGAL,West Bengal,spacing_variant,11
+biometric,state,West Bengal,West  Bengal,West Bengal,canonical,23
+biometric,state,West Bengal,West Bangal,West Bengal,spelling_variant,47
+biometric,state,West Bengal,West bengal,West Bengal,canonical,17
+biometric,state,West Bengal,Westbengal,West Bengal,spacing_variant,18
+biometric,state,Andhra Pradesh,andhra pradesh,Andhra Pradesh,canonical,30
+biometric,state,Odisha,odisha,Odisha,canonical,15
+biometric,state,West Bengal,west Bengal,West Bengal,canonical,1
+biometric,district,Andaman And Nicobar Islands,Nicobars,Nicobar,spelling_variant,2
+biometric,district,Andhra Pradesh,Ananthapur,Anantapur,spelling_variant,5266
+biometric,district,Andhra Pradesh,Ananthapuramu,Anantapur,official_variant,5455
+biometric,district,Andhra Pradesh,Cuddapah,Y.S.R. Kadapa,historical_name,5655
+biometric,district,Andhra Pradesh,K.V.Rangareddy,Rangareddy,prefix_punctuation_variant,493
+biometric,district,Andhra Pradesh,K.v. Rangareddy,Rangareddy,prefix_punctuation_variant,262
+biometric,district,Andhra Pradesh,Karim Nagar,Karimnagar,spacing_variant,605
+biometric,district,Andhra Pradesh,Mahabub Nagar,Mahabubnagar,spacing_variant,2787
+biometric,district,Andhra Pradesh,Mahbubnagar,Mahabubnagar,spelling_variant,2423
+biometric,district,Andhra Pradesh,Nellore,Sri Potti Sriramulu Nellore,short_name,5614
+biometric,district,Andhra Pradesh,Rangareddi,Rangareddy,spelling_variant,3647
+biometric,district,Andhra Pradesh,Y. S. R,Y.S.R. Kadapa,abbreviation_variant,1582
+biometric,district,Andhra Pradesh,chittoor,Chittoor,case_variant,22
+biometric,district,Andhra Pradesh,rangareddi,Rangareddy,case_and_spelling_variant,8
+biometric,district,Assam,Marigaon,Morigaon,spelling_variant,985
+biometric,district,Assam,North Cachar Hills,Dima Hasao,historical_name,391
+biometric,district,Assam,Sibsagar,Sivasagar,spelling_variant,1505
+biometric,district,Assam,Tamulpur District,Tamulpur,suffix_variant,56
+biometric,district,Bihar,Aurangabad(BH),Aurangabad,disambiguation_suffix,9
+biometric,district,Bihar,Aurangabad(bh),Aurangabad,disambiguation_suffix_case,148
+biometric,district,Bihar,Bhabua,Kaimur (Bhabua),short_name,29
+biometric,district,Bihar,Monghyr,Munger,historical_name,76
+biometric,district,Bihar,Pashchim Champaran,West Champaran,transliteration_variant,168
+biometric,district,Bihar,Purba Champaran,East Champaran,transliteration_variant,202
+biometric,district,Bihar,Purnea,Purnia,spelling_variant,377
+biometric,district,Bihar,Samstipur,Samastipur,spelling_variant,155
+biometric,district,Bihar,Sheikpura,Sheikhpura,spelling_variant,77
+biometric,district,Chhattisgarh,Dakshin Bastar Dantewada,Dantewada,official_prefix_variant,594
+biometric,district,Chhattisgarh,Gaurela-pendra-marwahi,Gaurela-Pendra-Marwahi,case_variant,187
+biometric,district,Chhattisgarh,Janjgir - Champa,Janjgir-Champa,punctuation_spacing_variant,87
+biometric,district,Chhattisgarh,Janjgir Champa,Janjgir-Champa,spacing_variant,154
+biometric,district,Chhattisgarh,Janjgir-champa,Janjgir-Champa,case_variant,1560
+biometric,district,Chhattisgarh,Kabeerdham,Kabirdham,spelling_variant,280
+biometric,district,Chhattisgarh,Kawardha,Kabirdham,historical_name,326
+biometric,district,Chhattisgarh,ManendragarhChirmiriBharatpur,Manendragarh-Chirmiri-Bharatpur,concatenated_variant,3
+biometric,district,Chhattisgarh,Manendragarh–Chirmiri–Bharatpur,Manendragarh-Chirmiri-Bharatpur,unicode_dash_variant,150
+biometric,district,Chhattisgarh,Mohalla-Manpur-Ambagarh Chowki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,49
+biometric,district,Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,235
+biometric,district,Chhattisgarh,Uttar Bastar Kanker,Kanker,official_prefix_variant,1053
+biometric,district,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra and Nagar Haveli,punctuation_variant,92
+biometric,district,Delhi,North East,North East Delhi,short_name,246
+biometric,district,Gujarat,Ahmadabad,Ahmedabad,spelling_variant,2283
+biometric,district,Gujarat,Banas Kantha,Banaskantha,spacing_variant,211
+biometric,district,Gujarat,Dohad,Dahod,spelling_variant,811
+biometric,district,Gujarat,Panch Mahals,Panchmahals,spacing_variant,188
+biometric,district,Gujarat,Sabar Kantha,Sabarkantha,spacing_variant,296
+biometric,district,Gujarat,Surendra Nagar,Surendranagar,spacing_variant,2352
+biometric,district,Gujarat,The Dangs,Dang,article_plural_variant,366
+biometric,district,Haryana,Gurgaon,Gurugram,historical_name,1954
+biometric,district,Haryana,Mewat,Nuh,historical_name,486
+biometric,district,Haryana,Yamuna Nagar,Yamunanagar,spacing_variant,1079
+biometric,district,Himachal Pradesh,Lahul & Spiti,Lahaul and Spiti,spelling_punctuation_variant,264
+biometric,district,Himachal Pradesh,Lahul and Spiti,Lahaul and Spiti,spelling_variant,274
+biometric,district,Jammu And Kashmir,Badgam,Budgam,spelling_variant,573
+biometric,district,Jammu And Kashmir,Bandipore,Bandipora,spelling_variant,384
+biometric,district,Jammu And Kashmir,Bandipur,Bandipora,spelling_variant,1
+biometric,district,Jammu And Kashmir,Baramula,Baramulla,spelling_variant,1239
+biometric,district,Jammu And Kashmir,Leh (ladakh),Leh,parenthetical_variant,8
+biometric,district,Jammu And Kashmir,Punch,Poonch,spelling_variant,342
+biometric,district,Jammu And Kashmir,Rajauri,Rajouri,spelling_variant,12
+biometric,district,Jammu And Kashmir,Shupiyan,Shopian,spelling_variant,87
+biometric,district,Jammu And Kashmir,udhampur,Udhampur,case_variant,1
+biometric,district,Jharkhand,Bokaro *,Bokaro,asterisk_marker,3
+biometric,district,Jharkhand,Garhwa *,Garhwa,asterisk_marker,225
+biometric,district,Jharkhand,Hazaribag,Hazaribagh,spelling_variant,551
+biometric,district,Jharkhand,Kodarma,Koderma,spelling_variant,282
+biometric,district,Jharkhand,Pakaur,Pakur,spelling_variant,169
+biometric,district,Jharkhand,Palamau,Palamu,spelling_variant,192
+biometric,district,Jharkhand,Pashchimi Singhbhum,West Singhbhum,transliteration_variant,367
+biometric,district,Jharkhand,Purbi Singhbhum,East Singhbhum,transliteration_variant,1226
+biometric,district,Jharkhand,Sahebganj,Sahibganj,spelling_variant,913
+biometric,district,Jharkhand,Seraikela-kharsawan,Seraikela-Kharsawan,case_variant,818
+biometric,district,Karnataka,Bagalkot *,Bagalkot,asterisk_marker,498
+biometric,district,Karnataka,Bangalore,Bengaluru,historical_name,7864
+biometric,district,Karnataka,Bangalore Rural,Bengaluru Rural,historical_name,1171
+biometric,district,Karnataka,Belgaum,Belagavi,historical_name,7268
+biometric,district,Karnataka,Bellary,Ballari,historical_name,3046
+biometric,district,Karnataka,Bijapur,Vijayapura,historical_name,3133
+biometric,district,Karnataka,Bijapur(KAR),Vijayapura,disambiguation_suffix,12
+biometric,district,Karnataka,Chamarajanagar *,Chamarajanagar,asterisk_marker,58
+biometric,district,Karnataka,Chamrajanagar,Chamarajanagar,spelling_variant,1467
+biometric,district,Karnataka,Chamrajnagar,Chamarajanagar,spelling_variant,752
+biometric,district,Karnataka,Chickmagalur,Chikkamagaluru,historical_name,2417
+biometric,district,Karnataka,Chikmagalur,Chikkamagaluru,historical_name,372
+biometric,district,Karnataka,Davangere,Davanagere,spelling_variant,3032
+biometric,district,Karnataka,Gadag *,Gadag,asterisk_marker,327
+biometric,district,Karnataka,Gulbarga,Kalaburagi,historical_name,2949
+biometric,district,Karnataka,Hasan,Hassan,spelling_variant,2218
+biometric,district,Karnataka,Haveri *,Haveri,asterisk_marker,327
+biometric,district,Karnataka,Mysore,Mysuru,historical_name,4187
+biometric,district,Karnataka,Ramanagar,Ramanagara,spelling_variant,1304
+biometric,district,Karnataka,Shimoga,Shivamogga,historical_name,2862
+biometric,district,Karnataka,Tumkur,Tumakuru,historical_name,4148
+biometric,district,Karnataka,Udupi *,Udupi,asterisk_marker,3
+biometric,district,Karnataka,yadgir,Yadgir,case_variant,778
+biometric,district,Kerala,Kasargod,Kasaragod,spelling_variant,821
+biometric,district,Madhya Pradesh,Ashok Nagar,Ashoknagar,spacing_variant,568
+biometric,district,Madhya Pradesh,East Nimar,Khandwa,historical_name,1196
+biometric,district,Madhya Pradesh,Harda *,Harda,asterisk_marker,387
+biometric,district,Madhya Pradesh,Hoshangabad,Narmadapuram,historical_name,1160
+biometric,district,Madhya Pradesh,Narsimhapur,Narsinghpur,spelling_variant,901
+biometric,district,Madhya Pradesh,West Nimar,Khargone,historical_name,935
+biometric,district,Maharashtra,Ahmadnagar,Ahilyanagar,historical_name,7000
+biometric,district,Maharashtra,Ahmed Nagar,Ahilyanagar,historical_name_spacing,1363
+biometric,district,Maharashtra,Aurangabad,Chhatrapati Sambhajinagar,historical_name,3229
+biometric,district,Maharashtra,Bid,Beed,spelling_variant,1026
+biometric,district,Maharashtra,Buldana,Buldhana,spelling_variant,1800
+biometric,district,Maharashtra,Chatrapati Sambhaji Nagar,Chhatrapati Sambhajinagar,spelling_and_spacing_variant,86
+biometric,district,Maharashtra,Gondia,Gondiya,spelling_variant,327
+biometric,district,Maharashtra,Gondiya *,Gondiya,asterisk_marker,482
+biometric,district,Maharashtra,Hingoli *,Hingoli,asterisk_marker,7
+biometric,district,Maharashtra,Mumbai( Sub Urban ),Mumbai Suburban,punctuation_spacing_variant,1694
+biometric,district,Maharashtra,Nandurbar *,Nandurbar,asterisk_marker,469
+biometric,district,Maharashtra,Osmanabad,Dharashiv,historical_name,2001
+biometric,district,Maharashtra,Raigarh,Raigad,spelling_variant,4467
+biometric,district,Maharashtra,Raigarh(MH),Raigad,disambiguation_suffix,261
+biometric,district,Maharashtra,Washim *,Washim,asterisk_marker,355
+biometric,district,Mizoram,Mammit,Mamit,spelling_variant,172
+biometric,district,Odisha,ANGUL,Angul,case_variant,4
+biometric,district,Odisha,ANUGUL,Angul,case_and_spelling_variant,44
+biometric,district,Odisha,Anugal,Angul,spelling_variant,4
+biometric,district,Odisha,Anugul,Angul,spelling_variant,753
+biometric,district,Odisha,Anugul  *,Angul,asterisk_marker,1
+biometric,district,Odisha,BALANGIR,Balangir,case_variant,1
+biometric,district,Odisha,Baleswar,Baleshwar,spelling_variant,3759
+biometric,district,Odisha,Baudh,Boudh,spelling_variant,333
+biometric,district,Odisha,Debagarh,Deogarh,spelling_variant,441
+biometric,district,Odisha,JAJPUR,Jajpur,case_variant,2614
+biometric,district,Odisha,Jajapur,Jajpur,spelling_variant,3260
+biometric,district,Odisha,Khorda,Khordha,spelling_variant,4274
+biometric,district,Odisha,Khordha  *,Khordha,asterisk_marker,1
+biometric,district,Odisha,NAYAGARH,Nayagarh,case_variant,7
+biometric,district,Odisha,NUAPADA,Nuapada,case_variant,118
+biometric,district,Odisha,Nabarangapur,Nabarangpur,spelling_variant,1144
+biometric,district,Odisha,Sonapur,Subarnapur,historical_name,732
+biometric,district,Odisha,Sundergarh,Sundargarh,spelling_variant,3989
+biometric,district,Odisha,jajpur,Jajpur,case_variant,78
+biometric,district,Puducherry,Pondicherry,Puducherry,historical_name,1709
+biometric,district,Punjab,Ferozepur,Firozpur,spelling_variant,1258
+biometric,district,Punjab,Muktsar,Sri Muktsar Sahib,short_name,642
+biometric,district,Punjab,Nawanshahr,Shaheed Bhagat Singh Nagar,historical_name,1394
+biometric,district,Punjab,S.A.S Nagar(Mohali),SAS Nagar (Mohali),punctuation_spacing_variant,788
+biometric,district,Rajasthan,Chittaurgarh,Chittorgarh,spelling_variant,543
+biometric,district,Rajasthan,Dhaulpur,Dholpur,spelling_variant,120
+biometric,district,Rajasthan,Jalor,Jalore,spelling_variant,1594
+biometric,district,Rajasthan,Jhunjhunun,Jhunjhunu,spelling_variant,3554
+biometric,district,Sikkim,East,East Sikkim,short_name,571
+biometric,district,Sikkim,North,North Sikkim,short_name,98
+biometric,district,Sikkim,South,South Sikkim,short_name,318
+biometric,district,Sikkim,West,West Sikkim,short_name,183
+biometric,district,Tamil Nadu,Kanchipuram,Kancheepuram,spelling_variant,8
+biometric,district,Tamil Nadu,Kanyakumari,Kanniyakumari,spelling_variant,3879
+biometric,district,Tamil Nadu,Thiruvallur,Tiruvallur,spelling_variant,964
+biometric,district,Tamil Nadu,Tirupathur,Tirupattur,spelling_variant,36
+biometric,district,Tamil Nadu,Tiruvarur,Thiruvarur,spelling_variant,3
+biometric,district,Tamil Nadu,Tuticorin,Thoothukkudi,historical_name,5
+biometric,district,Tamil Nadu,Villupuram,Viluppuram,spelling_variant,6364
+biometric,district,Telangana,Jangoan,Jangaon,spelling_variant,1040
+biometric,district,Telangana,K.v. Rangareddy,Rangareddy,prefix_variant,6800
+biometric,district,Telangana,Medchal-malkajgiri,Medchal-Malkajgiri,case_variant,1798
+biometric,district,Telangana,Medchal?malkajgiri,Medchal-Malkajgiri,encoding_corruption,16
+biometric,district,Telangana,Medchal−malkajgiri,Medchal-Malkajgiri,unicode_dash_variant,845
+biometric,district,Telangana,Warangal (urban),Warangal Urban,punctuation_case_variant,10
+biometric,district,Telangana,Yadadri.,Yadadri Bhuvanagiri,abbreviation_punctuation,1022
+biometric,district,Tripura,Dhalai  *,Dhalai,asterisk_marker,93
+biometric,district,Uttar Pradesh,Allahabad,Prayagraj,historical_name,3319
+biometric,district,Uttar Pradesh,Auraiya *,Auraiya,asterisk_marker,1
+biometric,district,Uttar Pradesh,Bagpat,Baghpat,spelling_variant,6
+biometric,district,Uttar Pradesh,Bara Banki,Barabanki,spacing_variant,2869
+biometric,district,Uttar Pradesh,Bulandshahar,Bulandshahr,spelling_variant,149
+biometric,district,Uttar Pradesh,Chandauli *,Chandauli,asterisk_marker,1
+biometric,district,Uttar Pradesh,Faizabad,Ayodhya,historical_name,2941
+biometric,district,Uttar Pradesh,Gautam Buddha Nagar *,Gautam Buddha Nagar,asterisk_marker,1
+biometric,district,Uttar Pradesh,Jyotiba Phule Nagar,Amroha,historical_name,119
+biometric,district,Uttar Pradesh,Kushinagar *,Kushinagar,asterisk_marker,31
+biometric,district,Uttar Pradesh,Mahoba *,Mahoba,asterisk_marker,1
+biometric,district,Uttar Pradesh,Mahrajganj,Maharajganj,spelling_variant,20
+biometric,district,Uttar Pradesh,Rae Bareli,Raebareli,spacing_variant,3390
+biometric,district,Uttar Pradesh,Sant Ravidas Nagar,Bhadohi,historical_name,1106
+biometric,district,Uttar Pradesh,Sant Ravidas Nagar Bhadohi,Bhadohi,historical_name,86
+biometric,district,Uttar Pradesh,Shrawasti,Shravasti,spelling_variant,1013
+biometric,district,Uttarakhand,Garhwal,Pauri Garhwal,short_name,140
+biometric,district,Uttarakhand,Hardwar,Haridwar,spelling_variant,419
+biometric,district,West Bengal,Bardhaman,Barddhaman,spelling_variant,3333
+biometric,district,West Bengal,Burdwan,Barddhaman,historical_name,4
+biometric,district,West Bengal,Darjiling,Darjeeling,spelling_variant,524
+biometric,district,West Bengal,East Midnapore,Purba Medinipur,english_translation_variant,3411
+biometric,district,West Bengal,East Midnapur,Purba Medinipur,english_translation_variant,9
+biometric,district,West Bengal,East midnapore,Purba Medinipur,case_english_variant,5
+biometric,district,West Bengal,HOOGHLY,Hooghly,case_variant,29
+biometric,district,West Bengal,HOWRAH,Howrah,case_variant,25
+biometric,district,West Bengal,Haora,Howrah,official_transliteration,2756
+biometric,district,West Bengal,Hawrah,Howrah,spelling_variant,10
+biometric,district,West Bengal,Hooghiy,Hooghly,ocr_typo,7
+biometric,district,West Bengal,Hugli,Hooghly,official_transliteration,357
+biometric,district,West Bengal,KOLKATA,Kolkata,case_variant,2
+biometric,district,West Bengal,Koch Bihar,Cooch Behar,official_transliteration,1889
+biometric,district,West Bengal,MALDA,Malda,case_variant,26
+biometric,district,West Bengal,Maldah,Malda,spelling_variant,1463
+biometric,district,West Bengal,NADIA,Nadia,case_variant,3
+biometric,district,West Bengal,North Dinajpur,Uttar Dinajpur,english_translation_variant,444
+biometric,district,West Bengal,North Twenty Four Parganas,North 24 Parganas,number_word_variant,2697
+biometric,district,West Bengal,Puruliya,Purulia,spelling_variant,2803
+biometric,district,West Bengal,South 24 Pargana,South 24 Parganas,singular_variant,3
+biometric,district,West Bengal,South 24 pargana,South 24 Parganas,case_singular_variant,1
+biometric,district,West Bengal,South 24 parganas,South 24 Parganas,case_variant,4
+biometric,district,West Bengal,South Dinajpur,Dakshin Dinajpur,english_translation_variant,510
+biometric,district,West Bengal,South Twenty Four Parganas,South 24 Parganas,number_word_variant,2656
+biometric,district,West Bengal,West Medinipur,Paschim Medinipur,english_translation_variant,4
+biometric,district,West Bengal,West Midnapore,Paschim Medinipur,english_translation_variant,2058
+biometric,district,West Bengal,east midnapore,Purba Medinipur,case_english_variant,1
+biometric,district,West Bengal,hooghly,Hooghly,case_variant,35
+biometric,district,West Bengal,nadia,Nadia,case_variant,7
+demographic,state,Andaman And Nicobar Islands,Andaman & Nicobar Islands,Andaman And Nicobar Islands,punctuation_variant,384
+demographic,state,Andaman And Nicobar Islands,Andaman and Nicobar Islands,Andaman And Nicobar Islands,canonical,905
+demographic,state,Chhattisgarh,Chhatisgarh,Chhattisgarh,spelling_variant,2
+demographic,state,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,72
+demographic,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut,252
+demographic,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli and Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,canonical,407
+demographic,state,Dadra And Nagar Haveli And Daman And Diu,Daman & Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,200
+demographic,state,Dadra And Nagar Haveli And Daman And Diu,Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut,319
+demographic,state,Jammu And Kashmir,Jammu & Kashmir,Jammu And Kashmir,punctuation_variant,277
+demographic,state,Jammu And Kashmir,Jammu and Kashmir,Jammu And Kashmir,canonical,15738
+demographic,state,Odisha,ODISHA,Odisha,canonical,26
+demographic,state,Odisha,Orissa,Odisha,historical_name,10731
+demographic,state,Puducherry,Pondicherry,Puducherry,historical_name,1699
+demographic,state,Uttarakhand,Uttaranchal,Uttarakhand,historical_name,3
+demographic,state,West Bengal,WEST BENGAL,West Bengal,canonical,44
+demographic,state,West Bengal,WESTBENGAL,West Bengal,spacing_variant,35
+demographic,state,West Bengal,West  Bengal,West Bengal,canonical,61
+demographic,state,West Bengal,West Bangal,West Bengal,spelling_variant,96
+demographic,state,West Bengal,West Bengli,West Bengal,spelling_variant,2
+demographic,state,West Bengal,West bengal,West Bengal,canonical,30
+demographic,state,West Bengal,Westbengal,West Bengal,spacing_variant,58
+demographic,state,Andhra Pradesh,andhra pradesh,Andhra Pradesh,canonical,37
+demographic,state,Odisha,odisha,Odisha,canonical,12
+demographic,state,West Bengal,west Bengal,West Bengal,canonical,8
+demographic,district,Andaman And Nicobar Islands,Nicobars,Nicobar,spelling_variant,3
+demographic,district,Andhra Pradesh,Ananthapur,Anantapur,spelling_variant,4520
+demographic,district,Andhra Pradesh,Ananthapuramu,Anantapur,official_variant,4515
+demographic,district,Andhra Pradesh,Cuddapah,Y.S.R. Kadapa,historical_name,5031
+demographic,district,Andhra Pradesh,K.V.Rangareddy,Rangareddy,prefix_punctuation_variant,307
+demographic,district,Andhra Pradesh,K.v. Rangareddy,Rangareddy,prefix_punctuation_variant,111
+demographic,district,Andhra Pradesh,Karim Nagar,Karimnagar,spacing_variant,472
+demographic,district,Andhra Pradesh,Mahabub Nagar,Mahabubnagar,spacing_variant,2624
+demographic,district,Andhra Pradesh,Mahbubnagar,Mahabubnagar,spelling_variant,2145
+demographic,district,Andhra Pradesh,Nellore,Sri Potti Sriramulu Nellore,short_name,5114
+demographic,district,Andhra Pradesh,Rangareddi,Rangareddy,spelling_variant,3115
+demographic,district,Andhra Pradesh,Y. S. R,Y.S.R. Kadapa,abbreviation_variant,2441
+demographic,district,Andhra Pradesh,chittoor,Chittoor,case_variant,24
+demographic,district,Andhra Pradesh,rangareddi,Rangareddy,case_and_spelling_variant,13
+demographic,district,Assam,Marigaon,Morigaon,spelling_variant,989
+demographic,district,Assam,North Cachar Hills,Dima Hasao,historical_name,381
+demographic,district,Assam,Sibsagar,Sivasagar,spelling_variant,1744
+demographic,district,Assam,Tamulpur District,Tamulpur,suffix_variant,336
+demographic,district,Bihar,Aurangabad(BH),Aurangabad,disambiguation_suffix,18
+demographic,district,Bihar,Aurangabad(bh),Aurangabad,disambiguation_suffix_case,264
+demographic,district,Bihar,Bhabua,Kaimur (Bhabua),short_name,70
+demographic,district,Bihar,Monghyr,Munger,historical_name,123
+demographic,district,Bihar,Pashchim Champaran,West Champaran,transliteration_variant,321
+demographic,district,Bihar,Purba Champaran,East Champaran,transliteration_variant,425
+demographic,district,Bihar,Purnea,Purnia,spelling_variant,348
+demographic,district,Bihar,Samstipur,Samastipur,spelling_variant,282
+demographic,district,Bihar,Sheikpura,Sheikhpura,spelling_variant,74
+demographic,district,Chhattisgarh,Dakshin Bastar Dantewada,Dantewada,official_prefix_variant,486
+demographic,district,Chhattisgarh,Gaurela-pendra-marwahi,Gaurela-Pendra-Marwahi,case_variant,195
+demographic,district,Chhattisgarh,Janjgir - Champa,Janjgir-Champa,punctuation_spacing_variant,79
+demographic,district,Chhattisgarh,Janjgir Champa,Janjgir-Champa,spacing_variant,131
+demographic,district,Chhattisgarh,Janjgir-champa,Janjgir-Champa,case_variant,1379
+demographic,district,Chhattisgarh,Kabeerdham,Kabirdham,spelling_variant,257
+demographic,district,Chhattisgarh,Kawardha,Kabirdham,historical_name,290
+demographic,district,Chhattisgarh,Manendragarh–Chirmiri–Bharatpur,Manendragarh-Chirmiri-Bharatpur,unicode_dash_variant,459
+demographic,district,Chhattisgarh,Mohalla-Manpur-Ambagarh Chowki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,69
+demographic,district,Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,279
+demographic,district,Chhattisgarh,Uttar Bastar Kanker,Kanker,official_prefix_variant,858
+demographic,district,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra and Nagar Haveli,punctuation_variant,72
+demographic,district,Delhi,North East,North East Delhi,short_name,211
+demographic,district,Gujarat,Ahmadabad,Ahmedabad,spelling_variant,2110
+demographic,district,Gujarat,Banas Kantha,Banaskantha,spacing_variant,179
+demographic,district,Gujarat,Dohad,Dahod,spelling_variant,675
+demographic,district,Gujarat,Panch Mahals,Panchmahals,spacing_variant,196
+demographic,district,Gujarat,Sabar Kantha,Sabarkantha,spacing_variant,316
+demographic,district,Gujarat,Surendra Nagar,Surendranagar,spacing_variant,2062
+demographic,district,Gujarat,The Dangs,Dang,article_plural_variant,309
+demographic,district,Haryana,Gurgaon,Gurugram,historical_name,1907
+demographic,district,Haryana,Mewat,Nuh,historical_name,449
+demographic,district,Haryana,Yamuna Nagar,Yamunanagar,spacing_variant,956
+demographic,district,Himachal Pradesh,Lahul & Spiti,Lahaul and Spiti,spelling_punctuation_variant,148
+demographic,district,Himachal Pradesh,Lahul and Spiti,Lahaul and Spiti,spelling_variant,127
+demographic,district,Jammu And Kashmir,Badgam,Budgam,spelling_variant,529
+demographic,district,Jammu And Kashmir,Bandipore,Bandipora,spelling_variant,317
+demographic,district,Jammu And Kashmir,Bandipur,Bandipora,spelling_variant,1
+demographic,district,Jammu And Kashmir,Baramula,Baramulla,spelling_variant,1113
+demographic,district,Jammu And Kashmir,Leh (ladakh),Leh,parenthetical_variant,6
+demographic,district,Jammu And Kashmir,Punch,Poonch,spelling_variant,285
+demographic,district,Jammu And Kashmir,Rajauri,Rajouri,spelling_variant,12
+demographic,district,Jammu And Kashmir,Shupiyan,Shopian,spelling_variant,74
+demographic,district,Jharkhand,Garhwa *,Garhwa,asterisk_marker,192
+demographic,district,Jharkhand,Hazaribag,Hazaribagh,spelling_variant,619
+demographic,district,Jharkhand,Kodarma,Koderma,spelling_variant,279
+demographic,district,Jharkhand,Pakaur,Pakur,spelling_variant,183
+demographic,district,Jharkhand,Palamau,Palamu,spelling_variant,235
+demographic,district,Jharkhand,Pashchimi Singhbhum,West Singhbhum,transliteration_variant,316
+demographic,district,Jharkhand,Purbi Singhbhum,East Singhbhum,transliteration_variant,957
+demographic,district,Jharkhand,Sahebganj,Sahibganj,spelling_variant,831
+demographic,district,Jharkhand,Seraikela-kharsawan,Seraikela-Kharsawan,case_variant,731
+demographic,district,Karnataka,Bagalkot *,Bagalkot,asterisk_marker,416
+demographic,district,Karnataka,Bangalore,Bengaluru,historical_name,6341
+demographic,district,Karnataka,Bangalore Rural,Bengaluru Rural,historical_name,1134
+demographic,district,Karnataka,Belgaum,Belagavi,historical_name,6346
+demographic,district,Karnataka,Bellary,Ballari,historical_name,2570
+demographic,district,Karnataka,Bijapur,Vijayapura,historical_name,2827
+demographic,district,Karnataka,Bijapur(KAR),Vijayapura,disambiguation_suffix,1
+demographic,district,Karnataka,Chamarajanagar *,Chamarajanagar,asterisk_marker,43
+demographic,district,Karnataka,Chamrajanagar,Chamarajanagar,spelling_variant,1278
+demographic,district,Karnataka,Chamrajnagar,Chamarajanagar,spelling_variant,664
+demographic,district,Karnataka,Chickmagalur,Chikkamagaluru,historical_name,2105
+demographic,district,Karnataka,Chikmagalur,Chikkamagaluru,historical_name,317
+demographic,district,Karnataka,Davangere,Davanagere,spelling_variant,2506
+demographic,district,Karnataka,Gadag *,Gadag,asterisk_marker,293
+demographic,district,Karnataka,Gulbarga,Kalaburagi,historical_name,2480
+demographic,district,Karnataka,Hasan,Hassan,spelling_variant,2385
+demographic,district,Karnataka,Haveri *,Haveri,asterisk_marker,283
+demographic,district,Karnataka,Mysore,Mysuru,historical_name,3379
+demographic,district,Karnataka,Ramanagar,Ramanagara,spelling_variant,1141
+demographic,district,Karnataka,Shimoga,Shivamogga,historical_name,2668
+demographic,district,Karnataka,Tumkur,Tumakuru,historical_name,3473
+demographic,district,Karnataka,Udupi *,Udupi,asterisk_marker,1
+demographic,district,Karnataka,yadgir,Yadgir,case_variant,681
+demographic,district,Kerala,Kasargod,Kasaragod,spelling_variant,765
+demographic,district,Madhya Pradesh,Ashok Nagar,Ashoknagar,spacing_variant,518
+demographic,district,Madhya Pradesh,East Nimar,Khandwa,historical_name,974
+demographic,district,Madhya Pradesh,Harda *,Harda,asterisk_marker,287
+demographic,district,Madhya Pradesh,Hoshangabad,Narmadapuram,historical_name,872
+demographic,district,Madhya Pradesh,Narsimhapur,Narsinghpur,spelling_variant,767
+demographic,district,Madhya Pradesh,West Nimar,Khargone,historical_name,625
+demographic,district,Maharashtra,Ahmadnagar,Ahilyanagar,historical_name,5980
+demographic,district,Maharashtra,Ahmed Nagar,Ahilyanagar,historical_name_spacing,1278
+demographic,district,Maharashtra,Aurangabad,Chhatrapati Sambhajinagar,historical_name,2718
+demographic,district,Maharashtra,Bid,Beed,spelling_variant,932
+demographic,district,Maharashtra,Buldana,Buldhana,spelling_variant,1458
+demographic,district,Maharashtra,Chatrapati Sambhaji Nagar,Chhatrapati Sambhajinagar,spelling_and_spacing_variant,121
+demographic,district,Maharashtra,Dist : Thane,Thane,prefix_marker,1
+demographic,district,Maharashtra,Gondia,Gondiya,spelling_variant,278
+demographic,district,Maharashtra,Gondiya *,Gondiya,asterisk_marker,441
+demographic,district,Maharashtra,Hingoli *,Hingoli,asterisk_marker,2
+demographic,district,Maharashtra,Mumbai( Sub Urban ),Mumbai Suburban,punctuation_spacing_variant,1302
+demographic,district,Maharashtra,Nandurbar *,Nandurbar,asterisk_marker,240
+demographic,district,Maharashtra,Osmanabad,Dharashiv,historical_name,1722
+demographic,district,Maharashtra,Raigarh,Raigad,spelling_variant,3727
+demographic,district,Maharashtra,Raigarh(MH),Raigad,disambiguation_suffix,264
+demographic,district,Maharashtra,Washim *,Washim,asterisk_marker,246
+demographic,district,Mizoram,Mammit,Mamit,spelling_variant,179
+demographic,district,Odisha,ANGUL,Angul,case_variant,8
+demographic,district,Odisha,ANUGUL,Angul,case_and_spelling_variant,47
+demographic,district,Odisha,Anugal,Angul,spelling_variant,8
+demographic,district,Odisha,Anugul,Angul,spelling_variant,685
+demographic,district,Odisha,Baleswar,Baleshwar,spelling_variant,3229
+demographic,district,Odisha,Baudh,Boudh,spelling_variant,288
+demographic,district,Odisha,Bhadrak(R),Bhadrak,suffix_variant,1
+demographic,district,Odisha,Debagarh,Deogarh,spelling_variant,384
+demographic,district,Odisha,JAJPUR,Jajpur,case_variant,2210
+demographic,district,Odisha,Jajapur,Jajpur,spelling_variant,2778
+demographic,district,Odisha,Jajapur  *,Jajpur,asterisk_marker,3
+demographic,district,Odisha,Khorda,Khordha,spelling_variant,3642
+demographic,district,Odisha,NUAPADA,Nuapada,case_variant,119
+demographic,district,Odisha,Nabarangapur,Nabarangpur,spelling_variant,1013
+demographic,district,Odisha,Sonapur,Subarnapur,historical_name,628
+demographic,district,Odisha,Sundergarh,Sundargarh,spelling_variant,3372
+demographic,district,Odisha,jajpur,Jajpur,case_variant,77
+demographic,district,Puducherry,Pondicherry,Puducherry,historical_name,1328
+demographic,district,Punjab,Ferozepur,Firozpur,spelling_variant,1074
+demographic,district,Punjab,Muktsar,Sri Muktsar Sahib,short_name,504
+demographic,district,Punjab,Nawanshahr,Shaheed Bhagat Singh Nagar,historical_name,1037
+demographic,district,Punjab,S.A.S Nagar(Mohali),SAS Nagar (Mohali),punctuation_spacing_variant,749
+demographic,district,Rajasthan,Chittaurgarh,Chittorgarh,spelling_variant,572
+demographic,district,Rajasthan,Dhaulpur,Dholpur,spelling_variant,101
+demographic,district,Rajasthan,Jalor,Jalore,spelling_variant,1342
+demographic,district,Rajasthan,Jhunjhunun,Jhunjhunu,spelling_variant,3004
+demographic,district,Sikkim,East,East Sikkim,short_name,559
+demographic,district,Sikkim,North,North Sikkim,short_name,119
+demographic,district,Sikkim,South,South Sikkim,short_name,343
+demographic,district,Sikkim,West,West Sikkim,short_name,171
+demographic,district,Tamil Nadu,Kanchipuram,Kancheepuram,spelling_variant,7
+demographic,district,Tamil Nadu,Kanyakumari,Kanniyakumari,spelling_variant,3429
+demographic,district,Tamil Nadu,Thiruvallur,Tiruvallur,spelling_variant,770
+demographic,district,Tamil Nadu,Tirupathur,Tirupattur,spelling_variant,43
+demographic,district,Tamil Nadu,Tiruvarur,Thiruvarur,spelling_variant,1
+demographic,district,Tamil Nadu,Tuticorin,Thoothukkudi,historical_name,3
+demographic,district,Tamil Nadu,Villupuram,Viluppuram,spelling_variant,5206
+demographic,district,Telangana,Jangoan,Jangaon,spelling_variant,1073
+demographic,district,Telangana,K.v. Rangareddy,Rangareddy,prefix_variant,5945
+demographic,district,Telangana,Medchal-malkajgiri,Medchal-Malkajgiri,case_variant,1840
+demographic,district,Telangana,Medchal?malkajgiri,Medchal-Malkajgiri,encoding_corruption,8
+demographic,district,Telangana,Medchal−malkajgiri,Medchal-Malkajgiri,unicode_dash_variant,559
+demographic,district,Telangana,Warangal (urban),Warangal Urban,punctuation_case_variant,70
+demographic,district,Telangana,Yadadri.,Yadadri Bhuvanagiri,abbreviation_punctuation,1014
+demographic,district,Tripura,Dhalai  *,Dhalai,asterisk_marker,111
+demographic,district,Uttar Pradesh,Allahabad,Prayagraj,historical_name,2887
+demographic,district,Uttar Pradesh,Baghpat *,Baghpat,asterisk_marker,2
+demographic,district,Uttar Pradesh,Bagpat,Baghpat,spelling_variant,9
+demographic,district,Uttar Pradesh,Bara Banki,Barabanki,spacing_variant,2548
+demographic,district,Uttar Pradesh,Bulandshahar,Bulandshahr,spelling_variant,263
+demographic,district,Uttar Pradesh,Chandauli *,Chandauli,asterisk_marker,1
+demographic,district,Uttar Pradesh,Chitrakoot *,Chitrakoot,asterisk_marker,1
+demographic,district,Uttar Pradesh,Faizabad,Ayodhya,historical_name,2558
+demographic,district,Uttar Pradesh,Jyotiba Phule Nagar,Amroha,historical_name,203
+demographic,district,Uttar Pradesh,Jyotiba Phule Nagar *,Amroha,historical_name_asterisk,1
+demographic,district,Uttar Pradesh,Kushinagar *,Kushinagar,asterisk_marker,54
+demographic,district,Uttar Pradesh,Mahrajganj,Maharajganj,spelling_variant,34
+demographic,district,Uttar Pradesh,Rae Bareli,Raebareli,spacing_variant,2974
+demographic,district,Uttar Pradesh,Sant Ravidas Nagar,Bhadohi,historical_name,968
+demographic,district,Uttar Pradesh,Sant Ravidas Nagar Bhadohi,Bhadohi,historical_name,148
+demographic,district,Uttar Pradesh,Shrawasti,Shravasti,spelling_variant,915
+demographic,district,Uttarakhand,Garhwal,Pauri Garhwal,short_name,135
+demographic,district,Uttarakhand,Hardwar,Haridwar,spelling_variant,490
+demographic,district,Uttarakhand,Udham Singh Nagar *,Udham Singh Nagar,asterisk_marker,2
+demographic,district,West Bengal,Bardhaman,Barddhaman,spelling_variant,4206
+demographic,district,West Bengal,Darjiling,Darjeeling,spelling_variant,717
+demographic,district,West Bengal,East Midnapore,Purba Medinipur,english_translation_variant,3328
+demographic,district,West Bengal,East Midnapur,Purba Medinipur,english_translation_variant,12
+demographic,district,West Bengal,East midnapore,Purba Medinipur,case_english_variant,2
+demographic,district,West Bengal,HOOGHLY,Hooghly,case_variant,81
+demographic,district,West Bengal,HOWRAH,Howrah,case_variant,30
+demographic,district,West Bengal,Haora,Howrah,official_transliteration,2870
+demographic,district,West Bengal,Hawrah,Howrah,spelling_variant,19
+demographic,district,West Bengal,Hooghiy,Hooghly,ocr_typo,20
+demographic,district,West Bengal,Hugli,Hooghly,official_transliteration,612
+demographic,district,West Bengal,KOLKATA,Kolkata,case_variant,13
+demographic,district,West Bengal,Koch Bihar,Cooch Behar,official_transliteration,2307
+demographic,district,West Bengal,MALDA,Malda,case_variant,36
+demographic,district,West Bengal,Maldah,Malda,spelling_variant,1619
+demographic,district,West Bengal,NADIA,Nadia,case_variant,11
+demographic,district,West Bengal,North Dinajpur,Uttar Dinajpur,english_translation_variant,737
+demographic,district,West Bengal,North Twenty Four Parganas,North 24 Parganas,number_word_variant,3231
+demographic,district,West Bengal,Puruliya,Purulia,spelling_variant,2588
+demographic,district,West Bengal,South  Twenty Four Parganas,South 24 Parganas,number_word_spacing_variant,3
+demographic,district,West Bengal,South 24 Pargana,South 24 Parganas,singular_variant,8
+demographic,district,West Bengal,South 24 pargana,South 24 Parganas,case_singular_variant,6
+demographic,district,West Bengal,South 24 parganas,South 24 Parganas,case_variant,13
+demographic,district,West Bengal,South Dinajpur,Dakshin Dinajpur,english_translation_variant,809
+demographic,district,West Bengal,South Twenty Four Parganas,South 24 Parganas,number_word_variant,2811
+demographic,district,West Bengal,West Medinipur,Paschim Medinipur,english_translation_variant,7
+demographic,district,West Bengal,West Midnapore,Paschim Medinipur,english_translation_variant,2100
+demographic,district,West Bengal,east midnapore,Purba Medinipur,case_english_variant,1
+demographic,district,West Bengal,hooghly,Hooghly,case_variant,45
+demographic,district,West Bengal,nadia,Nadia,case_variant,9
+enrolment,state,Andaman And Nicobar Islands,Andaman & Nicobar Islands,Andaman And Nicobar Islands,punctuation_variant,100
+enrolment,state,Andaman And Nicobar Islands,Andaman and Nicobar Islands,Andaman And Nicobar Islands,canonical,283
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,24
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut,160
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,Dadra and Nagar Haveli and Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,canonical,113
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,Daman & Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,20
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,Daman and Diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut,87
+enrolment,state,Jammu And Kashmir,Jammu & Kashmir,Jammu And Kashmir,punctuation_variant,131
+enrolment,state,Jammu And Kashmir,Jammu and Kashmir,Jammu And Kashmir,canonical,11061
+enrolment,state,Odisha,ODISHA,Odisha,canonical,1
+enrolment,state,Odisha,Orissa,Odisha,historical_name,3240
+enrolment,state,Puducherry,Pondicherry,Puducherry,historical_name,807
+enrolment,state,Dadra And Nagar Haveli And Daman And Diu,The Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli And Daman And Diu,official_prefix_variant,2
+enrolment,state,West Bengal,WEST BENGAL,West Bengal,canonical,4
+enrolment,state,West Bengal,WESTBENGAL,West Bengal,spacing_variant,1
+enrolment,state,West Bengal,West  Bengal,West Bengal,canonical,15
+enrolment,state,West Bengal,West Bangal,West Bengal,spelling_variant,9
+enrolment,state,West Bengal,West bengal,West Bengal,canonical,7
+enrolment,state,West Bengal,Westbengal,West Bengal,spacing_variant,6
+enrolment,state,Andhra Pradesh,andhra pradesh,Andhra Pradesh,canonical,5
+enrolment,district,Andaman And Nicobar Islands,Nicobars,Nicobar,spelling_variant,1
+enrolment,district,Andhra Pradesh,Ananthapur,Anantapur,spelling_variant,1381
+enrolment,district,Andhra Pradesh,Ananthapuramu,Anantapur,official_variant,1908
+enrolment,district,Andhra Pradesh,Cuddapah,Y.S.R. Kadapa,historical_name,2747
+enrolment,district,Andhra Pradesh,K.V.Rangareddy,Rangareddy,prefix_punctuation_variant,62
+enrolment,district,Andhra Pradesh,K.v. Rangareddy,Rangareddy,prefix_punctuation_variant,15
+enrolment,district,Andhra Pradesh,Karim Nagar,Karimnagar,spacing_variant,67
+enrolment,district,Andhra Pradesh,Mahabub Nagar,Mahabubnagar,spacing_variant,909
+enrolment,district,Andhra Pradesh,Mahbubnagar,Mahabubnagar,spelling_variant,536
+enrolment,district,Andhra Pradesh,Nellore,Sri Potti Sriramulu Nellore,short_name,2660
+enrolment,district,Andhra Pradesh,Rangareddi,Rangareddy,spelling_variant,1093
+enrolment,district,Andhra Pradesh,Spsr Nellore,Sri Potti Sriramulu Nellore,abbreviation_variant,16
+enrolment,district,Andhra Pradesh,Visakhapatanam,Visakhapatnam,spelling_variant,1
+enrolment,district,Andhra Pradesh,Y. S. R,Y.S.R. Kadapa,abbreviation_variant,568
+enrolment,district,Andhra Pradesh,chittoor,Chittoor,case_variant,4
+enrolment,district,Andhra Pradesh,rangareddi,Rangareddy,case_and_spelling_variant,1
+enrolment,district,Assam,Marigaon,Morigaon,spelling_variant,771
+enrolment,district,Assam,North Cachar Hills,Dima Hasao,historical_name,225
+enrolment,district,Assam,Sibsagar,Sivasagar,spelling_variant,805
+enrolment,district,Assam,Tamulpur District,Tamulpur,suffix_variant,48
+enrolment,district,Bihar,Aurangabad(BH),Aurangabad,disambiguation_suffix,8
+enrolment,district,Bihar,Aurangabad(bh),Aurangabad,disambiguation_suffix_case,78
+enrolment,district,Bihar,Bhabua,Kaimur (Bhabua),short_name,29
+enrolment,district,Bihar,Monghyr,Munger,historical_name,42
+enrolment,district,Bihar,Pashchim Champaran,West Champaran,transliteration_variant,80
+enrolment,district,Bihar,Purba Champaran,East Champaran,transliteration_variant,100
+enrolment,district,Bihar,Purbi Champaran,East Champaran,transliteration_variant,24
+enrolment,district,Bihar,Purnea,Purnia,spelling_variant,136
+enrolment,district,Bihar,Samstipur,Samastipur,spelling_variant,70
+enrolment,district,Bihar,Sheikpura,Sheikhpura,spelling_variant,22
+enrolment,district,Chhattisgarh,Dakshin Bastar Dantewada,Dantewada,official_prefix_variant,276
+enrolment,district,Chhattisgarh,Gaurela-pendra-marwahi,Gaurela-Pendra-Marwahi,case_variant,83
+enrolment,district,Chhattisgarh,Gaurella Pendra Marwahi,Gaurela-Pendra-Marwahi,spelling_and_spacing_variant,3
+enrolment,district,Chhattisgarh,Janjgir - Champa,Janjgir-Champa,punctuation_spacing_variant,24
+enrolment,district,Chhattisgarh,Janjgir Champa,Janjgir-Champa,spacing_variant,24
+enrolment,district,Chhattisgarh,Janjgir-champa,Janjgir-Champa,case_variant,1064
+enrolment,district,Chhattisgarh,Kabeerdham,Kabirdham,spelling_variant,197
+enrolment,district,Chhattisgarh,Kawardha,Kabirdham,historical_name,234
+enrolment,district,Chhattisgarh,Manendragarh–Chirmiri–Bharatpur,Manendragarh-Chirmiri-Bharatpur,unicode_dash_variant,138
+enrolment,district,Chhattisgarh,Mohalla-Manpur-Ambagarh Chowki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,11
+enrolment,district,Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,131
+enrolment,district,Chhattisgarh,Uttar Bastar Kanker,Kanker,official_prefix_variant,407
+enrolment,district,Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra and Nagar Haveli,punctuation_variant,24
+enrolment,district,Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,Dadra and Nagar Haveli,case_variant,2
+enrolment,district,Delhi,North East,North East Delhi,short_name,205
+enrolment,district,Delhi,North East   *,North East Delhi,asterisk_marker,1
+enrolment,district,Gujarat,Ahmadabad,Ahmedabad,spelling_variant,697
+enrolment,district,Gujarat,Banas Kantha,Banaskantha,spacing_variant,147
+enrolment,district,Gujarat,Dohad,Dahod,spelling_variant,522
+enrolment,district,Gujarat,Panch Mahals,Panchmahals,spacing_variant,68
+enrolment,district,Gujarat,Sabar Kantha,Sabarkantha,spacing_variant,135
+enrolment,district,Gujarat,Surendra Nagar,Surendranagar,spacing_variant,1465
+enrolment,district,Gujarat,The Dangs,Dang,article_plural_variant,220
+enrolment,district,Haryana,Gurgaon,Gurugram,historical_name,1238
+enrolment,district,Haryana,Jhajjar *,Jhajjar,asterisk_marker,1
+enrolment,district,Haryana,Mewat,Nuh,historical_name,415
+enrolment,district,Haryana,Yamuna Nagar,Yamunanagar,spacing_variant,704
+enrolment,district,Himachal Pradesh,Lahul & Spiti,Lahaul and Spiti,spelling_punctuation_variant,31
+enrolment,district,Himachal Pradesh,Lahul and Spiti,Lahaul and Spiti,spelling_variant,30
+enrolment,district,Jammu And Kashmir,Badgam,Budgam,spelling_variant,363
+enrolment,district,Jammu And Kashmir,Bandipore,Bandipora,spelling_variant,258
+enrolment,district,Jammu And Kashmir,Bandipur,Bandipora,spelling_variant,2
+enrolment,district,Jammu And Kashmir,Baramula,Baramulla,spelling_variant,782
+enrolment,district,Jammu And Kashmir,Leh (ladakh),Leh,parenthetical_variant,2
+enrolment,district,Jammu And Kashmir,Punch,Poonch,spelling_variant,272
+enrolment,district,Jammu And Kashmir,Rajauri,Rajouri,spelling_variant,2
+enrolment,district,Jammu And Kashmir,Shupiyan,Shopian,spelling_variant,68
+enrolment,district,Jammu And Kashmir,punch,Poonch,case_and_spelling_variant,1
+enrolment,district,Jharkhand,Bokaro *,Bokaro,asterisk_marker,2
+enrolment,district,Jharkhand,East Singhbum,East Singhbhum,spelling_variant,4
+enrolment,district,Jharkhand,Garhwa *,Garhwa,asterisk_marker,134
+enrolment,district,Jharkhand,Hazaribag,Hazaribagh,spelling_variant,240
+enrolment,district,Jharkhand,Kodarma,Koderma,spelling_variant,145
+enrolment,district,Jharkhand,Pakaur,Pakur,spelling_variant,107
+enrolment,district,Jharkhand,Palamau,Palamu,spelling_variant,98
+enrolment,district,Jharkhand,Pashchimi Singhbhum,West Singhbhum,transliteration_variant,169
+enrolment,district,Jharkhand,Purbi Singhbhum,East Singhbhum,transliteration_variant,564
+enrolment,district,Jharkhand,Sahebganj,Sahibganj,spelling_variant,710
+enrolment,district,Jharkhand,Seraikela-kharsawan,Seraikela-Kharsawan,case_variant,408
+enrolment,district,Karnataka,Bagalkot *,Bagalkot,asterisk_marker,179
+enrolment,district,Karnataka,Bangalore,Bengaluru,historical_name,3466
+enrolment,district,Karnataka,Bangalore Rural,Bengaluru Rural,historical_name,728
+enrolment,district,Karnataka,Belgaum,Belagavi,historical_name,3304
+enrolment,district,Karnataka,Bellary,Ballari,historical_name,1519
+enrolment,district,Karnataka,Bijapur,Vijayapura,historical_name,1739
+enrolment,district,Karnataka,Bijapur(KAR),Vijayapura,disambiguation_suffix,2
+enrolment,district,Karnataka,Chamarajanagar *,Chamarajanagar,asterisk_marker,23
+enrolment,district,Karnataka,Chamrajanagar,Chamarajanagar,spelling_variant,785
+enrolment,district,Karnataka,Chamrajnagar,Chamarajanagar,spelling_variant,280
+enrolment,district,Karnataka,Chickmagalur,Chikkamagaluru,historical_name,778
+enrolment,district,Karnataka,Chikmagalur,Chikkamagaluru,historical_name,126
+enrolment,district,Karnataka,Davangere,Davanagere,spelling_variant,1635
+enrolment,district,Karnataka,Gadag *,Gadag,asterisk_marker,104
+enrolment,district,Karnataka,Gulbarga,Kalaburagi,historical_name,1651
+enrolment,district,Karnataka,Hasan,Hassan,spelling_variant,734
+enrolment,district,Karnataka,Haveri *,Haveri,asterisk_marker,91
+enrolment,district,Karnataka,Mysore,Mysuru,historical_name,1621
+enrolment,district,Karnataka,Ramanagar,Ramanagara,spelling_variant,820
+enrolment,district,Karnataka,Shimoga,Shivamogga,historical_name,1243
+enrolment,district,Karnataka,Tumkur,Tumakuru,historical_name,1669
+enrolment,district,Karnataka,Udupi *,Udupi,asterisk_marker,2
+enrolment,district,Karnataka,yadgir,Yadgir,case_variant,394
+enrolment,district,Kerala,Kasargod,Kasaragod,spelling_variant,255
+enrolment,district,Madhya Pradesh,Ashok Nagar,Ashoknagar,spacing_variant,434
+enrolment,district,Madhya Pradesh,East Nimar,Khandwa,historical_name,771
+enrolment,district,Madhya Pradesh,Harda *,Harda,asterisk_marker,203
+enrolment,district,Madhya Pradesh,Hoshangabad,Narmadapuram,historical_name,761
+enrolment,district,Madhya Pradesh,Narsimhapur,Narsinghpur,spelling_variant,485
+enrolment,district,Madhya Pradesh,West Nimar,Khargone,historical_name,368
+enrolment,district,Maharashtra,Ahmadnagar,Ahilyanagar,historical_name,3658
+enrolment,district,Maharashtra,Ahmed Nagar,Ahilyanagar,historical_name_spacing,236
+enrolment,district,Maharashtra,Ahmednagar,Ahilyanagar,historical_name,2
+enrolment,district,Maharashtra,Aurangabad,Chhatrapati Sambhajinagar,historical_name,2179
+enrolment,district,Maharashtra,Bid,Beed,spelling_variant,337
+enrolment,district,Maharashtra,Buldana,Buldhana,spelling_variant,606
+enrolment,district,Maharashtra,Chatrapati Sambhaji Nagar,Chhatrapati Sambhajinagar,spelling_and_spacing_variant,70
+enrolment,district,Maharashtra,Gondia,Gondiya,spelling_variant,27
+enrolment,district,Maharashtra,Gondiya *,Gondiya,asterisk_marker,47
+enrolment,district,Maharashtra,Hingoli *,Hingoli,asterisk_marker,1
+enrolment,district,Maharashtra,Mumbai( Sub Urban ),Mumbai Suburban,punctuation_spacing_variant,332
+enrolment,district,Maharashtra,Nandurbar *,Nandurbar,asterisk_marker,112
+enrolment,district,Maharashtra,Osmanabad,Dharashiv,historical_name,1125
+enrolment,district,Maharashtra,Raigarh,Raigad,spelling_variant,1875
+enrolment,district,Maharashtra,Raigarh(MH),Raigad,disambiguation_suffix,65
+enrolment,district,Maharashtra,Washim *,Washim,asterisk_marker,26
+enrolment,district,Mizoram,Mammit,Mamit,spelling_variant,57
+enrolment,district,Odisha,ANGUL,Angul,case_variant,1
+enrolment,district,Odisha,ANUGUL,Angul,case_and_spelling_variant,11
+enrolment,district,Odisha,Anugal,Angul,spelling_variant,2
+enrolment,district,Odisha,Anugul,Angul,spelling_variant,168
+enrolment,district,Odisha,Baleswar,Baleshwar,spelling_variant,2207
+enrolment,district,Odisha,Baudh,Boudh,spelling_variant,123
+enrolment,district,Odisha,Debagarh,Deogarh,spelling_variant,277
+enrolment,district,Odisha,JAJPUR,Jajpur,case_variant,1279
+enrolment,district,Odisha,Jajapur,Jajpur,spelling_variant,1381
+enrolment,district,Odisha,Kendrapara *,Kendrapara,asterisk_marker,1
+enrolment,district,Odisha,Khorda,Khordha,spelling_variant,1981
+enrolment,district,Odisha,NUAPADA,Nuapada,case_variant,31
+enrolment,district,Odisha,Nabarangapur,Nabarangpur,spelling_variant,911
+enrolment,district,Odisha,Sonapur,Subarnapur,historical_name,466
+enrolment,district,Odisha,Sundergarh,Sundargarh,spelling_variant,1847
+enrolment,district,Odisha,jajpur,Jajpur,case_variant,15
+enrolment,district,Puducherry,Pondicherry,Puducherry,historical_name,658
+enrolment,district,Punjab,Ferozepur,Firozpur,spelling_variant,596
+enrolment,district,Punjab,Muktsar,Sri Muktsar Sahib,short_name,200
+enrolment,district,Punjab,Nawanshahr,Shaheed Bhagat Singh Nagar,historical_name,156
+enrolment,district,Punjab,S.A.S Nagar,SAS Nagar (Mohali),abbreviation_variant,2
+enrolment,district,Punjab,S.A.S Nagar(Mohali),SAS Nagar (Mohali),punctuation_spacing_variant,221
+enrolment,district,Rajasthan,Chittaurgarh,Chittorgarh,spelling_variant,230
+enrolment,district,Rajasthan,Dhaulpur,Dholpur,spelling_variant,76
+enrolment,district,Rajasthan,Jalor,Jalore,spelling_variant,1285
+enrolment,district,Rajasthan,Jhunjhunun,Jhunjhunu,spelling_variant,2347
+enrolment,district,Sikkim,East,East Sikkim,short_name,231
+enrolment,district,Sikkim,North,North Sikkim,short_name,33
+enrolment,district,Sikkim,South,South Sikkim,short_name,124
+enrolment,district,Sikkim,West,West Sikkim,short_name,111
+enrolment,district,Tamil Nadu,Kanchipuram,Kancheepuram,spelling_variant,4
+enrolment,district,Tamil Nadu,Kanyakumari,Kanniyakumari,spelling_variant,1405
+enrolment,district,Tamil Nadu,Namakkal   *,Namakkal,asterisk_marker,1
+enrolment,district,Tamil Nadu,Thiruvallur,Tiruvallur,spelling_variant,216
+enrolment,district,Tamil Nadu,Tirupathur,Tirupattur,spelling_variant,4
+enrolment,district,Tamil Nadu,Tiruvarur,Thiruvarur,spelling_variant,1
+enrolment,district,Tamil Nadu,Tuticorin,Thoothukkudi,historical_name,2
+enrolment,district,Tamil Nadu,Villupuram,Viluppuram,spelling_variant,3161
+enrolment,district,Telangana,Jangoan,Jangaon,spelling_variant,522
+enrolment,district,Telangana,K.v. Rangareddy,Rangareddy,prefix_variant,4435
+enrolment,district,Telangana,Medchal Malkajgiri,Medchal-Malkajgiri,spacing_variant,2
+enrolment,district,Telangana,Medchal-malkajgiri,Medchal-Malkajgiri,case_variant,1189
+enrolment,district,Telangana,Medchal?malkajgiri,Medchal-Malkajgiri,encoding_corruption,2
+enrolment,district,Telangana,Medchal−malkajgiri,Medchal-Malkajgiri,unicode_dash_variant,317
+enrolment,district,Telangana,Ranga Reddy,Rangareddy,spacing_variant,1
+enrolment,district,Telangana,Warangal (urban),Warangal Urban,punctuation_case_variant,5
+enrolment,district,Telangana,Yadadri.,Yadadri Bhuvanagiri,abbreviation_punctuation,668
+enrolment,district,Tripura,Dhalai  *,Dhalai,asterisk_marker,19
+enrolment,district,Uttar Pradesh,Allahabad,Prayagraj,historical_name,2561
+enrolment,district,Uttar Pradesh,Bagpat,Baghpat,spelling_variant,1
+enrolment,district,Uttar Pradesh,Bara Banki,Barabanki,spacing_variant,2049
+enrolment,district,Uttar Pradesh,Bulandshahar,Bulandshahr,spelling_variant,133
+enrolment,district,Uttar Pradesh,Faizabad,Ayodhya,historical_name,1972
+enrolment,district,Uttar Pradesh,Jyotiba Phule Nagar,Amroha,historical_name,62
+enrolment,district,Uttar Pradesh,Kushi Nagar,Kushinagar,spacing_variant,1
+enrolment,district,Uttar Pradesh,Kushinagar *,Kushinagar,asterisk_marker,6
+enrolment,district,Uttar Pradesh,Mahrajganj,Maharajganj,spelling_variant,18
+enrolment,district,Uttar Pradesh,Rae Bareli,Raebareli,spacing_variant,2254
+enrolment,district,Uttar Pradesh,Sant Ravidas Nagar,Bhadohi,historical_name,826
+enrolment,district,Uttar Pradesh,Sant Ravidas Nagar Bhadohi,Bhadohi,historical_name,61
+enrolment,district,Uttar Pradesh,Shrawasti,Shravasti,spelling_variant,671
+enrolment,district,Uttar Pradesh,Siddharth Nagar,Siddharthnagar,spacing_variant,6
+enrolment,district,Uttarakhand,Garhwal,Pauri Garhwal,short_name,44
+enrolment,district,Uttarakhand,Hardwar,Haridwar,spelling_variant,120
+enrolment,district,West Bengal,24 Paraganas North,North 24 Parganas,ordering_spelling_variant,31
+enrolment,district,West Bengal,24 Paraganas South,South 24 Parganas,ordering_spelling_variant,1
+enrolment,district,West Bengal,Bardhaman,Barddhaman,spelling_variant,1170
+enrolment,district,West Bengal,Burdwan,Barddhaman,historical_name,1
+enrolment,district,West Bengal,Coochbehar,Cooch Behar,spacing_variant,10
+enrolment,district,West Bengal,Darjiling,Darjeeling,spelling_variant,339
+enrolment,district,West Bengal,Dinajpur Dakshin,Dakshin Dinajpur,word_order_variant,2
+enrolment,district,West Bengal,Dinajpur Uttar,Uttar Dinajpur,word_order_variant,11
+enrolment,district,West Bengal,East Midnapore,Purba Medinipur,english_translation_variant,1299
+enrolment,district,West Bengal,East Midnapur,Purba Medinipur,english_translation_variant,1
+enrolment,district,West Bengal,HOOGHLY,Hooghly,case_variant,7
+enrolment,district,West Bengal,HOWRAH,Howrah,case_variant,3
+enrolment,district,West Bengal,Haora,Howrah,official_transliteration,1347
+enrolment,district,West Bengal,Hawrah,Howrah,spelling_variant,4
+enrolment,district,West Bengal,Hooghiy,Hooghly,ocr_typo,1
+enrolment,district,West Bengal,Hugli,Hooghly,official_transliteration,175
+enrolment,district,West Bengal,KOLKATA,Kolkata,case_variant,1
+enrolment,district,West Bengal,Koch Bihar,Cooch Behar,official_transliteration,1320
+enrolment,district,West Bengal,MALDA,Malda,case_variant,11
+enrolment,district,West Bengal,Maldah,Malda,spelling_variant,775
+enrolment,district,West Bengal,Medinipur West,Paschim Medinipur,word_order_english_variant,2
+enrolment,district,West Bengal,NADIA,Nadia,case_variant,3
+enrolment,district,West Bengal,North Dinajpur,Uttar Dinajpur,english_translation_variant,237
+enrolment,district,West Bengal,North Twenty Four Parganas,North 24 Parganas,number_word_variant,1064
+enrolment,district,West Bengal,Puruliya,Purulia,spelling_variant,2095
+enrolment,district,West Bengal,South 24 Pargana,South 24 Parganas,singular_variant,2
+enrolment,district,West Bengal,South 24 parganas,South 24 Parganas,case_variant,1
+enrolment,district,West Bengal,South Dinajpur,Dakshin Dinajpur,english_translation_variant,242
+enrolment,district,West Bengal,South Twenty Four Parganas,South 24 Parganas,number_word_variant,1524
+enrolment,district,West Bengal,West Medinipur,Paschim Medinipur,english_translation_variant,2
+enrolment,district,West Bengal,West Midnapore,Paschim Medinipur,english_translation_variant,1020
+enrolment,district,West Bengal,hooghly,Hooghly,case_variant,10
+enrolment,district,West Bengal,nadia,Nadia,case_variant,3

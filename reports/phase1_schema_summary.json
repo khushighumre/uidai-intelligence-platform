@@ -1,0 +1,3179 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-29T12:22:50.444501+00:00",
+    "raw_dir": "raw",
+    "chunk_size": 100000,
+    "python_version": "3.13.1",
+    "pandas_version": "2.3.3",
+    "numpy_version": "2.6.0",
+    "discovery_notes": {
+      "missing_category_dirs": [],
+      "empty_category_dirs": [],
+      "unexpected_subdirectories": [],
+      "root_level_csvs": []
+    }
+  },
+  "overall_summary": {
+    "total_files": 12,
+    "total_size_bytes": 219934416,
+    "total_size_mb": 209.7458,
+    "total_rows": 4938837,
+    "total_exact_duplicates_within_categories": 591454,
+    "total_potential_key_duplicates_within_categories": 591454,
+    "date_coverage_overall": {
+      "min": "2025-03-01",
+      "max": "2025-12-31"
+    },
+    "unique_states_raw_overall": 68,
+    "unique_states_normalized_overall": 55,
+    "unique_districts_raw_overall": 1028,
+    "unique_districts_normalized_overall": 999,
+    "unique_pincodes_overall": 19815,
+    "previous_audit_reconciliation": {
+      "reported_file_count": 12,
+      "observed_file_count": 12,
+      "file_count_match": true,
+      "reported_rows_approx": 4940000,
+      "observed_rows_exact": 4938837,
+      "row_difference_vs_4_94M": -1163
+    }
+  },
+  "categories": {
+    "biometric": {
+      "file_count": 4,
+      "files": [
+        "api_data_aadhar_biometric_0_500000.csv",
+        "api_data_aadhar_biometric_500000_1000000.csv",
+        "api_data_aadhar_biometric_1000000_1500000.csv",
+        "api_data_aadhar_biometric_1500000_1861108.csv"
+      ],
+      "total_size_bytes": 82439322,
+      "total_size_mb": 78.6203,
+      "total_rows": 1861108,
+      "expected_columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "bio_age_5_17",
+        "bio_age_17_"
+      ],
+      "schema_consistent_across_files": true,
+      "schema_discrepancies": [],
+      "inferred_dtype_discrepancies_across_files": {},
+      "date_coverage": {
+        "min": "2025-03-01",
+        "max": "2025-12-29",
+        "format_counts": {
+          "DD-MM-YYYY": 1861108
+        },
+        "invalid_date_count": 0,
+        "out_of_range_date_count": 0
+      },
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "bio_age_5_17": 0,
+        "bio_age_17_": 0
+      },
+      "total_missing_cells": 0,
+      "duplicates": {
+        "exact_duplicate_rows_total_in_category": 94896,
+        "exact_duplicate_rows_within_files": 93431,
+        "exact_duplicate_rows_cross_file_only": 1465,
+        "exact_duplicate_pct_of_rows": 5.0989,
+        "potential_key_duplicates_total_in_category": 94896,
+        "potential_key_duplicates_within_files": 93431,
+        "potential_key_duplicates_cross_file_only": 1465,
+        "non_exact_key_collisions": 0
+      },
+      "geography": {
+        "unique_states_raw_count": 57,
+        "unique_states_normalized_count": 45,
+        "unique_states_raw": [
+          "Andaman & Nicobar Islands",
+          "Andaman and Nicobar Islands",
+          "Andhra Pradesh",
+          "Arunachal Pradesh",
+          "Assam",
+          "Bihar",
+          "Chandigarh",
+          "Chhatisgarh",
+          "Chhattisgarh",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Dadra and Nagar Haveli and Daman and Diu",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Delhi",
+          "Goa",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jammu & Kashmir",
+          "Jammu and Kashmir",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Ladakh",
+          "Lakshadweep",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Manipur",
+          "Meghalaya",
+          "Mizoram",
+          "Nagaland",
+          "ODISHA",
+          "Odisha",
+          "Orissa",
+          "Pondicherry",
+          "Puducherry",
+          "Punjab",
+          "Rajasthan",
+          "Sikkim",
+          "Tamil Nadu",
+          "Tamilnadu",
+          "Telangana",
+          "Tripura",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "Uttaranchal",
+          "WEST BENGAL",
+          "WESTBENGAL",
+          "West  Bengal",
+          "West Bangal",
+          "West Bengal",
+          "West bengal",
+          "Westbengal",
+          "andhra pradesh",
+          "odisha",
+          "west Bengal"
+        ],
+        "non_standard_state_labels": [
+          "Chhatisgarh",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Orissa",
+          "Pondicherry",
+          "Tamilnadu",
+          "Uttaranchal",
+          "WESTBENGAL",
+          "West Bangal",
+          "Westbengal"
+        ],
+        "state_case_whitespace_variants": {
+          "andaman and nicobar islands": [
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands"
+          ],
+          "andhra pradesh": [
+            "Andhra Pradesh",
+            "andhra pradesh"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "daman and diu": [
+            "Daman & Diu",
+            "Daman and Diu"
+          ],
+          "jammu and kashmir": [
+            "Jammu & Kashmir",
+            "Jammu and Kashmir"
+          ],
+          "odisha": [
+            "ODISHA",
+            "Odisha",
+            "odisha"
+          ],
+          "west bengal": [
+            "WEST BENGAL",
+            "West  Bengal",
+            "West Bengal",
+            "West bengal",
+            "west Bengal"
+          ],
+          "westbengal": [
+            "WESTBENGAL",
+            "Westbengal"
+          ]
+        },
+        "numeric_state_value_counts": {},
+        "unique_districts_raw_count": 973,
+        "unique_districts_normalized_count": 947,
+        "district_case_whitespace_variants_count": 22,
+        "district_case_whitespace_variants_sample": {
+          "angul": [
+            "ANGUL",
+            "Angul"
+          ],
+          "anugul": [
+            "ANUGUL",
+            "Anugul"
+          ],
+          "aurangabad(bh)": [
+            "Aurangabad(BH)",
+            "Aurangabad(bh)"
+          ],
+          "balangir": [
+            "BALANGIR",
+            "Balangir"
+          ],
+          "chittoor": [
+            "Chittoor",
+            "chittoor"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "east midnapore": [
+            "East Midnapore",
+            "East midnapore",
+            "east midnapore"
+          ],
+          "hooghly": [
+            "HOOGHLY",
+            "Hooghly",
+            "hooghly"
+          ],
+          "howrah": [
+            "HOWRAH",
+            "Howrah"
+          ],
+          "jajpur": [
+            "JAJPUR",
+            "Jajpur",
+            "jajpur"
+          ],
+          "kolkata": [
+            "KOLKATA",
+            "Kolkata"
+          ],
+          "lahul and spiti": [
+            "Lahul & Spiti",
+            "Lahul and Spiti"
+          ],
+          "malda": [
+            "MALDA",
+            "Malda"
+          ],
+          "nadia": [
+            "NADIA",
+            "Nadia",
+            "nadia"
+          ],
+          "nayagarh": [
+            "NAYAGARH",
+            "Nayagarh"
+          ],
+          "nuapada": [
+            "NUAPADA",
+            "Nuapada"
+          ],
+          "rangareddi": [
+            "Rangareddi",
+            "rangareddi"
+          ],
+          "seraikela-kharsawan": [
+            "Seraikela-Kharsawan",
+            "Seraikela-kharsawan"
+          ],
+          "south 24 pargana": [
+            "South 24 Pargana",
+            "South 24 pargana"
+          ],
+          "south 24 parganas": [
+            "South 24 Parganas",
+            "South 24 parganas"
+          ],
+          "udhampur": [
+            "Udhampur",
+            "udhampur"
+          ],
+          "yadgir": [
+            "Yadgir",
+            "yadgir"
+          ]
+        },
+        "numeric_district_value_counts": {},
+        "non_alpha_district_value_counts": {
+          "?": 1
+        },
+        "unique_pincodes_count": 19707,
+        "pincodes_mapped_to_multiple_raw_states_count": 1547,
+        "pincodes_mapped_to_multiple_norm_states_count": 1432,
+        "pincodes_mapped_to_multiple_norm_states_sample": {
+          "759025": [
+            "odisha",
+            "orissa"
+          ],
+          "764075": [
+            "odisha",
+            "orissa"
+          ],
+          "500013": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "769004": [
+            "odisha",
+            "orissa"
+          ],
+          "506163": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "503164": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "753003": [
+            "odisha",
+            "orissa"
+          ],
+          "194401": [
+            "jammu and kashmir",
+            "ladakh"
+          ],
+          "505331": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "508210": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "502280": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "506015": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "767033": [
+            "odisha",
+            "orissa"
+          ],
+          "754224": [
+            "odisha",
+            "orissa"
+          ],
+          "506105": [
+            "andhra pradesh",
+            "telangana"
+          ]
+        },
+        "pincodes_mapped_to_multiple_raw_districts_count": 7562,
+        "pincodes_mapped_to_multiple_norm_districts_count": 7554,
+        "pincodes_mapped_to_multiple_norm_districts_sample": {
+          "123029": [
+            "mahendragarh",
+            "rewari"
+          ],
+          "852121": [
+            "madhepura",
+            "saharsa"
+          ],
+          "382421": [
+            "ahmedabad",
+            "gandhinagar"
+          ],
+          "712414": [
+            "hooghly",
+            "hugli"
+          ],
+          "721147": [
+            "jhargram",
+            "paschim medinipur"
+          ],
+          "225408": [
+            "bara banki",
+            "faizabad"
+          ],
+          "764075": [
+            "koraput",
+            "nabarangapur"
+          ],
+          "144514": [
+            "nawanshahr",
+            "shaheed bhagat singh nagar"
+          ],
+          "577002": [
+            "davanagere",
+            "davangere"
+          ],
+          "389382": [
+            "dahod",
+            "dohad"
+          ],
+          "641654": [
+            "coimbatore",
+            "tiruppur"
+          ],
+          "535592": [
+            "parvathipuram manyam",
+            "vizianagaram"
+          ],
+          "363630": [
+            "morbi",
+            "rajkot"
+          ],
+          "769004": [
+            "sundargarh",
+            "sundergarh"
+          ],
+          "506163": [
+            "mahabubabad",
+            "warangal",
+            "warangal rural"
+          ]
+        },
+        "norm_districts_mapped_to_multiple_norm_states_count": 70,
+        "norm_districts_mapped_to_multiple_norm_states_sample": {
+          "dhenkanal": [
+            "odisha",
+            "orissa"
+          ],
+          "hooghly": [
+            "west bangal",
+            "west bengal",
+            "westbengal"
+          ],
+          "rupnagar": [
+            "chandigarh",
+            "punjab"
+          ],
+          "nabarangapur": [
+            "odisha",
+            "orissa"
+          ],
+          "hyderabad": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "sundergarh": [
+            "odisha",
+            "orissa"
+          ],
+          "warangal": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "nizamabad": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "cuttack": [
+            "odisha",
+            "orissa"
+          ],
+          "leh": [
+            "jammu and kashmir",
+            "ladakh"
+          ],
+          "karimnagar": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "nalgonda": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "medak": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "viluppuram": [
+            "pondicherry",
+            "tamil nadu"
+          ],
+          "balangir": [
+            "odisha",
+            "orissa"
+          ]
+        }
+      },
+      "numeric_summary": {
+        "pincode": {
+          "min": 110001,
+          "max": 855456,
+          "invalid_total_count": 0,
+          "non_numeric_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0
+        },
+        "bio_age_5_17": {
+          "min": 0,
+          "max": 8002,
+          "sum": 34226855,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        },
+        "bio_age_17_": {
+          "min": 0,
+          "max": 7625,
+          "sum": 35536240,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        }
+      },
+      "negative_operational_row_count": 0
+    },
+    "demographic": {
+      "file_count": 5,
+      "files": [
+        "api_data_aadhar_demographic_0_500000.csv",
+        "api_data_aadhar_demographic_500000_1000000.csv",
+        "api_data_aadhar_demographic_1000000_1500000.csv",
+        "api_data_aadhar_demographic_1500000_2000000.csv",
+        "api_data_aadhar_demographic_2000000_2071700.csv"
+      ],
+      "total_size_bytes": 91611809,
+      "total_size_mb": 87.3678,
+      "total_rows": 2071700,
+      "expected_columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "schema_consistent_across_files": true,
+      "schema_discrepancies": [],
+      "inferred_dtype_discrepancies_across_files": {},
+      "date_coverage": {
+        "min": "2025-03-01",
+        "max": "2025-12-29",
+        "format_counts": {
+          "DD-MM-YYYY": 2071700
+        },
+        "invalid_date_count": 0,
+        "out_of_range_date_count": 0
+      },
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "total_missing_cells": 0,
+      "duplicates": {
+        "exact_duplicate_rows_total_in_category": 473601,
+        "exact_duplicate_rows_within_files": 109036,
+        "exact_duplicate_rows_cross_file_only": 364565,
+        "exact_duplicate_pct_of_rows": 22.8605,
+        "potential_key_duplicates_total_in_category": 473601,
+        "potential_key_duplicates_within_files": 109036,
+        "potential_key_duplicates_cross_file_only": 364565,
+        "non_exact_key_collisions": 0
+      },
+      "geography": {
+        "unique_states_raw_count": 65,
+        "unique_states_normalized_count": 53,
+        "unique_states_raw": [
+          "100000",
+          "Andaman & Nicobar Islands",
+          "Andaman and Nicobar Islands",
+          "Andhra Pradesh",
+          "Arunachal Pradesh",
+          "Assam",
+          "BALANAGAR",
+          "Bihar",
+          "Chandigarh",
+          "Chhatisgarh",
+          "Chhattisgarh",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Dadra and Nagar Haveli and Daman and Diu",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Darbhanga",
+          "Delhi",
+          "Goa",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jaipur",
+          "Jammu & Kashmir",
+          "Jammu and Kashmir",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Ladakh",
+          "Lakshadweep",
+          "Madanapalle",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Manipur",
+          "Meghalaya",
+          "Mizoram",
+          "Nagaland",
+          "Nagpur",
+          "ODISHA",
+          "Odisha",
+          "Orissa",
+          "Pondicherry",
+          "Puducherry",
+          "Punjab",
+          "Puttenahalli",
+          "Raja Annamalai Puram",
+          "Rajasthan",
+          "Sikkim",
+          "Tamil Nadu",
+          "Telangana",
+          "Tripura",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "Uttaranchal",
+          "WEST BENGAL",
+          "WESTBENGAL",
+          "West  Bengal",
+          "West Bangal",
+          "West Bengal",
+          "West Bengli",
+          "West bengal",
+          "Westbengal",
+          "andhra pradesh",
+          "odisha",
+          "west Bengal"
+        ],
+        "non_standard_state_labels": [
+          "100000",
+          "BALANAGAR",
+          "Chhatisgarh",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Darbhanga",
+          "Jaipur",
+          "Madanapalle",
+          "Nagpur",
+          "Orissa",
+          "Pondicherry",
+          "Puttenahalli",
+          "Raja Annamalai Puram",
+          "Uttaranchal",
+          "WESTBENGAL",
+          "West Bangal",
+          "West Bengli",
+          "Westbengal"
+        ],
+        "state_case_whitespace_variants": {
+          "andaman and nicobar islands": [
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands"
+          ],
+          "andhra pradesh": [
+            "Andhra Pradesh",
+            "andhra pradesh"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "daman and diu": [
+            "Daman & Diu",
+            "Daman and Diu"
+          ],
+          "jammu and kashmir": [
+            "Jammu & Kashmir",
+            "Jammu and Kashmir"
+          ],
+          "odisha": [
+            "ODISHA",
+            "Odisha",
+            "odisha"
+          ],
+          "west bengal": [
+            "WEST BENGAL",
+            "West  Bengal",
+            "West Bengal",
+            "West bengal",
+            "west Bengal"
+          ],
+          "westbengal": [
+            "WESTBENGAL",
+            "Westbengal"
+          ]
+        },
+        "numeric_state_value_counts": {
+          "100000": 2
+        },
+        "unique_districts_raw_count": 982,
+        "unique_districts_normalized_count": 958,
+        "district_case_whitespace_variants_count": 20,
+        "district_case_whitespace_variants_sample": {
+          "angul": [
+            "ANGUL",
+            "Angul"
+          ],
+          "anugul": [
+            "ANUGUL",
+            "Anugul"
+          ],
+          "aurangabad(bh)": [
+            "Aurangabad(BH)",
+            "Aurangabad(bh)"
+          ],
+          "chittoor": [
+            "Chittoor",
+            "chittoor"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "east midnapore": [
+            "East Midnapore",
+            "East midnapore",
+            "east midnapore"
+          ],
+          "hooghly": [
+            "HOOGHLY",
+            "Hooghly",
+            "hooghly"
+          ],
+          "howrah": [
+            "HOWRAH",
+            "Howrah"
+          ],
+          "jajpur": [
+            "JAJPUR",
+            "Jajpur",
+            "jajpur"
+          ],
+          "kolkata": [
+            "KOLKATA",
+            "Kolkata"
+          ],
+          "lahul and spiti": [
+            "Lahul & Spiti",
+            "Lahul and Spiti"
+          ],
+          "malda": [
+            "MALDA",
+            "Malda"
+          ],
+          "nadia": [
+            "NADIA",
+            "Nadia",
+            "nadia"
+          ],
+          "nuapada": [
+            "NUAPADA",
+            "Nuapada"
+          ],
+          "rangareddi": [
+            "Rangareddi",
+            "rangareddi"
+          ],
+          "seraikela-kharsawan": [
+            "Seraikela-Kharsawan",
+            "Seraikela-kharsawan"
+          ],
+          "south twenty four parganas": [
+            "South  Twenty Four Parganas",
+            "South Twenty Four Parganas"
+          ],
+          "south 24 pargana": [
+            "South 24 Pargana",
+            "South 24 pargana"
+          ],
+          "south 24 parganas": [
+            "South 24 Parganas",
+            "South 24 parganas"
+          ],
+          "yadgir": [
+            "Yadgir",
+            "yadgir"
+          ]
+        },
+        "numeric_district_value_counts": {
+          "100000": 2
+        },
+        "non_alpha_district_value_counts": {},
+        "unique_pincodes_count": 19742,
+        "pincodes_mapped_to_multiple_raw_states_count": 1496,
+        "pincodes_mapped_to_multiple_norm_states_count": 1392,
+        "pincodes_mapped_to_multiple_norm_states_sample": {
+          "506172": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "752081": [
+            "odisha",
+            "orissa"
+          ],
+          "711303": [
+            "west bangal",
+            "west bengal"
+          ],
+          "247670": [
+            "uttar pradesh",
+            "uttarakhand"
+          ],
+          "764039": [
+            "odisha",
+            "orissa"
+          ],
+          "505452": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500012": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "160103": [
+            "chandigarh",
+            "punjab"
+          ],
+          "508105": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "761012": [
+            "odisha",
+            "orissa"
+          ],
+          "509130": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500003": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "160003": [
+            "chandigarh",
+            "punjab"
+          ],
+          "635121": [
+            "andhra pradesh",
+            "tamil nadu"
+          ],
+          "502319": [
+            "andhra pradesh",
+            "telangana"
+          ]
+        },
+        "pincodes_mapped_to_multiple_raw_districts_count": 7708,
+        "pincodes_mapped_to_multiple_norm_districts_count": 7698,
+        "pincodes_mapped_to_multiple_norm_districts_sample": {
+          "313801": [
+            "salumbar",
+            "udaipur"
+          ],
+          "572201": [
+            "tumakuru",
+            "tumkur"
+          ],
+          "721148": [
+            "paschim medinipur",
+            "west midnapore"
+          ],
+          "506172": [
+            "mulugu",
+            "warangal"
+          ],
+          "752081": [
+            "khorda",
+            "nayagarh"
+          ],
+          "577425": [
+            "shimoga",
+            "shivamogga"
+          ],
+          "573144": [
+            "chickmagalur",
+            "chikkamagaluru",
+            "hasan",
+            "hassan"
+          ],
+          "804423": [
+            "arwal",
+            "jehanabad",
+            "patna"
+          ],
+          "591118": [
+            "belagavi",
+            "belgaum"
+          ],
+          "603202": [
+            "chengalpattu",
+            "kancheepuram"
+          ],
+          "823003": [
+            "arwal",
+            "gaya"
+          ],
+          "560072": [
+            "bangalore",
+            "bengaluru"
+          ],
+          "641606": [
+            "coimbatore",
+            "tiruppur"
+          ],
+          "799285": [
+            "dhalai",
+            "dhalai *"
+          ],
+          "312023": [
+            "chittaurgarh",
+            "chittorgarh"
+          ]
+        },
+        "norm_districts_mapped_to_multiple_norm_states_count": 66,
+        "norm_districts_mapped_to_multiple_norm_states_sample": {
+          "nayagarh": [
+            "odisha",
+            "orissa"
+          ],
+          "nabarangapur": [
+            "odisha",
+            "orissa"
+          ],
+          "howrah": [
+            "west bangal",
+            "west bengal",
+            "westbengal"
+          ],
+          "hooghly": [
+            "west bangal",
+            "west bengal",
+            "west bengli",
+            "westbengal"
+          ],
+          "koraput": [
+            "odisha",
+            "orissa"
+          ],
+          "karimnagar": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "hyderabad": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "nalgonda": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "ganjam": [
+            "odisha",
+            "orissa"
+          ],
+          "south 24 parganas": [
+            "west bangal",
+            "west bengal"
+          ],
+          "pratapgarh": [
+            "rajasthan",
+            "uttar pradesh"
+          ],
+          "mayurbhanj": [
+            "odisha",
+            "orissa"
+          ],
+          "sambalpur": [
+            "odisha",
+            "orissa"
+          ],
+          "kendrapara": [
+            "odisha",
+            "orissa"
+          ],
+          "balrampur": [
+            "chhattisgarh",
+            "uttar pradesh"
+          ]
+        }
+      },
+      "numeric_summary": {
+        "pincode": {
+          "min": 100000,
+          "max": 855456,
+          "invalid_total_count": 2,
+          "non_numeric_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 2
+        },
+        "demo_age_5_17": {
+          "min": 0,
+          "max": 2690,
+          "sum": 4863424,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        },
+        "demo_age_17_": {
+          "min": 0,
+          "max": 16166,
+          "sum": 44431763,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 21
+        }
+      },
+      "negative_operational_row_count": 0
+    },
+    "enrolment": {
+      "file_count": 3,
+      "files": [
+        "api_data_aadhar_enrolment_0_500000.csv",
+        "api_data_aadhar_enrolment_500000_1000000.csv",
+        "api_data_aadhar_enrolment_1000000_1006029.csv"
+      ],
+      "total_size_bytes": 45883285,
+      "total_size_mb": 43.7577,
+      "total_rows": 1006029,
+      "expected_columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "age_0_5",
+        "age_5_17",
+        "age_18_greater"
+      ],
+      "schema_consistent_across_files": true,
+      "schema_discrepancies": [],
+      "inferred_dtype_discrepancies_across_files": {},
+      "date_coverage": {
+        "min": "2025-03-02",
+        "max": "2025-12-31",
+        "format_counts": {
+          "DD-MM-YYYY": 1006029
+        },
+        "invalid_date_count": 0,
+        "out_of_range_date_count": 0
+      },
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "age_0_5": 0,
+        "age_5_17": 0,
+        "age_18_greater": 0
+      },
+      "total_missing_cells": 0,
+      "duplicates": {
+        "exact_duplicate_rows_total_in_category": 22957,
+        "exact_duplicate_rows_within_files": 21840,
+        "exact_duplicate_rows_cross_file_only": 1117,
+        "exact_duplicate_pct_of_rows": 2.2819,
+        "potential_key_duplicates_total_in_category": 22957,
+        "potential_key_duplicates_within_files": 21840,
+        "potential_key_duplicates_cross_file_only": 1117,
+        "non_exact_key_collisions": 0
+      },
+      "geography": {
+        "unique_states_raw_count": 55,
+        "unique_states_normalized_count": 44,
+        "unique_states_raw": [
+          "100000",
+          "Andaman & Nicobar Islands",
+          "Andaman and Nicobar Islands",
+          "Andhra Pradesh",
+          "Arunachal Pradesh",
+          "Assam",
+          "Bihar",
+          "Chandigarh",
+          "Chhattisgarh",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Dadra and Nagar Haveli and Daman and Diu",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Delhi",
+          "Goa",
+          "Gujarat",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jammu & Kashmir",
+          "Jammu And Kashmir",
+          "Jammu and Kashmir",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Ladakh",
+          "Lakshadweep",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Manipur",
+          "Meghalaya",
+          "Mizoram",
+          "Nagaland",
+          "ODISHA",
+          "Odisha",
+          "Orissa",
+          "Pondicherry",
+          "Puducherry",
+          "Punjab",
+          "Rajasthan",
+          "Sikkim",
+          "Tamil Nadu",
+          "Telangana",
+          "The Dadra And Nagar Haveli And Daman And Diu",
+          "Tripura",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "WEST BENGAL",
+          "WESTBENGAL",
+          "West  Bengal",
+          "West Bangal",
+          "West Bengal",
+          "West bengal",
+          "Westbengal",
+          "andhra pradesh"
+        ],
+        "non_standard_state_labels": [
+          "100000",
+          "Dadra & Nagar Haveli",
+          "Dadra and Nagar Haveli",
+          "Daman & Diu",
+          "Daman and Diu",
+          "Orissa",
+          "Pondicherry",
+          "The Dadra And Nagar Haveli And Daman And Diu",
+          "WESTBENGAL",
+          "West Bangal",
+          "Westbengal"
+        ],
+        "state_case_whitespace_variants": {
+          "andaman and nicobar islands": [
+            "Andaman & Nicobar Islands",
+            "Andaman and Nicobar Islands"
+          ],
+          "andhra pradesh": [
+            "Andhra Pradesh",
+            "andhra pradesh"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "daman and diu": [
+            "Daman & Diu",
+            "Daman and Diu"
+          ],
+          "jammu and kashmir": [
+            "Jammu & Kashmir",
+            "Jammu And Kashmir",
+            "Jammu and Kashmir"
+          ],
+          "odisha": [
+            "ODISHA",
+            "Odisha"
+          ],
+          "west bengal": [
+            "WEST BENGAL",
+            "West  Bengal",
+            "West Bengal",
+            "West bengal"
+          ],
+          "westbengal": [
+            "WESTBENGAL",
+            "Westbengal"
+          ]
+        },
+        "numeric_state_value_counts": {
+          "100000": 22
+        },
+        "unique_districts_raw_count": 984,
+        "unique_districts_normalized_count": 962,
+        "district_case_whitespace_variants_count": 18,
+        "district_case_whitespace_variants_sample": {
+          "angul": [
+            "ANGUL",
+            "Angul"
+          ],
+          "anugul": [
+            "ANUGUL",
+            "Anugul"
+          ],
+          "aurangabad(bh)": [
+            "Aurangabad(BH)",
+            "Aurangabad(bh)"
+          ],
+          "chittoor": [
+            "Chittoor",
+            "chittoor"
+          ],
+          "dadra and nagar haveli": [
+            "Dadra & Nagar Haveli",
+            "Dadra And Nagar Haveli",
+            "Dadra and Nagar Haveli"
+          ],
+          "hooghly": [
+            "HOOGHLY",
+            "Hooghly",
+            "hooghly"
+          ],
+          "howrah": [
+            "HOWRAH",
+            "Howrah"
+          ],
+          "jajpur": [
+            "JAJPUR",
+            "Jajpur",
+            "jajpur"
+          ],
+          "kolkata": [
+            "KOLKATA",
+            "Kolkata"
+          ],
+          "lahul and spiti": [
+            "Lahul & Spiti",
+            "Lahul and Spiti"
+          ],
+          "malda": [
+            "MALDA",
+            "Malda"
+          ],
+          "nadia": [
+            "NADIA",
+            "Nadia",
+            "nadia"
+          ],
+          "nuapada": [
+            "NUAPADA",
+            "Nuapada"
+          ],
+          "punch": [
+            "Punch",
+            "punch"
+          ],
+          "rangareddi": [
+            "Rangareddi",
+            "rangareddi"
+          ],
+          "seraikela-kharsawan": [
+            "Seraikela-Kharsawan",
+            "Seraikela-kharsawan"
+          ],
+          "south 24 parganas": [
+            "South 24 Parganas",
+            "South 24 parganas"
+          ],
+          "yadgir": [
+            "Yadgir",
+            "yadgir"
+          ]
+        },
+        "numeric_district_value_counts": {
+          "100000": 22
+        },
+        "non_alpha_district_value_counts": {},
+        "unique_pincodes_count": 19463,
+        "pincodes_mapped_to_multiple_raw_states_count": 1271,
+        "pincodes_mapped_to_multiple_norm_states_count": 1196,
+        "pincodes_mapped_to_multiple_norm_states_sample": {
+          "500059": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500013": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500032": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500005": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "781131": [
+            "assam",
+            "meghalaya"
+          ],
+          "500072": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "783134": [
+            "assam",
+            "meghalaya"
+          ],
+          "798612": [
+            "manipur",
+            "nagaland"
+          ],
+          "500008": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "500020": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "246763": [
+            "uttar pradesh",
+            "uttarakhand"
+          ],
+          "500028": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "396230": [
+            "dadra and nagar haveli",
+            "dadra and nagar haveli and daman and diu",
+            "gujarat",
+            "the dadra and nagar haveli and daman and diu"
+          ],
+          "751024": [
+            "odisha",
+            "orissa"
+          ],
+          "500001": [
+            "andhra pradesh",
+            "telangana"
+          ]
+        },
+        "pincodes_mapped_to_multiple_raw_districts_count": 6576,
+        "pincodes_mapped_to_multiple_norm_districts_count": 6558,
+        "pincodes_mapped_to_multiple_norm_districts_sample": {
+          "560043": [
+            "bangalore",
+            "bengaluru",
+            "bengaluru urban"
+          ],
+          "208001": [
+            "kanpur dehat",
+            "kanpur nagar"
+          ],
+          "560016": [
+            "bangalore",
+            "bengaluru",
+            "bengaluru urban"
+          ],
+          "271865": [
+            "bahraich",
+            "shrawasti"
+          ],
+          "845418": [
+            "east champaran",
+            "purba champaran",
+            "purbi champaran"
+          ],
+          "273164": [
+            "maharajganj",
+            "mahrajganj"
+          ],
+          "431001": [
+            "aurangabad",
+            "chatrapati sambhaji nagar",
+            "chhatrapati sambhajinagar"
+          ],
+          "201102": [
+            "ghaziabad",
+            "hapur"
+          ],
+          "121004": [
+            "faridabad",
+            "palwal"
+          ],
+          "560068": [
+            "bangalore",
+            "bengaluru",
+            "bengaluru urban"
+          ],
+          "560032": [
+            "bangalore",
+            "bengaluru",
+            "bengaluru urban"
+          ],
+          "122001": [
+            "gurgaon",
+            "gurugram"
+          ],
+          "475110": [
+            "gwalior",
+            "shivpuri"
+          ],
+          "845304": [
+            "east champaran",
+            "purba champaran",
+            "purbi champaran"
+          ],
+          "736135": [
+            "cooch behar",
+            "coochbehar",
+            "koch bihar"
+          ]
+        },
+        "norm_districts_mapped_to_multiple_norm_states_count": 63,
+        "norm_districts_mapped_to_multiple_norm_states_sample": {
+          "aurangabad": [
+            "bihar",
+            "maharashtra"
+          ],
+          "kamrup": [
+            "assam",
+            "meghalaya"
+          ],
+          "bijapur": [
+            "chhattisgarh",
+            "karnataka"
+          ],
+          "hyderabad": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "balrampur": [
+            "chhattisgarh",
+            "uttar pradesh"
+          ],
+          "k.v. rangareddy": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "nabarangapur": [
+            "odisha",
+            "orissa"
+          ],
+          "dadra and nagar haveli": [
+            "dadra and nagar haveli",
+            "dadra and nagar haveli and daman and diu",
+            "the dadra and nagar haveli and daman and diu"
+          ],
+          "khordha": [
+            "odisha",
+            "orissa"
+          ],
+          "hooghly": [
+            "west bangal",
+            "west bengal",
+            "westbengal"
+          ],
+          "howrah": [
+            "west bangal",
+            "west bengal"
+          ],
+          "raigarh": [
+            "chhattisgarh",
+            "maharashtra"
+          ],
+          "bilaspur": [
+            "chhattisgarh",
+            "himachal pradesh"
+          ],
+          "medak": [
+            "andhra pradesh",
+            "telangana"
+          ],
+          "nalgonda": [
+            "andhra pradesh",
+            "telangana"
+          ]
+        }
+      },
+      "numeric_summary": {
+        "pincode": {
+          "min": 100000,
+          "max": 855456,
+          "invalid_total_count": 22,
+          "non_numeric_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 22
+        },
+        "age_0_5": {
+          "min": 0,
+          "max": 2688,
+          "sum": 3546965,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        },
+        "age_5_17": {
+          "min": 0,
+          "max": 1812,
+          "sum": 1720384,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        },
+        "age_18_greater": {
+          "min": 0,
+          "max": 855,
+          "sum": 168353,
+          "negative_count": 0,
+          "non_numeric_count": 0,
+          "extreme_high_count_ge_10000": 0
+        }
+      },
+      "negative_operational_row_count": 0
+    }
+  },
+  "files": [
+    {
+      "category": "biometric",
+      "file_name": "api_data_aadhar_biometric_0_500000.csv",
+      "relative_path": "biometric/api_data_aadhar_biometric_0_500000.csv",
+      "source_path": "Dataset/api_data_aadhar_biometric/api_data_aadhar_biometric_0_500000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22328580,
+      "file_size_mb": 21.2942,
+      "sha256": "6884a08f510c364432043a2694e4772f8dc7fe42df16d0551699fbde662da3ff",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "bio_age_5_17",
+        "bio_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "date_min": "2025-03-01",
+      "date_max": "2025-09-19",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "bio_age_5_17": 0,
+        "bio_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 10318,
+      "cumulative_category_exact_duplicate_rows": 10318,
+      "potential_key_duplicates_within_file": 10318,
+      "cumulative_category_key_duplicates": 10318,
+      "unique_states_count": 56,
+      "unique_districts_count": 944,
+      "unique_pincodes_count": 19509,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "bio_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 73624,
+          "min": 0,
+          "max": 8002,
+          "sum": 23495699,
+          "mean": 46.9914,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "bio_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 39469,
+          "min": 0,
+          "max": 7625,
+          "sum": 25231290,
+          "mean": 50.4626,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "biometric",
+      "file_name": "api_data_aadhar_biometric_500000_1000000.csv",
+      "relative_path": "biometric/api_data_aadhar_biometric_500000_1000000.csv",
+      "source_path": "Dataset/api_data_aadhar_biometric/api_data_aadhar_biometric_500000_1000000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22094298,
+      "file_size_mb": 21.0708,
+      "sha256": "fb0da8c558a89c4fabd8908fb0f86e11c057b695ce17939a9dac5d1aa3aaf5c7",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "bio_age_5_17",
+        "bio_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "date_min": "2025-09-19",
+      "date_max": "2025-11-07",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "bio_age_5_17": 0,
+        "bio_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 31222,
+      "cumulative_category_exact_duplicate_rows": 31222,
+      "potential_key_duplicates_within_file": 31222,
+      "cumulative_category_key_duplicates": 31222,
+      "unique_states_count": 53,
+      "unique_districts_count": 946,
+      "unique_pincodes_count": 19536,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "bio_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 84824,
+          "min": 0,
+          "max": 829,
+          "sum": 3657926,
+          "mean": 7.3159,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "bio_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 57123,
+          "min": 0,
+          "max": 577,
+          "sum": 3765129,
+          "mean": 7.5303,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "biometric",
+      "file_name": "api_data_aadhar_biometric_1000000_1500000.csv",
+      "relative_path": "biometric/api_data_aadhar_biometric_1000000_1500000.csv",
+      "source_path": "Dataset/api_data_aadhar_biometric/api_data_aadhar_biometric_1000000_1500000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22091371,
+      "file_size_mb": 21.068,
+      "sha256": "c701f1b1db24d50c72cb2ec3848f427fe09c5c1cde054c5a4b47b29d8846b733",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "bio_age_5_17",
+        "bio_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "date_min": "2025-11-07",
+      "date_max": "2025-12-08",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "bio_age_5_17": 0,
+        "bio_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 30585,
+      "cumulative_category_exact_duplicate_rows": 31620,
+      "potential_key_duplicates_within_file": 30585,
+      "cumulative_category_key_duplicates": 31620,
+      "unique_states_count": 55,
+      "unique_districts_count": 949,
+      "unique_pincodes_count": 19555,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {
+        "?": 1
+      },
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "bio_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 74557,
+          "min": 0,
+          "max": 743,
+          "sum": 4111011,
+          "mean": 8.222,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "bio_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 55237,
+          "min": 0,
+          "max": 549,
+          "sum": 3875758,
+          "mean": 7.7515,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "biometric",
+      "file_name": "api_data_aadhar_biometric_1500000_1861108.csv",
+      "relative_path": "biometric/api_data_aadhar_biometric_1500000_1861108.csv",
+      "source_path": "Dataset/api_data_aadhar_biometric/api_data_aadhar_biometric_1500000_1861108.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 15925073,
+      "file_size_mb": 15.1873,
+      "sha256": "4a6a4a52b57b2664cb3565e6c6a3ef945ddeecc71d45eb946bd29ebe78e8c5e1",
+      "row_count": 361108,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "bio_age_5_17",
+        "bio_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "bio_age_5_17": "int64",
+        "bio_age_17_": "int64"
+      },
+      "date_min": "2025-12-08",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 361108
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "bio_age_5_17": 0,
+        "bio_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 21306,
+      "cumulative_category_exact_duplicate_rows": 21736,
+      "potential_key_duplicates_within_file": 21306,
+      "cumulative_category_key_duplicates": 21736,
+      "unique_states_count": 53,
+      "unique_districts_count": 942,
+      "unique_pincodes_count": 19517,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "bio_age_5_17": {
+          "non_missing_count": 361108,
+          "valid_numeric_count": 361108,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 54665,
+          "min": 0,
+          "max": 723,
+          "sum": 2962219,
+          "mean": 8.2031,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "bio_age_17_": {
+          "non_missing_count": 361108,
+          "valid_numeric_count": 361108,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 44266,
+          "min": 0,
+          "max": 383,
+          "sum": 2664063,
+          "mean": 7.3775,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 361108,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "demographic",
+      "file_name": "api_data_aadhar_demographic_0_500000.csv",
+      "relative_path": "demographic/api_data_aadhar_demographic_0_500000.csv",
+      "source_path": "Dataset/api_data_aadhar_demographic/api_data_aadhar_demographic_0_500000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22131643,
+      "file_size_mb": 21.1064,
+      "sha256": "1f8fc1d5f36ee8d7488f0e8d9ceb2424ebfb4360486609dced6f64e5aa016bc2",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "date_min": "2025-03-01",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 81207,
+      "cumulative_category_exact_duplicate_rows": 81207,
+      "potential_key_duplicates_within_file": 81207,
+      "cumulative_category_key_duplicates": 81207,
+      "unique_states_count": 58,
+      "unique_districts_count": 955,
+      "unique_pincodes_count": 19607,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "demo_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 239666,
+          "min": 0,
+          "max": 2690,
+          "sum": 1437933,
+          "mean": 2.8759,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "demo_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 9262,
+          "min": 0,
+          "max": 15090,
+          "sum": 12857093,
+          "mean": 25.7142,
+          "extreme_high_count_ge_10000": 10,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": [
+            11133.0,
+            15090.0,
+            10548.0,
+            11142.0,
+            14732.0,
+            14314.0,
+            13407.0,
+            10497.0,
+            13408.0,
+            14147.0
+          ]
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "demographic",
+      "file_name": "api_data_aadhar_demographic_500000_1000000.csv",
+      "relative_path": "demographic/api_data_aadhar_demographic_500000_1000000.csv",
+      "source_path": "Dataset/api_data_aadhar_demographic/api_data_aadhar_demographic_500000_1000000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22080001,
+      "file_size_mb": 21.0571,
+      "sha256": "77d8f14de98fd7e2614e7083c9c12515eae31b61dcec8fa517e5bc24c8b5755e",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "date_min": "2025-03-01",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 0,
+      "cumulative_category_exact_duplicate_rows": 0,
+      "potential_key_duplicates_within_file": 0,
+      "cumulative_category_key_duplicates": 0,
+      "unique_states_count": 61,
+      "unique_districts_count": 964,
+      "unique_pincodes_count": 19613,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {
+        "100000": 1
+      },
+      "numeric_district_values": {
+        "100000": 1
+      },
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 1,
+        "total_invalid_count": 1,
+        "sample_invalid": [
+          "100000"
+        ]
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "demo_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 242312,
+          "min": 0,
+          "max": 1084,
+          "sum": 1086839,
+          "mean": 2.1737,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "demo_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 10467,
+          "min": 0,
+          "max": 16166,
+          "sum": 10112644,
+          "mean": 20.2253,
+          "extreme_high_count_ge_10000": 2,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": [
+            12985.0,
+            16166.0
+          ]
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 1,
+          "min": 100000,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": [
+            "100000"
+          ]
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "demographic",
+      "file_name": "api_data_aadhar_demographic_1000000_1500000.csv",
+      "relative_path": "demographic/api_data_aadhar_demographic_1000000_1500000.csv",
+      "source_path": "Dataset/api_data_aadhar_demographic/api_data_aadhar_demographic_1000000_1500000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22120454,
+      "file_size_mb": 21.0957,
+      "sha256": "6ee4d3de2a924c722274920aad04deee62c6c7e815c7500089df820d0f7da8e9",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "date_min": "2025-03-01",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 27829,
+      "cumulative_category_exact_duplicate_rows": 126938,
+      "potential_key_duplicates_within_file": 27829,
+      "cumulative_category_key_duplicates": 126938,
+      "unique_states_count": 56,
+      "unique_districts_count": 957,
+      "unique_pincodes_count": 19597,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "demo_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 239483,
+          "min": 0,
+          "max": 2690,
+          "sum": 1074320,
+          "mean": 2.1486,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "demo_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 10802,
+          "min": 0,
+          "max": 14314,
+          "sum": 9915426,
+          "mean": 19.8309,
+          "extreme_high_count_ge_10000": 5,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": [
+            14314.0,
+            13407.0,
+            10497.0,
+            13408.0,
+            14147.0
+          ]
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "demographic",
+      "file_name": "api_data_aadhar_demographic_1500000_2000000.csv",
+      "relative_path": "demographic/api_data_aadhar_demographic_1500000_2000000.csv",
+      "source_path": "Dataset/api_data_aadhar_demographic/api_data_aadhar_demographic_1500000_2000000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22100559,
+      "file_size_mb": 21.0767,
+      "sha256": "2fe05bd910cadef962fc68334ba67073c3f26b5964eb9e918bffc58e3aac22e1",
+      "row_count": 500000,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "date_min": "2025-03-01",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 0,
+      "cumulative_category_exact_duplicate_rows": 230420,
+      "potential_key_duplicates_within_file": 0,
+      "cumulative_category_key_duplicates": 230420,
+      "unique_states_count": 59,
+      "unique_districts_count": 963,
+      "unique_pincodes_count": 19607,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "demo_age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 239037,
+          "min": 0,
+          "max": 1196,
+          "sum": 1169280,
+          "mean": 2.3386,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "demo_age_17_": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 9829,
+          "min": 0,
+          "max": 16166,
+          "sum": 10660899,
+          "mean": 21.3218,
+          "extreme_high_count_ge_10000": 4,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": [
+            10410.0,
+            12985.0,
+            16166.0,
+            11243.0
+          ]
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110001,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "demographic",
+      "file_name": "api_data_aadhar_demographic_2000000_2071700.csv",
+      "relative_path": "demographic/api_data_aadhar_demographic_2000000_2071700.csv",
+      "source_path": "Dataset/api_data_aadhar_demographic/api_data_aadhar_demographic_2000000_2071700.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 3179152,
+      "file_size_mb": 3.0319,
+      "sha256": "9874b7e519e8d78f7e5aeba8f9a71e26ee1f1f8bd10db7e71b3ecff585e9efd6",
+      "row_count": 71700,
+      "column_count": 6,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "demo_age_5_17",
+        "demo_age_17_"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "demo_age_5_17": "int64",
+        "demo_age_17_": "int64"
+      },
+      "date_min": "2025-11-25",
+      "date_max": "2025-12-29",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 71700
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "demo_age_5_17": 0,
+        "demo_age_17_": 0
+      },
+      "exact_duplicate_rows_within_file": 0,
+      "cumulative_category_exact_duplicate_rows": 35036,
+      "potential_key_duplicates_within_file": 0,
+      "cumulative_category_key_duplicates": 35036,
+      "unique_states_count": 57,
+      "unique_districts_count": 926,
+      "unique_pincodes_count": 18506,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {
+        "100000": 1
+      },
+      "numeric_district_values": {
+        "100000": 1
+      },
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 1,
+        "total_invalid_count": 1,
+        "sample_invalid": [
+          "100000"
+        ]
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "demo_age_5_17": {
+          "non_missing_count": 71700,
+          "valid_numeric_count": 71700,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 35966,
+          "min": 0,
+          "max": 52,
+          "sum": 95052,
+          "mean": 1.3257,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "demo_age_17_": {
+          "non_missing_count": 71700,
+          "valid_numeric_count": 71700,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 1450,
+          "min": 0,
+          "max": 1608,
+          "sum": 885701,
+          "mean": 12.3529,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 71700,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 1,
+          "min": 100000,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": [
+            "100000"
+          ]
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "enrolment",
+      "file_name": "api_data_aadhar_enrolment_0_500000.csv",
+      "relative_path": "enrolment/api_data_aadhar_enrolment_0_500000.csv",
+      "source_path": "Dataset/api_data_aadhar_enrolment/api_data_aadhar_enrolment_0_500000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22805098,
+      "file_size_mb": 21.7486,
+      "sha256": "d4231a5115d48c234f618e6a26209e981190520bd365745dd09e7b553ada9a84",
+      "row_count": 500000,
+      "column_count": 7,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "age_0_5",
+        "age_5_17",
+        "age_18_greater"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "date_min": "2025-03-02",
+      "date_max": "2025-10-26",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "age_0_5": 0,
+        "age_5_17": 0,
+        "age_18_greater": 0
+      },
+      "exact_duplicate_rows_within_file": 6036,
+      "cumulative_category_exact_duplicate_rows": 6036,
+      "potential_key_duplicates_within_file": 6036,
+      "cumulative_category_key_duplicates": 6036,
+      "unique_states_count": 54,
+      "unique_districts_count": 971,
+      "unique_pincodes_count": 19302,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {
+        "100000": 9
+      },
+      "numeric_district_values": {
+        "100000": 9
+      },
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 9,
+        "total_invalid_count": 9,
+        "sample_invalid": [
+          "100000",
+          "100000",
+          "100000",
+          "100000"
+        ]
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "age_0_5": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 59966,
+          "min": 0,
+          "max": 2688,
+          "sum": 2020406,
+          "mean": 4.0408,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 261630,
+          "min": 0,
+          "max": 1812,
+          "sum": 1157841,
+          "mean": 2.3157,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_18_greater": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 480939,
+          "min": 0,
+          "max": 855,
+          "sum": 122779,
+          "mean": 0.2456,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 9,
+          "min": 100000,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": [
+            "100000",
+            "100000",
+            "100000",
+            "100000"
+          ]
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "enrolment",
+      "file_name": "api_data_aadhar_enrolment_500000_1000000.csv",
+      "relative_path": "enrolment/api_data_aadhar_enrolment_500000_1000000.csv",
+      "source_path": "Dataset/api_data_aadhar_enrolment/api_data_aadhar_enrolment_500000_1000000.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 22802001,
+      "file_size_mb": 21.7457,
+      "sha256": "5cf8eb0027dcd09b847f53681526fdec27de199505106db1593f6edc6074d212",
+      "row_count": 500000,
+      "column_count": 7,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "age_0_5",
+        "age_5_17",
+        "age_18_greater"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "date_min": "2025-10-26",
+      "date_max": "2025-12-31",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 500000
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "age_0_5": 0,
+        "age_5_17": 0,
+        "age_18_greater": 0
+      },
+      "exact_duplicate_rows_within_file": 15804,
+      "cumulative_category_exact_duplicate_rows": 15804,
+      "potential_key_duplicates_within_file": 15804,
+      "cumulative_category_key_duplicates": 15804,
+      "unique_states_count": 52,
+      "unique_districts_count": 940,
+      "unique_pincodes_count": 19338,
+      "whitespace_states": [],
+      "whitespace_districts": [
+        "Deeg "
+      ],
+      "numeric_state_values": {
+        "100000": 13
+      },
+      "numeric_district_values": {
+        "100000": 13
+      },
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 13,
+        "total_invalid_count": 13,
+        "sample_invalid": [
+          "100000",
+          "100000",
+          "100000"
+        ]
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "age_0_5": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 54250,
+          "min": 0,
+          "max": 210,
+          "sum": 1504814,
+          "mean": 3.0096,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_5_17": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 293271,
+          "min": 0,
+          "max": 97,
+          "sum": 541481,
+          "mean": 1.083,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_18_greater": {
+          "non_missing_count": 500000,
+          "valid_numeric_count": 500000,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 479224,
+          "min": 0,
+          "max": 318,
+          "sum": 44992,
+          "mean": 0.09,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 500000,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 13,
+          "min": 100000,
+          "max": 855456,
+          "negative_count": 0,
+          "sample_invalid": [
+            "100000",
+            "100000",
+            "100000"
+          ]
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    },
+    {
+      "category": "enrolment",
+      "file_name": "api_data_aadhar_enrolment_1000000_1006029.csv",
+      "relative_path": "enrolment/api_data_aadhar_enrolment_1000000_1006029.csv",
+      "source_path": "Dataset/api_data_aadhar_enrolment/api_data_aadhar_enrolment_1000000_1006029.csv",
+      "source_size_match": true,
+      "source_hash_match": true,
+      "file_size_bytes": 276186,
+      "file_size_mb": 0.2634,
+      "sha256": "f9e61fa824e7e98343756a21685dfb582d8fed8d260b1a624f7fca75826e5bb1",
+      "row_count": 6029,
+      "column_count": 7,
+      "columns": [
+        "date",
+        "state",
+        "district",
+        "pincode",
+        "age_0_5",
+        "age_5_17",
+        "age_18_greater"
+      ],
+      "has_column_whitespace": false,
+      "inferred_dtypes": {
+        "date": "date_string",
+        "state": "string",
+        "district": "string",
+        "pincode": "int64_identifier",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "pandas_chunk_dtypes": {
+        "date": "object",
+        "state": "object",
+        "district": "object",
+        "pincode": "int64",
+        "age_0_5": "int64",
+        "age_5_17": "int64",
+        "age_18_greater": "int64"
+      },
+      "date_min": "2025-12-31",
+      "date_max": "2025-12-31",
+      "invalid_date_count": 0,
+      "out_of_range_date_count": 0,
+      "sample_invalid_dates": [],
+      "sample_out_of_range_dates": [],
+      "date_format_counts": {
+        "DD-MM-YYYY": 6029
+      },
+      "total_missing_cells": 0,
+      "missing_pct": 0.0,
+      "missing_by_column": {
+        "date": 0,
+        "state": 0,
+        "district": 0,
+        "pincode": 0,
+        "age_0_5": 0,
+        "age_5_17": 0,
+        "age_18_greater": 0
+      },
+      "exact_duplicate_rows_within_file": 0,
+      "cumulative_category_exact_duplicate_rows": 1117,
+      "potential_key_duplicates_within_file": 0,
+      "cumulative_category_key_duplicates": 1117,
+      "unique_states_count": 37,
+      "unique_districts_count": 772,
+      "unique_pincodes_count": 5743,
+      "whitespace_states": [],
+      "whitespace_districts": [],
+      "numeric_state_values": {},
+      "numeric_district_values": {},
+      "non_alpha_district_values": {},
+      "pincode_issues": {
+        "non_numeric_count": 0,
+        "float_suffix_count": 0,
+        "invalid_length_count": 0,
+        "invalid_prefix_or_100000_count": 0,
+        "total_invalid_count": 0,
+        "sample_invalid": []
+      },
+      "negative_count_rows": 0,
+      "numeric_summary": {
+        "age_0_5": {
+          "non_missing_count": 6029,
+          "valid_numeric_count": 6029,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 1027,
+          "min": 0,
+          "max": 102,
+          "sum": 21745,
+          "mean": 3.6067,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_5_17": {
+          "non_missing_count": 6029,
+          "valid_numeric_count": 6029,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 1836,
+          "min": 0,
+          "max": 89,
+          "sum": 21062,
+          "mean": 3.4934,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "age_18_greater": {
+          "non_missing_count": 6029,
+          "valid_numeric_count": 6029,
+          "non_numeric_count": 0,
+          "fractional_count": 0,
+          "negative_count": 0,
+          "zero_count": 5641,
+          "min": 0,
+          "max": 9,
+          "sum": 582,
+          "mean": 0.0965,
+          "extreme_high_count_ge_10000": 0,
+          "sample_non_numeric": [],
+          "sample_negative": [],
+          "sample_extreme_high": []
+        },
+        "pincode": {
+          "non_missing_count": 6029,
+          "non_numeric_count": 0,
+          "float_suffix_count": 0,
+          "invalid_length_count": 0,
+          "invalid_prefix_or_100000_count": 0,
+          "min": 110003,
+          "max": 855116,
+          "negative_count": 0,
+          "sample_invalid": []
+        }
+      },
+      "schema_matches_category_baseline": true,
+      "schema_matches_expected": true
+    }
+  ]
+}

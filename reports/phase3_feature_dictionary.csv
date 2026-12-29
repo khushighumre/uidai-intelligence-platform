@@ -1,0 +1,103 @@
+Field,Description,Formula,Source,Grain,Missing-value policy
+date,Reporting calendar date,Parsed from raw DD-MM-YYYY,All,Daily (district/state/national/calendar),Never missing; invalid dates quarantined in Phase 2
+state,Canonical Indian State or Union Territory name (36 entities),State alias lookup from state_aliases.csv,All,District / State / Summary,Never missing; unmapped labels quarantined in Phase 2
+district,Canonical state-qualified district name,State-qualified lookup from district_aliases.csv,All,District / Summary,Never missing; placeholders quarantined in Phase 2
+biometric_observed,Indicator that biometric records exist for this key,True if key present in biometric aggregate,biometric,All daily tables,Boolean False when absent
+demographic_observed,Indicator that demographic records exist for this key,True if key present in demographic aggregate,demographic,All daily tables,Boolean False when absent
+enrolment_observed,Indicator that enrolment records exist for this key,True if key present in enrolment aggregate,enrolment,All daily tables,Boolean False when absent
+observed_source_count,Number of sources observed for this key (0 to 3),biometric_observed + demographic_observed + enrolment_observed,Derived,All daily tables,0 on unobserved calendar gap days
+all_sources_observed,Indicator that all three sources reported on this key,biometric_observed & demographic_observed & enrolment_observed,Derived,All daily tables,Boolean False when any source absent
+any_source_observed,Indicator that at least one source reported on this calendar day,biometric_observed | demographic_observed | enrolment_observed,Derived,district_calendar_features,Boolean False on unreported calendar gap days
+bio_age_5_17,Biometric updates for ages 5 to 17,SUM(bio_age_5_17),biometric,All daily tables,Preserved as pd.NA when biometric_observed is False
+bio_age_17_,Biometric updates for ages >17,SUM(bio_age_17_),biometric,All daily tables,Preserved as pd.NA when biometric_observed is False
+total_bio,Total biometric update operations,bio_age_5_17 + bio_age_17_,biometric,All daily tables,Preserved as pd.NA when biometric_observed is False
+demo_age_5_17,Demographic updates for ages 5 to 17,SUM(demo_age_5_17),demographic,All daily tables,Preserved as pd.NA when demographic_observed is False
+demo_age_17_,Demographic updates for ages >17,SUM(demo_age_17_),demographic,All daily tables,Preserved as pd.NA when demographic_observed is False
+total_demo,Total demographic update operations,demo_age_5_17 + demo_age_17_,demographic,All daily tables,Preserved as pd.NA when demographic_observed is False
+age_0_5,New Aadhaar enrolments for ages 0 to 5,SUM(age_0_5),enrolment,All daily tables,Preserved as pd.NA when enrolment_observed is False
+age_5_17,New Aadhaar enrolments for ages 5 to 17,SUM(age_5_17),enrolment,All daily tables,Preserved as pd.NA when enrolment_observed is False
+age_18_greater,New Aadhaar enrolments for ages >=18,SUM(age_18_greater),enrolment,All daily tables,Preserved as pd.NA when enrolment_observed is False
+total_enroll,Total new Aadhaar enrolment operations,age_0_5 + age_5_17 + age_18_greater,enrolment,All daily tables,Preserved as pd.NA when enrolment_observed is False
+total_operations,"Total operational events across observed categories (event count, not unique individuals)","coalesce(total_bio,0) + coalesce(total_demo,0) + coalesce(total_enroll,0) when any source observed",Derived,All daily tables,Preserved as pd.NA on calendar gap days where any_source_observed is False
+total_operations_all_sources,Total operational events restricted to keys where all 3 sources reported,total_bio + total_demo + total_enroll when all_sources_observed is True,Derived,All daily tables,pd.NA whenever any of the 3 sources is unobserved
+bio_to_enroll_ratio,Ratio of biometric updates to new enrolments,total_bio / total_enroll,biometric + enrolment,All daily tables,NaN if either source unobserved or total_enroll == 0
+demo_to_enroll_ratio,Ratio of demographic updates to new enrolments,total_demo / total_enroll,demographic + enrolment,All daily tables,NaN if either source unobserved or total_enroll == 0
+child_enrollment_share,Share of new enrolments aged 0-5,age_0_5 / total_enroll,enrolment,All daily tables,NaN if enrolment unobserved or total_enroll == 0
+school_age_enrollment_share,Share of new enrolments aged 5-17,age_5_17 / total_enroll,enrolment,All daily tables,NaN if enrolment unobserved or total_enroll == 0
+adult_enrollment_share,Share of new enrolments aged 18+,age_18_greater / total_enroll,enrolment,All daily tables,NaN if enrolment unobserved or total_enroll == 0
+bio_child_share,Share of biometric updates aged 5-17,bio_age_5_17 / total_bio,biometric,All daily tables,NaN if biometric unobserved or total_bio == 0
+bio_adult_share,Share of biometric updates aged >17,bio_age_17_ / total_bio,biometric,All daily tables,NaN if biometric unobserved or total_bio == 0
+demo_child_share,Share of demographic updates aged 5-17,demo_age_5_17 / total_demo,demographic,All daily tables,NaN if demographic unobserved or total_demo == 0
+demo_adult_share,Share of demographic updates aged >17,demo_age_17_ / total_demo,demographic,All daily tables,NaN if demographic unobserved or total_demo == 0
+active_pincodes,Distinct pincodes with positive operational activity (>0) on that date across all sources,COUNT(DISTINCT pincode where category total > 0),All,Daily / District Summary,pd.NA on calendar gap days where any_source_observed is False
+observed_pincodes,Distinct pincodes present in reporting records on that date (including zero-count rows),COUNT(DISTINCT pincode),All,Daily / District Summary,pd.NA on calendar gap days
+active_pincodes_bio,Distinct pincodes with positive biometric activity on that date,COUNT(DISTINCT pincode where total_bio > 0),biometric,District daily,pd.NA when biometric_observed is False
+active_pincodes_demo,Distinct pincodes with positive demographic activity on that date,COUNT(DISTINCT pincode where total_demo > 0),demographic,District daily,pd.NA when demographic_observed is False
+active_pincodes_enroll,Distinct pincodes with positive enrolment activity on that date,COUNT(DISTINCT pincode where total_enroll > 0),enrolment,District daily,pd.NA when enrolment_observed is False
+pincode_multi_state_count,Distinct pincodes flagged as spanning >1 state (border/reorganization overlaps),COUNT(DISTINCT pincode where pincode_multi_state_flag == True),All,Daily / District Summary,pd.NA on calendar gap days
+observed_districts,Distinct reporting districts observed on that date,COUNT(DISTINCT district),All,State / National daily,Never missing on observed rows
+observed_states,Distinct reporting states observed on that date,COUNT(DISTINCT state),All,National daily,Never missing on observed rows
+district_reporting_days,Total observed reporting dates for the district across the study period,COUNT(DISTINCT date where any_source_observed),Derived,District daily / Calendar,Static per-district count
+district_active_days,Total observed dates with positive operational volume (total_operations > 0),COUNT(DISTINCT date where total_operations > 0),Derived,District daily / Calendar / Summary,Static per-district count
+enroll_per_active_pincode,Average enrolments per active pincode on that date,total_enroll / active_pincodes,enrolment + All,All daily tables,NaN when enrolment unobserved or active_pincodes == 0
+bio_per_active_pincode,Average biometric updates per active pincode on that date,total_bio / active_pincodes,biometric + All,All daily tables,NaN when biometric unobserved or active_pincodes == 0
+demo_per_active_pincode,Average demographic updates per active pincode on that date,total_demo / active_pincodes,demographic + All,All daily tables,NaN when demographic unobserved or active_pincodes == 0
+day_of_week,Day of week integer (0=Monday .. 6=Sunday),date.dt.dayofweek,date,All daily tables,Never missing
+day_name,English day name,date.dt.day_name(),date,All daily tables,Never missing
+is_weekend,Weekend indicator (Saturday or Sunday),day_of_week >= 5,date,All daily tables,Never missing
+month,Calendar month (1..12),date.dt.month,date,All daily tables,Never missing
+quarter,Calendar quarter (1..4),date.dt.quarter,date,All daily tables,Never missing
+day_of_month,Day of month (1..31),date.dt.day,date,All daily tables,Never missing
+is_month_start,First day of calendar month indicator,date.dt.is_month_start,date,All daily tables,Never missing
+is_month_end,Last day of calendar month indicator,date.dt.is_month_end,date,All daily tables,Never missing
+total_enroll_lag_1,total_enroll 1 calendar day prior within same group,shift(1) on total_enroll over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-1 calendar day unobserved or out of range
+total_enroll_lag_7,total_enroll 7 calendar days prior within same group,shift(7) on total_enroll over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-7 calendar day unobserved or out of range
+total_enroll_lag_14,total_enroll 14 calendar days prior within same group,shift(14) on total_enroll over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-14 calendar day unobserved or out of range
+total_enroll_rolling_mean_7,Strictly past 7-calendar-day rolling mean of total_enroll (excludes date t),"shift(1).rolling(7, min_periods=7).mean() on total_enroll",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_enroll_rolling_std_7,Strictly past 7-calendar-day rolling sample std of total_enroll (excludes date t),"shift(1).rolling(7, min_periods=7).std() on total_enroll",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_enroll_rolling_mean_14,Strictly past 14-calendar-day rolling mean of total_enroll (excludes date t),"shift(1).rolling(14, min_periods=14).mean() on total_enroll",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+total_enroll_rolling_std_14,Strictly past 14-calendar-day rolling sample std of total_enroll (excludes date t),"shift(1).rolling(14, min_periods=14).std() on total_enroll",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+total_bio_lag_1,total_bio 1 calendar day prior within same group,shift(1) on total_bio over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-1 calendar day unobserved or out of range
+total_bio_lag_7,total_bio 7 calendar days prior within same group,shift(7) on total_bio over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-7 calendar day unobserved or out of range
+total_bio_lag_14,total_bio 14 calendar days prior within same group,shift(14) on total_bio over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-14 calendar day unobserved or out of range
+total_bio_rolling_mean_7,Strictly past 7-calendar-day rolling mean of total_bio (excludes date t),"shift(1).rolling(7, min_periods=7).mean() on total_bio",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_bio_rolling_std_7,Strictly past 7-calendar-day rolling sample std of total_bio (excludes date t),"shift(1).rolling(7, min_periods=7).std() on total_bio",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_bio_rolling_mean_14,Strictly past 14-calendar-day rolling mean of total_bio (excludes date t),"shift(1).rolling(14, min_periods=14).mean() on total_bio",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+total_bio_rolling_std_14,Strictly past 14-calendar-day rolling sample std of total_bio (excludes date t),"shift(1).rolling(14, min_periods=14).std() on total_bio",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+total_demo_lag_1,total_demo 1 calendar day prior within same group,shift(1) on total_demo over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-1 calendar day unobserved or out of range
+total_demo_lag_7,total_demo 7 calendar days prior within same group,shift(7) on total_demo over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-7 calendar day unobserved or out of range
+total_demo_lag_14,total_demo 14 calendar days prior within same group,shift(14) on total_demo over contiguous calendar,Derived,District / State / National / Calendar,NaN if t-14 calendar day unobserved or out of range
+total_demo_rolling_mean_7,Strictly past 7-calendar-day rolling mean of total_demo (excludes date t),"shift(1).rolling(7, min_periods=7).mean() on total_demo",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_demo_rolling_std_7,Strictly past 7-calendar-day rolling sample std of total_demo (excludes date t),"shift(1).rolling(7, min_periods=7).std() on total_demo",Derived,District / State / National / Calendar,NaN if any of prior 7 calendar days is missing
+total_demo_rolling_mean_14,Strictly past 14-calendar-day rolling mean of total_demo (excludes date t),"shift(1).rolling(14, min_periods=14).mean() on total_demo",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+total_demo_rolling_std_14,Strictly past 14-calendar-day rolling sample std of total_demo (excludes date t),"shift(1).rolling(14, min_periods=14).std() on total_demo",Derived,District / State / National / Calendar,NaN if any of prior 14 calendar days is missing
+first_observed_date,Earliest reporting date observed for the district,MIN(date) over observed days,All,District Summary,Never missing
+last_observed_date,Latest reporting date observed for the district,MAX(date) over observed days,All,District Summary,Never missing
+active_reporting_days,Observed dates count for district in >=1 source,COUNT(DISTINCT date),All,District Summary,Never missing
+biometric_observed_days,Observed reporting day count in biometric source,SUM(biometric_observed),biometric,District Summary,0 if biometric never observed in district
+demographic_observed_days,Observed reporting day count in demographic source,SUM(demographic_observed),demographic,District Summary,0 if demographic never observed in district
+enrolment_observed_days,Observed reporting day count in enrolment source,SUM(enrolment_observed),enrolment,District Summary,0 if enrolment never observed in district
+all_sources_observed_days,Days where all three sources were simultaneously observed,SUM(all_sources_observed),Derived,District Summary,0 if never simultaneously observed
+total_enroll_sum,Cumulative enrolment volume over observed enrolment days,SUM(total_enroll),enrolment,District Summary,pd.NA when enrolment_observed_days == 0
+total_bio_sum,Cumulative biometric volume over observed biometric days,SUM(total_bio),biometric,District Summary,pd.NA when biometric_observed_days == 0
+total_demo_sum,Cumulative demographic volume over observed demographic days,SUM(total_demo),demographic,District Summary,pd.NA when demographic_observed_days == 0
+total_operations_sum,Cumulative operational events across observed days,SUM(total_operations),Derived,District Summary,Never missing
+enroll_daily_mean,Mean daily enrolment total over observed days,MEAN(total_enroll) on observed days,enrolment,District Summary,NaN when enrolment_observed_days == 0
+enroll_daily_median,Median daily enrolment total over observed days,MEDIAN(total_enroll) on observed days,enrolment,District Summary,NaN when enrolment_observed_days == 0
+enroll_daily_std,Sample std of daily enrolment total over observed days,STD(total_enroll) on observed days,enrolment,District Summary,NaN when enrolment_observed_days < 2
+enroll_max_daily,Maximum daily enrolment total over observed days,MAX(total_enroll) on observed days,enrolment,District Summary,NaN when enrolment_observed_days == 0
+enroll_min_daily,Minimum daily enrolment total over observed days,MIN(total_enroll) on observed days,enrolment,District Summary,NaN when enrolment_observed_days == 0
+bio_daily_mean,Mean daily biometric total over observed days,MEAN(total_bio) on observed days,biometric,District Summary,NaN when biometric_observed_days == 0
+bio_daily_median,Median daily biometric total over observed days,MEDIAN(total_bio) on observed days,biometric,District Summary,NaN when biometric_observed_days == 0
+bio_daily_std,Sample std of daily biometric total over observed days,STD(total_bio) on observed days,biometric,District Summary,NaN when biometric_observed_days < 2
+bio_max_daily,Maximum daily biometric total over observed days,MAX(total_bio) on observed days,biometric,District Summary,NaN when biometric_observed_days == 0
+bio_min_daily,Minimum daily biometric total over observed days,MIN(total_bio) on observed days,biometric,District Summary,NaN when biometric_observed_days == 0
+demo_daily_mean,Mean daily demographic total over observed days,MEAN(total_demo) on observed days,demographic,District Summary,NaN when demographic_observed_days == 0
+demo_daily_median,Median daily demographic total over observed days,MEDIAN(total_demo) on observed days,demographic,District Summary,NaN when demographic_observed_days == 0
+demo_daily_std,Sample std of daily demographic total over observed days,STD(total_demo) on observed days,demographic,District Summary,NaN when demographic_observed_days < 2
+demo_max_daily,Maximum daily demographic total over observed days,MAX(total_demo) on observed days,demographic,District Summary,NaN when demographic_observed_days == 0
+demo_min_daily,Minimum daily demographic total over observed days,MIN(total_demo) on observed days,demographic,District Summary,NaN when demographic_observed_days == 0
+total_calendar_days,Total calendar span in days across study period,(max_date - min_date).days + 1,Derived,District Summary,Never missing
+missing_calendar_days,Calendar days with no reporting in any source,total_calendar_days - active_reporting_days,Derived,District Summary,Never missing
+reporting_coverage_pct,Percentage of calendar days with >=1 reporting source,active_reporting_days / total_calendar_days * 100,Derived,District Summary,Never missing
+mean_daily_active_pincodes,Mean distinct active pincodes per observed reporting day,MEAN(active_pincodes) over observed days,All,District Summary,Never missing

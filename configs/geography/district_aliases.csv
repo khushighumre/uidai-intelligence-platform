@@ -1,0 +1,246 @@
+canonical_state,raw_district,canonical_district,mapping_type,notes
+Andaman And Nicobar Islands,Nicobars,Nicobar,spelling_variant,Plural variant of Nicobar
+Andhra Pradesh,Ananthapur,Anantapur,spelling_variant,Spelling variant of Anantapur
+Andhra Pradesh,Ananthapuramu,Anantapur,official_variant,Unified spelling with Anantapur
+Andhra Pradesh,Cuddapah,Y.S.R. Kadapa,historical_name,Renamed to Y.S.R. Kadapa
+Andhra Pradesh,Y. S. R,Y.S.R. Kadapa,abbreviation_variant,Abbreviated YSR Kadapa
+Andhra Pradesh,Nellore,Sri Potti Sriramulu Nellore,short_name,Short name for SPSR Nellore
+Andhra Pradesh,Spsr Nellore,Sri Potti Sriramulu Nellore,abbreviation_variant,Abbreviated SPSR Nellore
+Andhra Pradesh,Visakhapatanam,Visakhapatnam,spelling_variant,Single-row spelling typo
+Andhra Pradesh,chittoor,Chittoor,case_variant,Lowercase variant
+Andhra Pradesh,Karim Nagar,Karimnagar,spacing_variant,Spacing variant
+Andhra Pradesh,Mahabub Nagar,Mahabubnagar,spacing_variant,Spacing variant
+Andhra Pradesh,Mahbubnagar,Mahabubnagar,spelling_variant,Spelling variant
+Andhra Pradesh,K.V.Rangareddy,Rangareddy,prefix_punctuation_variant,K.V. prefix variant
+Andhra Pradesh,K.v. Rangareddy,Rangareddy,prefix_punctuation_variant,K.v. prefix variant
+Andhra Pradesh,Rangareddi,Rangareddy,spelling_variant,Older transliteration variant
+Andhra Pradesh,rangareddi,Rangareddy,case_and_spelling_variant,Lowercase older transliteration
+Assam,Marigaon,Morigaon,spelling_variant,Official transliteration Morigaon
+Assam,North Cachar Hills,Dima Hasao,historical_name,Renamed to Dima Hasao
+Assam,Sibsagar,Sivasagar,spelling_variant,Official transliteration Sivasagar
+Assam,Tamulpur District,Tamulpur,suffix_variant,Redundant 'District' suffix
+Bihar,Aurangabad(BH),Aurangabad,disambiguation_suffix,State disambiguation suffix in Bihar
+Bihar,Aurangabad(bh),Aurangabad,disambiguation_suffix_case,Lowercase state suffix in Bihar
+Bihar,Bhabua,Kaimur (Bhabua),short_name,Town name for Kaimur (Bhabua)
+Bihar,Monghyr,Munger,historical_name,Historical spelling of Munger
+Bihar,Purba Champaran,East Champaran,transliteration_variant,Hindi transliteration of East Champaran
+Bihar,Purbi Champaran,East Champaran,transliteration_variant,Typo transliteration of East Champaran
+Bihar,Pashchim Champaran,West Champaran,transliteration_variant,Hindi transliteration of West Champaran
+Bihar,Purnea,Purnia,spelling_variant,Historical spelling of Purnia
+Bihar,Samstipur,Samastipur,spelling_variant,Missing 'a' typo
+Bihar,Sheikpura,Sheikhpura,spelling_variant,Missing 'h' typo
+Chhattisgarh,Dakshin Bastar Dantewada,Dantewada,official_prefix_variant,Full vs short name for Dantewada
+Chhattisgarh,Uttar Bastar Kanker,Kanker,official_prefix_variant,Full vs short name for Kanker
+Chhattisgarh,Gaurela-pendra-marwahi,Gaurela-Pendra-Marwahi,case_variant,Hyphenated casing standardization
+Chhattisgarh,Gaurella Pendra Marwahi,Gaurela-Pendra-Marwahi,spelling_and_spacing_variant,Double-l and spacing variant
+Chhattisgarh,Janjgir - Champa,Janjgir-Champa,punctuation_spacing_variant,Spaced hyphen variant
+Chhattisgarh,Janjgir Champa,Janjgir-Champa,spacing_variant,Un-hyphenated variant
+Chhattisgarh,Janjgir-champa,Janjgir-Champa,case_variant,Casing variant
+Chhattisgarh,Kabeerdham,Kabirdham,spelling_variant,Double-e transliteration
+Chhattisgarh,Kawardha,Kabirdham,historical_name,Old name for Kabirdham
+Chhattisgarh,ManendragarhChirmiriBharatpur,Manendragarh-Chirmiri-Bharatpur,concatenated_variant,Missing hyphens
+Chhattisgarh,Manendragarh–Chirmiri–Bharatpur,Manendragarh-Chirmiri-Bharatpur,unicode_dash_variant,En-dash normalized to ASCII hyphen
+Chhattisgarh,Mohalla-Manpur-Ambagarh Chowki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,Mohalla vs Mohla spelling variant
+Chhattisgarh,Mohla-Manpur-Ambagarh Chouki,Mohla-Manpur-Ambagarh Chowki,spelling_variant,Chouki vs Chowki spelling variant
+Dadra And Nagar Haveli And Daman And Diu,Dadra & Nagar Haveli,Dadra and Nagar Haveli,punctuation_variant,Ampersand variant
+Dadra And Nagar Haveli And Daman And Diu,Dadra And Nagar Haveli,Dadra and Nagar Haveli,case_variant,Title-cased 'And' variant
+Delhi,North East,North East Delhi,short_name,Short name for North East Delhi
+Delhi,North East   *,North East Delhi,asterisk_marker,Administrative asterisk marker
+Gujarat,Ahmadabad,Ahmedabad,spelling_variant,Official vs common spelling
+Gujarat,Banas Kantha,Banaskantha,spacing_variant,Spaced variant
+Gujarat,Dohad,Dahod,spelling_variant,Older spelling of Dahod
+Gujarat,The Dangs,Dang,article_plural_variant,Article and plural variant
+Gujarat,Panch Mahals,Panchmahals,spacing_variant,Spaced variant
+Gujarat,Sabar Kantha,Sabarkantha,spacing_variant,Spaced variant
+Gujarat,Surendra Nagar,Surendranagar,spacing_variant,Spaced variant
+Haryana,Gurgaon,Gurugram,historical_name,Renamed to Gurugram
+Haryana,Jhajjar *,Jhajjar,asterisk_marker,Administrative asterisk marker
+Haryana,Mewat,Nuh,historical_name,Renamed to Nuh
+Haryana,Yamuna Nagar,Yamunanagar,spacing_variant,Spaced variant
+Himachal Pradesh,Lahul & Spiti,Lahaul and Spiti,spelling_punctuation_variant,Lahul and ampersand variant
+Himachal Pradesh,Lahul and Spiti,Lahaul and Spiti,spelling_variant,Lahul vs Lahaul spelling
+Jammu And Kashmir,Badgam,Budgam,spelling_variant,Alternative transliteration
+Jammu And Kashmir,Bandipore,Bandipora,spelling_variant,Spelling variant
+Jammu And Kashmir,Bandipur,Bandipora,spelling_variant,State-qualified Bandipora (J&K only)
+Jammu And Kashmir,Baramula,Baramulla,spelling_variant,Single-l spelling variant
+Jammu And Kashmir,Leh (ladakh),Leh,parenthetical_variant,Legacy Ladakh suffix
+Jammu And Kashmir,Punch,Poonch,spelling_variant,Transliteration variant
+Jammu And Kashmir,punch,Poonch,case_and_spelling_variant,Lowercase transliteration variant
+Jammu And Kashmir,Rajauri,Rajouri,spelling_variant,Spelling variant
+Jammu And Kashmir,Shupiyan,Shopian,spelling_variant,Alternative transliteration
+Jammu And Kashmir,udhampur,Udhampur,case_variant,Lowercase variant
+Jharkhand,Bokaro *,Bokaro,asterisk_marker,Administrative asterisk marker
+Jharkhand,East Singhbum,East Singhbhum,spelling_variant,Missing 'h' typo
+Jharkhand,Purbi Singhbhum,East Singhbhum,transliteration_variant,Hindi transliteration of East Singhbhum
+Jharkhand,Pashchimi Singhbhum,West Singhbhum,transliteration_variant,Hindi transliteration of West Singhbhum
+Jharkhand,Garhwa *,Garhwa,asterisk_marker,Administrative asterisk marker
+Jharkhand,Hazaribag,Hazaribagh,spelling_variant,Missing 'h' variant
+Jharkhand,Kodarma,Koderma,spelling_variant,Spelling variant
+Jharkhand,Pakaur,Pakur,spelling_variant,Spelling variant
+Jharkhand,Palamau,Palamu,spelling_variant,Historical spelling
+Jharkhand,Sahebganj,Sahibganj,spelling_variant,Spelling variant
+Jharkhand,Seraikela-kharsawan,Seraikela-Kharsawan,case_variant,Casing variant
+Karnataka,Bagalkot *,Bagalkot,asterisk_marker,Administrative asterisk marker
+Karnataka,Bellary,Ballari,historical_name,Renamed to Ballari
+Karnataka,Bangalore,Bengaluru,historical_name,Renamed to Bengaluru
+Karnataka,Bangalore Rural,Bengaluru Rural,historical_name,Renamed to Bengaluru Rural
+Karnataka,Belgaum,Belagavi,historical_name,Renamed to Belagavi
+Karnataka,Bijapur,Vijayapura,historical_name,State-qualified Karnataka Bijapur -> Vijayapura
+Karnataka,Bijapur(KAR),Vijayapura,disambiguation_suffix,State-qualified Karnataka Bijapur(KAR) -> Vijayapura
+Karnataka,Chamarajanagar *,Chamarajanagar,asterisk_marker,Administrative asterisk marker
+Karnataka,Chamrajanagar,Chamarajanagar,spelling_variant,Missing 'a' typo
+Karnataka,Chamrajnagar,Chamarajanagar,spelling_variant,Missing 'a' typo
+Karnataka,Chickmagalur,Chikkamagaluru,historical_name,Old spelling of Chikkamagaluru
+Karnataka,Chikmagalur,Chikkamagaluru,historical_name,Old spelling of Chikkamagaluru
+Karnataka,Davangere,Davanagere,spelling_variant,Spelling variant
+Karnataka,Gadag *,Gadag,asterisk_marker,Administrative asterisk marker
+Karnataka,Gulbarga,Kalaburagi,historical_name,Renamed to Kalaburagi
+Karnataka,Hasan,Hassan,spelling_variant,Single-s typo
+Karnataka,Haveri *,Haveri,asterisk_marker,Administrative asterisk marker
+Karnataka,Mysore,Mysuru,historical_name,Renamed to Mysuru
+Karnataka,Ramanagar,Ramanagara,spelling_variant,Spelling variant
+Karnataka,Shimoga,Shivamogga,historical_name,Renamed to Shivamogga
+Karnataka,Tumkur,Tumakuru,historical_name,Renamed to Tumakuru
+Karnataka,Udupi *,Udupi,asterisk_marker,Administrative asterisk marker
+Karnataka,yadgir,Yadgir,case_variant,Lowercase variant
+Kerala,Kasargod,Kasaragod,spelling_variant,Missing 'a' variant
+Madhya Pradesh,Ashok Nagar,Ashoknagar,spacing_variant,Spaced variant
+Madhya Pradesh,East Nimar,Khandwa,historical_name,Official historical alias for Khandwa
+Madhya Pradesh,Harda *,Harda,asterisk_marker,Administrative asterisk marker
+Madhya Pradesh,Hoshangabad,Narmadapuram,historical_name,Renamed to Narmadapuram
+Madhya Pradesh,Narsimhapur,Narsinghpur,spelling_variant,Transliteration variant
+Madhya Pradesh,West Nimar,Khargone,historical_name,Official historical alias for Khargone
+Maharashtra,Ahmadnagar,Ahilyanagar,historical_name,Renamed to Ahilyanagar
+Maharashtra,Ahmed Nagar,Ahilyanagar,historical_name_spacing,Renamed to Ahilyanagar
+Maharashtra,Ahmednagar,Ahilyanagar,historical_name,Renamed to Ahilyanagar
+Maharashtra,Aurangabad,Chhatrapati Sambhajinagar,historical_name,State-qualified Maharashtra Aurangabad -> Chhatrapati Sambhajinagar
+Maharashtra,Chatrapati Sambhaji Nagar,Chhatrapati Sambhajinagar,spelling_and_spacing_variant,Spelling and spacing variant
+Maharashtra,Bid,Beed,spelling_variant,Official transliteration variant
+Maharashtra,Buldana,Buldhana,spelling_variant,Missing 'h' variant
+Maharashtra,Dist : Thane,Thane,prefix_marker,Redundant 'Dist :' prefix
+Maharashtra,Gondia,Gondiya,spelling_variant,Spelling variant
+Maharashtra,Gondiya *,Gondiya,asterisk_marker,Administrative asterisk marker
+Maharashtra,Hingoli *,Hingoli,asterisk_marker,Administrative asterisk marker
+Maharashtra,Mumbai( Sub Urban ),Mumbai Suburban,punctuation_spacing_variant,Parenthesized spacing variant
+Maharashtra,Nandurbar *,Nandurbar,asterisk_marker,Administrative asterisk marker
+Maharashtra,Osmanabad,Dharashiv,historical_name,Renamed to Dharashiv
+Maharashtra,Raigarh,Raigad,spelling_variant,State-qualified Maharashtra Raigarh -> Raigad
+Maharashtra,Raigarh(MH),Raigad,disambiguation_suffix,State-qualified Maharashtra Raigarh(MH) -> Raigad
+Maharashtra,Washim *,Washim,asterisk_marker,Administrative asterisk marker
+Mizoram,Mammit,Mamit,spelling_variant,Double-m typo
+Odisha,ANGUL,Angul,case_variant,Uppercase variant
+Odisha,ANUGUL,Angul,case_and_spelling_variant,Uppercase alternative spelling
+Odisha,Anugal,Angul,spelling_variant,Spelling variant
+Odisha,Anugul,Angul,spelling_variant,Alternative transliteration
+Odisha,Anugul  *,Angul,asterisk_marker,Administrative asterisk marker
+Odisha,BALANGIR,Balangir,case_variant,Uppercase variant
+Odisha,Baleswar,Baleshwar,spelling_variant,Missing 'h' variant
+Odisha,Baudh,Boudh,spelling_variant,Spelling variant
+Odisha,Bhadrak(R),Bhadrak,suffix_variant,Rural suffix (R)
+Odisha,Debagarh,Deogarh,spelling_variant,Alternative transliteration
+Odisha,JAJPUR,Jajpur,case_variant,Uppercase variant
+Odisha,Jajapur,Jajpur,spelling_variant,Alternative transliteration
+Odisha,Jajapur  *,Jajpur,asterisk_marker,Administrative asterisk marker
+Odisha,jajpur,Jajpur,case_variant,Lowercase variant
+Odisha,Kendrapara *,Kendrapara,asterisk_marker,Administrative asterisk marker
+Odisha,Khorda,Khordha,spelling_variant,Missing 'h' variant
+Odisha,Khordha  *,Khordha,asterisk_marker,Administrative asterisk marker
+Odisha,NAYAGARH,Nayagarh,case_variant,Uppercase variant
+Odisha,NUAPADA,Nuapada,case_variant,Uppercase variant
+Odisha,Nabarangapur,Nabarangpur,spelling_variant,Spelling variant
+Odisha,Sonapur,Subarnapur,historical_name,Alternative name for Subarnapur
+Odisha,Sundergarh,Sundargarh,spelling_variant,Spelling variant
+Puducherry,Pondicherry,Puducherry,historical_name,Renamed to Puducherry
+Punjab,Ferozepur,Firozpur,spelling_variant,Alternative transliteration
+Punjab,Muktsar,Sri Muktsar Sahib,short_name,Renamed to Sri Muktsar Sahib
+Punjab,Nawanshahr,Shaheed Bhagat Singh Nagar,historical_name,Renamed to Shaheed Bhagat Singh Nagar
+Punjab,S.A.S Nagar,SAS Nagar (Mohali),abbreviation_variant,Abbreviated SAS Nagar
+Punjab,S.A.S Nagar(Mohali),SAS Nagar (Mohali),punctuation_spacing_variant,Dots and spacing variant
+Rajasthan,Chittaurgarh,Chittorgarh,spelling_variant,Spelling variant
+Rajasthan,Dhaulpur,Dholpur,spelling_variant,Spelling variant
+Rajasthan,Jalor,Jalore,spelling_variant,Spelling variant
+Rajasthan,Jhunjhunun,Jhunjhunu,spelling_variant,Trailing 'n' variant
+Sikkim,East,East Sikkim,short_name,Short direction name in Sikkim
+Sikkim,North,North Sikkim,short_name,Short direction name in Sikkim
+Sikkim,South,South Sikkim,short_name,Short direction name in Sikkim
+Sikkim,West,West Sikkim,short_name,Short direction name in Sikkim
+Tamil Nadu,Kanchipuram,Kancheepuram,spelling_variant,Spelling variant
+Tamil Nadu,Kanyakumari,Kanniyakumari,spelling_variant,Official transliteration
+Tamil Nadu,Namakkal   *,Namakkal,asterisk_marker,Administrative asterisk marker
+Tamil Nadu,Thiruvallur,Tiruvallur,spelling_variant,Spelling variant
+Tamil Nadu,Tiruvarur,Thiruvarur,spelling_variant,Spelling variant
+Tamil Nadu,Tirupathur,Tirupattur,spelling_variant,Spelling variant
+Tamil Nadu,Tuticorin,Thoothukkudi,historical_name,Renamed to Thoothukkudi
+Tamil Nadu,Villupuram,Viluppuram,spelling_variant,Spelling variant
+Telangana,Jangoan,Jangaon,spelling_variant,Transposition typo
+Telangana,K.v. Rangareddy,Rangareddy,prefix_variant,K.v. prefix variant
+Telangana,Ranga Reddy,Rangareddy,spacing_variant,Spaced variant
+Telangana,Medchal Malkajgiri,Medchal-Malkajgiri,spacing_variant,Missing hyphen
+Telangana,Medchal-malkajgiri,Medchal-Malkajgiri,case_variant,Casing variant
+Telangana,Medchal?malkajgiri,Medchal-Malkajgiri,encoding_corruption,Corrupted dash replaced with ?
+Telangana,Medchalâˆ’malkajgiri,Medchal-Malkajgiri,encoding_corruption,UTF-8/Latin-1 mojibake of minus sign
+Telangana,Medchal−malkajgiri,Medchal-Malkajgiri,unicode_dash_variant,Unicode minus sign normalized to ASCII hyphen
+Telangana,Warangal (urban),Warangal Urban,punctuation_case_variant,Parenthesized Urban variant
+Telangana,Yadadri.,Yadadri Bhuvanagiri,abbreviation_punctuation,Abbreviated name with trailing period
+Tripura,Dhalai  *,Dhalai,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Allahabad,Prayagraj,historical_name,Renamed to Prayagraj
+Uttar Pradesh,Auraiya *,Auraiya,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Baghpat *,Baghpat,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Bagpat,Baghpat,spelling_variant,Missing 'h' variant
+Uttar Pradesh,Bara Banki,Barabanki,spacing_variant,Spaced variant
+Uttar Pradesh,Bulandshahar,Bulandshahr,spelling_variant,Spelling variant
+Uttar Pradesh,Chandauli *,Chandauli,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Chitrakoot *,Chitrakoot,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Faizabad,Ayodhya,historical_name,Renamed to Ayodhya
+Uttar Pradesh,Gautam Buddha Nagar *,Gautam Buddha Nagar,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Jyotiba Phule Nagar,Amroha,historical_name,Renamed to Amroha
+Uttar Pradesh,Jyotiba Phule Nagar *,Amroha,historical_name_asterisk,Renamed to Amroha with asterisk marker
+Uttar Pradesh,Kushi Nagar,Kushinagar,spacing_variant,Spaced variant
+Uttar Pradesh,Kushinagar *,Kushinagar,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Mahoba *,Mahoba,asterisk_marker,Administrative asterisk marker
+Uttar Pradesh,Mahrajganj,Maharajganj,spelling_variant,Missing 'a' typo
+Uttar Pradesh,Rae Bareli,Raebareli,spacing_variant,Spaced variant
+Uttar Pradesh,Sant Ravidas Nagar,Bhadohi,historical_name,Renamed to Bhadohi
+Uttar Pradesh,Sant Ravidas Nagar Bhadohi,Bhadohi,historical_name,Renamed to Bhadohi
+Uttar Pradesh,Shrawasti,Shravasti,spelling_variant,Transliteration variant
+Uttar Pradesh,Siddharth Nagar,Siddharthnagar,spacing_variant,Spaced variant
+Uttarakhand,Garhwal,Pauri Garhwal,short_name,Short name for Pauri Garhwal
+Uttarakhand,Hardwar,Haridwar,spelling_variant,Historical spelling
+Uttarakhand,Udham Singh Nagar *,Udham Singh Nagar,asterisk_marker,Administrative asterisk marker
+West Bengal,24 Paraganas North,North 24 Parganas,ordering_spelling_variant,Word-order and spelling typo
+West Bengal,North Twenty Four Parganas,North 24 Parganas,number_word_variant,Spelled-out Twenty Four
+West Bengal,24 Paraganas South,South 24 Parganas,ordering_spelling_variant,Word-order and spelling typo
+West Bengal,South  Twenty Four Parganas,South 24 Parganas,number_word_spacing_variant,Double space and spelled-out Twenty Four
+West Bengal,South 24 Pargana,South 24 Parganas,singular_variant,Singular Pargana
+West Bengal,South 24 pargana,South 24 Parganas,case_singular_variant,Lowercase singular variant
+West Bengal,South 24 parganas,South 24 Parganas,case_variant,Lowercase parganas
+West Bengal,South Twenty Four Parganas,South 24 Parganas,number_word_variant,Spelled-out Twenty Four
+West Bengal,Bardhaman,Barddhaman,spelling_variant,Alternative spelling of undivided Barddhaman
+West Bengal,Burdwan,Barddhaman,historical_name,Colonial spelling of undivided Barddhaman
+West Bengal,Coochbehar,Cooch Behar,spacing_variant,Unspaced variant
+West Bengal,Koch Bihar,Cooch Behar,official_transliteration,Alternative official transliteration
+West Bengal,Dinajpur Dakshin,Dakshin Dinajpur,word_order_variant,Reversed word order
+West Bengal,Dinajpur Uttar,Uttar Dinajpur,word_order_variant,Reversed word order
+West Bengal,North Dinajpur,Uttar Dinajpur,english_translation_variant,English translation of Uttar
+West Bengal,South Dinajpur,Dakshin Dinajpur,english_translation_variant,English translation of Dakshin
+West Bengal,Darjiling,Darjeeling,spelling_variant,Alternative transliteration
+West Bengal,East Midnapore,Purba Medinipur,english_translation_variant,English name for Purba Medinipur
+West Bengal,East Midnapur,Purba Medinipur,english_translation_variant,English variant for Purba Medinipur
+West Bengal,East midnapore,Purba Medinipur,case_english_variant,Lowercase midnapore
+West Bengal,east midnapore,Purba Medinipur,case_english_variant,Lowercase east midnapore
+West Bengal,Medinipur West,Paschim Medinipur,word_order_english_variant,Word-order variant for Paschim Medinipur
+West Bengal,West Medinipur,Paschim Medinipur,english_translation_variant,English variant for Paschim Medinipur
+West Bengal,West Midnapore,Paschim Medinipur,english_translation_variant,English name for Paschim Medinipur
+West Bengal,HOOGHLY,Hooghly,case_variant,Uppercase variant
+West Bengal,Haora,Howrah,official_transliteration,Alternative official transliteration
+West Bengal,Hawrah,Howrah,spelling_variant,Typo Hawrah
+West Bengal,Hooghiy,Hooghly,ocr_typo,OCR typo 'i' for 'l'
+West Bengal,Hugli,Hooghly,official_transliteration,Alternative official transliteration
+West Bengal,hooghly,Hooghly,case_variant,Lowercase variant
+West Bengal,HOWRAH,Howrah,case_variant,Uppercase variant
+West Bengal,KOLKATA,Kolkata,case_variant,Uppercase variant
+West Bengal,MALDA,Malda,case_variant,Uppercase variant
+West Bengal,Maldah,Malda,spelling_variant,Trailing 'h' variant
+West Bengal,NADIA,Nadia,case_variant,Uppercase variant
+West Bengal,nadia,Nadia,case_variant,Lowercase variant
+West Bengal,Puruliya,Purulia,spelling_variant,Alternative transliteration

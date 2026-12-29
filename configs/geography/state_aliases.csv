@@ -1,0 +1,53 @@
+raw_state_normalized,canonical_state,mapping_type,notes
+andaman and nicobar islands,Andaman And Nicobar Islands,canonical,Official Union Territory
+andaman & nicobar islands,Andaman And Nicobar Islands,punctuation_variant,Ampersand normalized to And
+andhra pradesh,Andhra Pradesh,canonical,Official State
+arunachal pradesh,Arunachal Pradesh,canonical,Official State
+assam,Assam,canonical,Official State
+bihar,Bihar,canonical,Official State
+chandigarh,Chandigarh,canonical,Official Union Territory
+chhattisgarh,Chhattisgarh,canonical,Official State
+chhatisgarh,Chhattisgarh,spelling_variant,Missing t typo in Chhattisgarh
+dadra and nagar haveli and daman and diu,Dadra And Nagar Haveli And Daman And Diu,canonical,Official merged Union Territory (2020)
+the dadra and nagar haveli and daman and diu,Dadra And Nagar Haveli And Daman And Diu,official_prefix_variant,Leading 'The' prefix in merged UT name
+dadra and nagar haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut,Pre-2020 UT merged into Dadra And Nagar Haveli And Daman And Diu
+dadra & nagar haveli,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,Pre-2020 UT with ampersand
+daman and diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut,Pre-2020 UT merged into Dadra And Nagar Haveli And Daman And Diu
+daman & diu,Dadra And Nagar Haveli And Daman And Diu,merged_ut_punctuation,Pre-2020 UT with ampersand
+delhi,Delhi,canonical,Official NCT of Delhi
+nct of delhi,Delhi,official_variant,NCT prefix variant
+goa,Goa,canonical,Official State
+gujarat,Gujarat,canonical,Official State
+haryana,Haryana,canonical,Official State
+himachal pradesh,Himachal Pradesh,canonical,Official State
+jammu and kashmir,Jammu And Kashmir,canonical,Official Union Territory
+jammu & kashmir,Jammu And Kashmir,punctuation_variant,Ampersand normalized to And
+jharkhand,Jharkhand,canonical,Official State
+karnataka,Karnataka,canonical,Official State
+kerala,Kerala,canonical,Official State
+ladakh,Ladakh,canonical,Official Union Territory
+lakshadweep,Lakshadweep,canonical,Official Union Territory
+madhya pradesh,Madhya Pradesh,canonical,Official State
+maharashtra,Maharashtra,canonical,Official State
+manipur,Manipur,canonical,Official State
+meghalaya,Meghalaya,canonical,Official State
+mizoram,Mizoram,canonical,Official State
+nagaland,Nagaland,canonical,Official State
+odisha,Odisha,canonical,Official State
+orissa,Odisha,historical_name,Renamed to Odisha in 2011
+puducherry,Puducherry,canonical,Official Union Territory
+pondicherry,Puducherry,historical_name,Renamed to Puducherry in 2006
+punjab,Punjab,canonical,Official State
+rajasthan,Rajasthan,canonical,Official State
+sikkim,Sikkim,canonical,Official State
+tamil nadu,Tamil Nadu,canonical,Official State
+tamilnadu,Tamil Nadu,spacing_variant,Missing space between Tamil and Nadu
+telangana,Telangana,canonical,Official State
+tripura,Tripura,canonical,Official State
+uttar pradesh,Uttar Pradesh,canonical,Official State
+uttarakhand,Uttarakhand,canonical,Official State
+uttaranchal,Uttarakhand,historical_name,Renamed to Uttarakhand in 2007
+west bengal,West Bengal,canonical,Official State
+west bangal,West Bengal,spelling_variant,Typo Bangal -> Bengal
+west bengli,West Bengal,spelling_variant,Typo Bengli -> Bengal (verified on Hooghly 712250)
+westbengal,West Bengal,spacing_variant,Missing space between West and Bengal

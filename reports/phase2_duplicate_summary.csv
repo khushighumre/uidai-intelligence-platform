@@ -1,0 +1,16 @@
+category,file_name,raw_rows,within_file_duplicates_removed,cross_file_duplicates_removed,total_duplicates_removed,retained_after_dedup,post_standardization_key_collisions
+biometric,api_data_aadhar_biometric_0_500000.csv,500000,10318,0,10318,489682,
+biometric,api_data_aadhar_biometric_500000_1000000.csv,500000,31222,0,31222,468778,
+biometric,api_data_aadhar_biometric_1000000_1500000.csv,500000,30585,1035,31620,468380,
+biometric,api_data_aadhar_biometric_1500000_1861108.csv,361108,21306,430,21736,339372,
+biometric,__CATEGORY_TOTAL__,1861108,93431,1465,94896,1766212,149879
+demographic,api_data_aadhar_demographic_0_500000.csv,500000,81207,0,81207,418793,
+demographic,api_data_aadhar_demographic_500000_1000000.csv,500000,0,0,0,500000,
+demographic,api_data_aadhar_demographic_1000000_1500000.csv,500000,27829,99109,126938,373062,
+demographic,api_data_aadhar_demographic_1500000_2000000.csv,500000,0,230420,230420,269580,
+demographic,api_data_aadhar_demographic_2000000_2071700.csv,71700,0,35036,35036,36664,
+demographic,__CATEGORY_TOTAL__,2071700,109036,364565,473601,1598099,120037
+enrolment,api_data_aadhar_enrolment_0_500000.csv,500000,6036,0,6036,493964,
+enrolment,api_data_aadhar_enrolment_500000_1000000.csv,500000,15804,0,15804,484196,
+enrolment,api_data_aadhar_enrolment_1000000_1006029.csv,6029,0,1117,1117,4912,
+enrolment,__CATEGORY_TOTAL__,1006029,21840,1117,22957,983072,46846

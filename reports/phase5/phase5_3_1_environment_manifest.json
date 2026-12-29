@@ -1,0 +1,144 @@
+{
+  "phase": "5.3.1",
+  "purpose": "Reproducible Google Colab CPU runtime setup for Phase 5.3 forecasting baselines",
+  "colab_execution_status": "not_executed_in_live_colab_verified_locally_via_dryrun",
+  "model_training_executed": false,
+  "random_seed": 42,
+  "runtime_target": {
+    "primary_runtime": "Google Colab CPU",
+    "gpu_required": false,
+    "drive_project_dir": "MyDrive/UIDAI_Intelligence_Platform/",
+    "drive_subdirectories": [
+      "datasets",
+      "experiments",
+      "experiments/phase5",
+      "experiments/phase5/baselines",
+      "models",
+      "logs",
+      "checkpoints",
+      "reports"
+    ]
+  },
+  "local_verification_environment": {
+    "python_version": "3.13.1",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu_count": 12,
+    "total_ram_gb": 7.68,
+    "available_disk_gb": 10.99,
+    "gpu_available": false
+  },
+  "package_versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.6.0",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "psutil": "6.1.1",
+    "joblib": "1.5.3",
+    "nbformat": "5.10.4"
+  },
+  "study_period": {
+    "start": "2025-09-01",
+    "end": "2025-12-31",
+    "calendar_days": 122
+  },
+  "chronological_splits": {
+    "train_initial_origins": ["2025-09-01", "2025-11-09"],
+    "validation_origins_h1": ["2025-11-10", "2025-11-29"],
+    "validation_origins_h7": ["2025-11-10", "2025-11-23"],
+    "purged_validation_origins_h7": ["2025-11-24", "2025-11-29"],
+    "boundary_gap": "2025-11-30",
+    "test_origins": ["2025-12-01", "2025-12-31"],
+    "held_out_test_targets": ["2025-12-01", "2025-12-31"],
+    "verified_mask_counts": {
+      "validation_mask_rows": 28474,
+      "validation_h1_rows": 18989,
+      "validation_h7_rows": 9485,
+      "test_mask_rows": 69893,
+      "test_h1_rows": 39697,
+      "test_h7_rows": 30196,
+      "mask_overlap_rows": 0
+    }
+  },
+  "forecasting_scope": {
+    "primary_targets": ["total_bio", "total_demo"],
+    "horizons": [1, 7],
+    "geographic_grains": ["national", "state", "district"],
+    "eligible_geographies": {
+      "national": 1,
+      "state": 36,
+      "district": 759
+    },
+    "metrics": ["mae", "rmse", "wape", "forecast_coverage_rate_pct"]
+  },
+  "prepared_dataset": {
+    "source_assembly": "src.forecasting.dataset_builder.build_forecasting_dataset_from_frames",
+    "shape": [388448, 36],
+    "dataframe_memory_mb": 214.43,
+    "peak_traced_memory_mb": 404.87,
+    "snappy_cache_parquet_bytes": 8348792,
+    "timings_seconds": {
+      "selective_feature_store_read": 0.5441,
+      "framework_assembly": 12.5569,
+      "cached_12col_pyarrow_read": 0.1097,
+      "cached_36col_pyarrow_read": 0.1587,
+      "target_horizon_geo_filter": 0.0852
+    },
+    "missing_vs_zero_audit": {
+      "target_observed_true_rows": 257847,
+      "target_observed_false_nan_rows": 130601,
+      "genuine_observed_zero_rows": 10
+    },
+    "columns": [
+      "geography_level", "geography_id", "forecast_origin_date", "target_date",
+      "forecast_horizon", "target_name", "target_value", "target_observed",
+      "eligible_origin", "exclusion_reason", "origin_split", "effective_split",
+      "validation_purged_dec_overlap", "target_window", "target_in_study_range",
+      "is_cross_boundary_target", "hist_at_t", "hist_at_t_minus_1",
+      "hist_at_t_minus_7", "hist_at_t_minus_14", "trailing_7d_mean",
+      "trailing_7d_median", "trailing_7d_std", "trailing_7d_obs_count",
+      "trailing_14d_mean", "trailing_14d_median", "trailing_14d_obs_count",
+      "trailing_30d_obs_count", "last_obs_value", "days_since_last_obs",
+      "origin_day_of_week", "origin_month", "origin_is_weekend",
+      "target_day_of_week", "target_month", "target_is_weekend"
+    ]
+  },
+  "staged_source_files": [
+    {
+      "relative_path": "data/processed/feature_store/national_daily_features.parquet",
+      "size_bytes": 68761,
+      "sha256": "42b7c5c170ae162e202d0be767ff88bedab86c8ba7d17dc79ed240de7e316df1"
+    },
+    {
+      "relative_path": "data/processed/feature_store/state_daily_features.parquet",
+      "size_bytes": 754243,
+      "sha256": "2d188be5c609f72bdb2d046fb7df1de5c3b14ef4889f8e1307040bdada629030"
+    },
+    {
+      "relative_path": "data/processed/feature_store/district_daily_features.parquet",
+      "size_bytes": 7542009,
+      "sha256": "ee73086e4efa16a19a3c8399d620ae36aba1b0c5edca9b20bd53137f1946ee0c"
+    },
+    {
+      "relative_path": "data/processed/feature_store/district_summary_features.parquet",
+      "size_bytes": 131693,
+      "sha256": "41665dbb96fe2d41161cacad25a390aefaeec1497818f9ec38921ab4e1c563fe"
+    },
+    {
+      "relative_path": "data/processed/forecasting/forecast_dataset_manifest.csv",
+      "size_bytes": 963,
+      "sha256": "89192df38b8d7a765586680e48a2640d17ec721f82142e1c57bc572afd1b253e"
+    },
+    {
+      "relative_path": "data/processed/forecasting/forecast_eligibility_summary.csv",
+      "size_bytes": 67362,
+      "sha256": "c9e5a146204f32be20491bb4bedd046e93ea7230df3288a86828be07475d89e5"
+    },
+    {
+      "relative_path": "data/processed/forecasting/forecast_split_summary.csv",
+      "size_bytes": 6403,
+      "sha256": "c636322b13aa58c5d9d237276f307df1dd29caa687ab1953d81ad60c03405d89"
+    }
+  ]
+}

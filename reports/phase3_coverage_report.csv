@@ -1,0 +1,5 @@
+scope,date_min,date_max,unique_dates,calendar_span_days,date_coverage_pct,unique_states,unique_state_district_pairs,unique_pincodes,pincode_daily_rows,district_daily_rows,state_daily_rows,national_daily_rows
+biometric,2025-03-01,2025-12-29,89,306,29.08,36,800,19707,1616299,66213,3155,89
+demographic,2025-03-01,2025-12-29,95,306,31.05,36,805,19741,1478032,71283,3359,95
+enrolment,2025-03-02,2025-12-31,92,306,30.07,36,794,19462,936201,57449,2918,92
+unified_district_daily,2025-03-01,2025-12-31,115,306,37.58,36,807,19814,4030532,81446,3831,115
