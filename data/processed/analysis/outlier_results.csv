@@ -1,0 +1,541 @@
+state,district,category,metric,observed_value,reference_distribution,detection_method,outlier_direction,threshold,reference_median,reporting_coverage,pincode_multi_state_count,outlier_detection_flags,data_quality_flags
+Maharashtra,Pune,all_operations,sep_dec_ops_mean,4940.584158415842,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,all_operations,sep_dec_ops_mean,4824.990099009901,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,all_operations,sep_dec_ops_mean,4233.792079207921,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,all_operations,sep_dec_ops_mean,3562.039603960396,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,all_operations,sep_dec_ops_mean,3511.2574257425745,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,all_operations,sep_dec_ops_mean,3234.4356435643563,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,all_operations,sep_dec_ops_mean,3215.871287128713,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,all_operations,sep_dec_ops_mean,3150.75,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,all_operations,sep_dec_ops_mean,2950.91,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,all_operations,sep_dec_ops_mean,2923.871287128713,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,all_operations,sep_dec_ops_mean,2879.48,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,all_operations,sep_dec_ops_mean,2797.4059405940593,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,all_operations,sep_dec_ops_mean,2688.7821782178216,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,all_operations,sep_dec_ops_mean,2615.4554455445545,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,all_operations,sep_dec_ops_mean,2537.2574257425745,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,all_operations,sep_dec_ops_mean,2512.2772277227723,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+West Bengal,Paschim Medinipur,all_operations,sep_dec_ops_mean,2451.24,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,East Champaran,all_operations,sep_dec_ops_mean,2361.207920792079,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Maharashtra,Buldhana,all_operations,sep_dec_ops_mean,2325.64,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,0,IQR_1.5x,none
+Maharashtra,Nagpur,all_operations,sep_dec_ops_mean,2321.6534653465346,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Bihar,Patna,all_operations,sep_dec_ops_mean,2279.940594059406,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Uttar Pradesh,Prayagraj,all_operations,sep_dec_ops_mean,2273.3366336633662,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+West Bengal,Barddhaman,all_operations,sep_dec_ops_mean,2250.35,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,100.0,0,IQR_1.5x,none
+Maharashtra,Beed,all_operations,sep_dec_ops_mean,2241.6633663366338,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Telangana,Rangareddy,all_operations,sep_dec_ops_mean,2200.039603960396,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,96,IQR_1.5x,contains_multistate_pincodes
+Gujarat,Surat,all_operations,sep_dec_ops_mean,2172.910891089109,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Bihar,West Champaran,all_operations,sep_dec_ops_mean,2157.772277227723,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Uttar Pradesh,Bareilly,all_operations,sep_dec_ops_mean,2157.3168316831684,sep_dec_ge20_days_districts,IQR_1.5x,upper,2106.3899002782928,508.0026798598227,101.0,0,IQR_1.5x,none
+Maharashtra,Pune,all_operations,sep_dec_ops_mean,4940.584158415842,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,all_operations,sep_dec_ops_mean,4824.990099009901,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,all_operations,sep_dec_ops_mean,4233.792079207921,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,all_operations,sep_dec_ops_mean,3562.039603960396,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,all_operations,sep_dec_ops_mean,3511.2574257425745,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,all_operations,sep_dec_ops_mean,3234.4356435643563,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,all_operations,sep_dec_ops_mean,3215.871287128713,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,all_operations,sep_dec_ops_mean,3150.75,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,all_operations,sep_dec_ops_mean,2950.91,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,all_operations,sep_dec_ops_mean,2923.871287128713,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,all_operations,sep_dec_ops_mean,2879.48,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,all_operations,sep_dec_ops_mean,2797.4059405940593,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,all_operations,sep_dec_ops_mean,2688.7821782178216,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,all_operations,sep_dec_ops_mean,2615.4554455445545,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,all_operations,sep_dec_ops_mean,2537.2574257425745,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,all_operations,sep_dec_ops_mean,2512.2772277227723,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+West Bengal,Paschim Medinipur,all_operations,sep_dec_ops_mean,2451.24,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,2391.4432398429626,508.0026798598227,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Nashik,biometric,sep_dec_bio_mean,3156.512195121951,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,biometric,sep_dec_bio_mean,3100.4698795180725,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,biometric,sep_dec_bio_mean,3010.3012048192772,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric,sep_dec_bio_mean,2257.590361445783,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric,sep_dec_bio_mean,2122.756097560976,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,biometric,sep_dec_bio_mean,2105.170731707317,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,biometric,sep_dec_bio_mean,1954.8192771084337,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,biometric,sep_dec_bio_mean,1863.9512195121952,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric,sep_dec_bio_mean,1765.8915662650602,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Amravati,biometric,sep_dec_bio_mean,1711.4878048780488,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,biometric,sep_dec_bio_mean,1710.8433734939758,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,biometric,sep_dec_bio_mean,1691.7469879518073,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nagpur,biometric,sep_dec_bio_mean,1673.4578313253012,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,biometric,sep_dec_bio_mean,1597.421686746988,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Buldhana,biometric,sep_dec_bio_mean,1576.621951219512,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,biometric,sep_dec_bio_mean,1500.6265060240964,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Beed,biometric,sep_dec_bio_mean,1360.9878048780488,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x,none
+Maharashtra,Kolhapur,biometric,sep_dec_bio_mean,1354.2073170731708,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x,none
+Andhra Pradesh,Kurnool,biometric,sep_dec_bio_mean,1305.7951807228915,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,100.0,0,IQR_1.5x,none
+Maharashtra,Sangli,biometric,sep_dec_bio_mean,1272.225,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,0,IQR_1.5x,none
+Telangana,Rangareddy,biometric,sep_dec_bio_mean,1270.0963855421687,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,96,IQR_1.5x,contains_multistate_pincodes
+Andhra Pradesh,East Godavari,biometric,sep_dec_bio_mean,1228.55421686747,sep_dec_ge20_days_districts,IQR_1.5x,upper,1218.5059359388774,312.6341463414634,101.0,5,IQR_1.5x,contains_multistate_pincodes
+Maharashtra,Nashik,biometric,sep_dec_bio_mean,3156.512195121951,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,biometric,sep_dec_bio_mean,3100.4698795180725,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,biometric,sep_dec_bio_mean,3010.3012048192772,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric,sep_dec_bio_mean,2257.590361445783,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric,sep_dec_bio_mean,2122.756097560976,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,biometric,sep_dec_bio_mean,2105.170731707317,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,biometric,sep_dec_bio_mean,1954.8192771084337,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,biometric,sep_dec_bio_mean,1863.9512195121952,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric,sep_dec_bio_mean,1765.8915662650602,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Amravati,biometric,sep_dec_bio_mean,1711.4878048780488,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,biometric,sep_dec_bio_mean,1710.8433734939758,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,biometric,sep_dec_bio_mean,1691.7469879518073,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nagpur,biometric,sep_dec_bio_mean,1673.4578313253012,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,biometric,sep_dec_bio_mean,1597.421686746988,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Buldhana,biometric,sep_dec_bio_mean,1576.621951219512,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,biometric,sep_dec_bio_mean,1500.6265060240964,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1444.665099712524,312.6341463414634,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,biometric,total_bio_sum,593592.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,biometric,total_bio_sum,561893.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,biometric,total_bio_sum,559311.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,biometric,total_bio_sum,491101.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,biometric,total_bio_sum,414440.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric,total_bio_sum,408101.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,biometric,total_bio_sum,395073.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric,total_bio_sum,359183.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,biometric,total_bio_sum,349532.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nagpur,biometric,total_bio_sum,342993.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Kurnool,biometric,total_bio_sum,342310.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric,total_bio_sum,337248.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Amravati,biometric,total_bio_sum,331258.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x,none
+Maharashtra,Solapur,biometric,total_bio_sum,328495.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x,none
+Maharashtra,Yavatmal,biometric,total_bio_sum,320220.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.31372549019608,0,IQR_1.5x,none
+Delhi,North West Delhi,biometric,total_bio_sum,319253.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.967320261437905,0,IQR_1.5x,none
+Maharashtra,Chhatrapati Sambhajinagar,biometric,total_bio_sum,310244.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,35.62091503267974,1,IQR_1.5x,contains_multistate_pincodes
+Andhra Pradesh,Visakhapatnam,biometric,total_bio_sum,303912.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,0,IQR_1.5x,none
+Andhra Pradesh,East Godavari,biometric,total_bio_sum,292180.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.64052287581699,5,IQR_1.5x,contains_multistate_pincodes
+Andhra Pradesh,Guntur,biometric,total_bio_sum,283790.0,all_observed_districts_cumulative,IQR_1.5x,upper,282142.0,69588.5,34.31372549019608,0,IQR_1.5x,none
+Maharashtra,Pune,biometric,total_bio_sum,593592.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,biometric,total_bio_sum,561893.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,biometric,total_bio_sum,559311.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,biometric,total_bio_sum,491101.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,biometric,total_bio_sum,414440.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric,total_bio_sum,408101.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Mumbai,biometric,total_bio_sum,395073.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric,total_bio_sum,359183.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,biometric,total_bio_sum,349532.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nagpur,biometric,total_bio_sum,342993.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Kurnool,biometric,total_bio_sum,342310.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric,total_bio_sum,337248.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,335354.9936990363,69588.5,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Wardha,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,32.44,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Gadchiroli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,30.75,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ratnagiri,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,30.414634146341463,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Washim,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,29.662406015037593,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Bhandara,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,27.621794871794872,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Raigarh,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,25.358974358974358,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chandrapur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,25.049975198412696,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal West,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,24.869565217391305,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Amravati,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,24.826666666666668,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,23.273506289308177,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Thoubal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,22.235294117647058,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Buldhana,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,21.140939597315437,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Warangal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.90705128205128,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Sindhudurg,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.53181818181818,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Akola,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.463793103448275,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal East,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,19.047619047619047,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andaman And Nicobar Islands,South Andaman,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.666666666666668,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Satara,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.582417582417584,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.15909090909091,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.08695652173913,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.905,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Durg,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.59865229110512,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Puducherry,Karaikal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.155555555555555,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,3,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Sangli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.153846153846153,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Hingoli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.149594320486816,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Beed,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.829787234042552,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Gondiya,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.8,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Dantewada,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.580645161290324,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,97.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.27711890141035,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Adilabad,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.102272727272727,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,48,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Punjab,Mansa,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.020833333333336,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Bishnupur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,15.592391304347826,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Dhamtari,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,15.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Balod,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.880032206119163,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Dharashiv,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.576797385620916,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalna,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.529411764705882,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Khammam,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.321678321678322,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,56,IQR_1.5x,contains_multistate_pincodes
+Maharashtra,Nagpur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.13901905654483,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x,none
+Maharashtra,Latur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,13.44219826295298,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,100.0,0,IQR_1.5x,none
+Maharashtra,Parbhani,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,13.38063063063063,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x,none
+Maharashtra,Kolhapur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,13.145833333333334,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,101.0,0,IQR_1.5x,none
+Andhra Pradesh,Nalgonda,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,13.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,57,IQR_1.5x,contains_multistate_pincodes
+Nagaland,Mokokchung,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,13.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,99.0,0,IQR_1.5x,none
+Punjab,Faridkot,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,12.954545454545453,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,0,IQR_1.5x,none
+Andhra Pradesh,Karimnagar,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,12.944444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,12.933416014262459,5.318181818181818,98.0,83,IQR_1.5x,contains_multistate_pincodes
+Maharashtra,Wardha,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,32.44,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Gadchiroli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,30.75,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ratnagiri,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,30.414634146341463,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Washim,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,29.662406015037593,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Bhandara,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,27.621794871794872,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Raigarh,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,25.358974358974358,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chandrapur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,25.049975198412696,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal West,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,24.869565217391305,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Amravati,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,24.826666666666668,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,23.273506289308177,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Thoubal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,22.235294117647058,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Buldhana,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,21.140939597315437,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Warangal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.90705128205128,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Sindhudurg,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.53181818181818,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Akola,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,20.463793103448275,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal East,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,19.047619047619047,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andaman And Nicobar Islands,South Andaman,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.666666666666668,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Satara,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.582417582417584,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.15909090909091,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,18.08695652173913,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.905,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Durg,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.59865229110512,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Puducherry,Karaikal,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.155555555555555,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,3,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Sangli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.153846153846153,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Hingoli,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,17.149594320486816,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Beed,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.829787234042552,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Gondiya,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.8,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Dantewada,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.580645161290324,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,97.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.27711890141035,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Adilabad,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.102272727272727,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,48,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Punjab,Mansa,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,16.020833333333336,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Bishnupur,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,15.592391304347826,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Dhamtari,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,15.0,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Balod,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.880032206119163,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Dharashiv,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.576797385620916,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalna,biometric_vs_enrolment,sep_dec_bio_to_enroll_median,14.529411764705882,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,14.455956546208586,5.318181818181818,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,demographic,sep_dec_demo_mean,2491.9444444444443,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,demographic,sep_dec_demo_mean,2447.766666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,demographic,sep_dec_demo_mean,2271.3333333333335,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,demographic,sep_dec_demo_mean,1989.7666666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,demographic,sep_dec_demo_mean,1935.588888888889,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,demographic,sep_dec_demo_mean,1878.4333333333334,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,demographic,sep_dec_demo_mean,1783.1777777777777,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,demographic,sep_dec_demo_mean,1780.388888888889,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,demographic,sep_dec_demo_mean,1693.7,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Nashik,demographic,sep_dec_demo_mean,1683.6777777777777,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,demographic,sep_dec_demo_mean,1678.4888888888888,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,demographic,sep_dec_demo_mean,1656.8222222222223,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,demographic,sep_dec_demo_mean,1594.6222222222223,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,demographic,sep_dec_demo_mean,1556.0555555555557,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,demographic,sep_dec_demo_mean,1516.2444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Barddhaman,demographic,sep_dec_demo_mean,1459.7555555555555,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Cooch Behar,demographic,sep_dec_demo_mean,1456.4666666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Jalpaiguri,demographic,sep_dec_demo_mean,1382.7444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Muzaffarpur,demographic,sep_dec_demo_mean,1350.3,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,demographic,sep_dec_demo_mean,1337.9888888888888,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Prayagraj,demographic,sep_dec_demo_mean,1326.3333333333333,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Samastipur,demographic,sep_dec_demo_mean,1316.888888888889,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Nadia,demographic,sep_dec_demo_mean,1296.2,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,demographic,sep_dec_demo_mean,1290.3555555555556,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,demographic,sep_dec_demo_mean,1279.9777777777779,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,demographic,sep_dec_demo_mean,1271.3111111111111,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Hooghly,demographic,sep_dec_demo_mean,1213.4888888888888,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Malda,demographic,sep_dec_demo_mean,1211.3222222222223,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Beed,demographic,sep_dec_demo_mean,1203.5666666666666,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,demographic,sep_dec_demo_mean,1197.5,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Gaya,demographic,sep_dec_demo_mean,1163.4888888888888,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bijnor,demographic,sep_dec_demo_mean,1149.388888888889,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Uttar Pradesh,Lucknow,demographic,sep_dec_demo_mean,1146.1,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Madhubani,demographic,sep_dec_demo_mean,1135.2555555555555,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Katihar,demographic,sep_dec_demo_mean,1121.7,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Agra,demographic,sep_dec_demo_mean,1120.5444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Nalanda,demographic,sep_dec_demo_mean,1118.2666666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Rangareddy,demographic,sep_dec_demo_mean,1107.7111111111112,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,96,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Rajasthan,Jaipur,demographic,sep_dec_demo_mean,1098.8,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Kerala,Malappuram,demographic,sep_dec_demo_mean,1096.1777777777777,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,demographic,sep_dec_demo_mean,1087.4444444444443,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Buldhana,demographic,sep_dec_demo_mean,1078.5333333333333,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Saran,demographic,sep_dec_demo_mean,1057.9888888888888,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Purulia,demographic,sep_dec_demo_mean,1053.0444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Bankura,demographic,sep_dec_demo_mean,1052.7222222222222,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Sitamarhi,demographic,sep_dec_demo_mean,1034.1444444444444,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kheri,demographic,sep_dec_demo_mean,1031.5444444444445,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Howrah,demographic,sep_dec_demo_mean,1027.411111111111,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Araria,demographic,sep_dec_demo_mean,1022.5222222222222,sep_dec_ge20_days_districts,IQR_1.5x,upper,1006.2936641697878,220.95555555555555,101.0,0,IQR_1.5x,none
+Maharashtra,Pune,demographic,sep_dec_demo_mean,2491.9444444444443,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,demographic,sep_dec_demo_mean,2447.766666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,demographic,sep_dec_demo_mean,2271.3333333333335,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,demographic,sep_dec_demo_mean,1989.7666666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,demographic,sep_dec_demo_mean,1935.588888888889,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,demographic,sep_dec_demo_mean,1878.4333333333334,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,demographic,sep_dec_demo_mean,1783.1777777777777,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nanded,demographic,sep_dec_demo_mean,1780.388888888889,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,demographic,sep_dec_demo_mean,1693.7,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Nashik,demographic,sep_dec_demo_mean,1683.6777777777777,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,demographic,sep_dec_demo_mean,1678.4888888888888,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,demographic,sep_dec_demo_mean,1656.8222222222223,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,demographic,sep_dec_demo_mean,1594.6222222222223,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,demographic,sep_dec_demo_mean,1556.0555555555557,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Yavatmal,demographic,sep_dec_demo_mean,1516.2444444444445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Barddhaman,demographic,sep_dec_demo_mean,1459.7555555555555,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Cooch Behar,demographic,sep_dec_demo_mean,1456.4666666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Jalpaiguri,demographic,sep_dec_demo_mean,1382.7444444444445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Muzaffarpur,demographic,sep_dec_demo_mean,1350.3,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,demographic,sep_dec_demo_mean,1337.9888888888888,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Prayagraj,demographic,sep_dec_demo_mean,1326.3333333333333,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Samastipur,demographic,sep_dec_demo_mean,1316.888888888889,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Nadia,demographic,sep_dec_demo_mean,1296.2,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,demographic,sep_dec_demo_mean,1290.3555555555556,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,demographic,sep_dec_demo_mean,1279.9777777777779,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,demographic,sep_dec_demo_mean,1271.3111111111111,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Hooghly,demographic,sep_dec_demo_mean,1213.4888888888888,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Malda,demographic,sep_dec_demo_mean,1211.3222222222223,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Beed,demographic,sep_dec_demo_mean,1203.5666666666666,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Chhatrapati Sambhajinagar,demographic,sep_dec_demo_mean,1197.5,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Gaya,demographic,sep_dec_demo_mean,1163.4888888888888,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bijnor,demographic,sep_dec_demo_mean,1149.388888888889,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Uttar Pradesh,Lucknow,demographic,sep_dec_demo_mean,1146.1,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Madhubani,demographic,sep_dec_demo_mean,1135.2555555555555,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Katihar,demographic,sep_dec_demo_mean,1121.7,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Agra,demographic,sep_dec_demo_mean,1120.5444444444445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Nalanda,demographic,sep_dec_demo_mean,1118.2666666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Rangareddy,demographic,sep_dec_demo_mean,1107.7111111111112,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,96,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Rajasthan,Jaipur,demographic,sep_dec_demo_mean,1098.8,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Kerala,Malappuram,demographic,sep_dec_demo_mean,1096.1777777777777,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Jalgaon,demographic,sep_dec_demo_mean,1087.4444444444443,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Buldhana,demographic,sep_dec_demo_mean,1078.5333333333333,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Saran,demographic,sep_dec_demo_mean,1057.9888888888888,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Purulia,demographic,sep_dec_demo_mean,1053.0444444444445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Bankura,demographic,sep_dec_demo_mean,1052.7222222222222,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Sitamarhi,demographic,sep_dec_demo_mean,1034.1444444444444,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kheri,demographic,sep_dec_demo_mean,1031.5444444444445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Howrah,demographic,sep_dec_demo_mean,1027.411111111111,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,1023.3812206572768,220.95555555555555,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,demographic,total_demo_sum,331018.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,demographic,total_demo_sum,326750.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,demographic,total_demo_sum,326083.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,demographic,total_demo_sum,263029.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,demographic,total_demo_sum,261553.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,demographic,total_demo_sum,257237.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,demographic,total_demo_sum,224479.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,North West Delhi,demographic,total_demo_sum,217905.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,demographic,total_demo_sum,204246.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,demographic,total_demo_sum,199966.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,demographic,total_demo_sum,197727.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,demographic,total_demo_sum,194640.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,demographic,total_demo_sum,190133.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,demographic,total_demo_sum,189976.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,demographic,total_demo_sum,189758.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,demographic,total_demo_sum,180457.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,demographic,total_demo_sum,179801.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,demographic,total_demo_sum,178629.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,demographic,total_demo_sum,177085.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Nanded,demographic,total_demo_sum,175669.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Ghaziabad,demographic,total_demo_sum,170690.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bijnor,demographic,total_demo_sum,165779.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Uttar Pradesh,Prayagraj,demographic,total_demo_sum,160358.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Malda,demographic,total_demo_sum,157979.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,West Delhi,demographic,total_demo_sum,157605.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Hyderabad,demographic,total_demo_sum,156651.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Muzaffarpur,demographic,total_demo_sum,156263.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Lucknow,demographic,total_demo_sum,154551.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.967320261437905,0,IQR_1.5x,none
+Bihar,Samastipur,demographic,total_demo_sum,154241.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x,none
+Maharashtra,Yavatmal,demographic,total_demo_sum,152629.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x,none
+Telangana,Rangareddy,demographic,total_demo_sum,151075.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,96,IQR_1.5x,contains_multistate_pincodes
+Delhi,South Delhi,demographic,total_demo_sum,148341.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+West Bengal,Cooch Behar,demographic,total_demo_sum,145834.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+West Bengal,Barddhaman,demographic,total_demo_sum,145768.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x,none
+Bihar,Gaya,demographic,total_demo_sum,143782.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+West Bengal,Nadia,demographic,total_demo_sum,143308.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x,none
+West Bengal,Jalpaiguri,demographic,total_demo_sum,142155.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,33.98692810457516,0,IQR_1.5x,none
+Uttar Pradesh,Agra,demographic,total_demo_sum,141913.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.62091503267974,0,IQR_1.5x,none
+Maharashtra,Beed,demographic,total_demo_sum,141878.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+Maharashtra,Mumbai Suburban,demographic,total_demo_sum,141242.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+Uttar Pradesh,Aligarh,demographic,total_demo_sum,140488.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.62091503267974,0,IQR_1.5x,none
+Bihar,Madhubani,demographic,total_demo_sum,136837.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,35.62091503267974,0,IQR_1.5x,none
+Bihar,Katihar,demographic,total_demo_sum,135604.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.64052287581699,0,IQR_1.5x,none
+West Bengal,Hooghly,demographic,total_demo_sum,135324.0,all_observed_districts_cumulative,IQR_1.5x,upper,134810.0,32003.0,34.31372549019608,0,IQR_1.5x,none
+West Bengal,South 24 Parganas,demographic,total_demo_sum,331018.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,demographic,total_demo_sum,326750.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,demographic,total_demo_sum,326083.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,demographic,total_demo_sum,263029.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,demographic,total_demo_sum,261553.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,demographic,total_demo_sum,257237.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,demographic,total_demo_sum,224479.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,North West Delhi,demographic,total_demo_sum,217905.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,demographic,total_demo_sum,204246.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Solapur,demographic,total_demo_sum,199966.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,demographic,total_demo_sum,197727.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,demographic,total_demo_sum,194640.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,demographic,total_demo_sum,190133.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,demographic,total_demo_sum,189976.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Nashik,demographic,total_demo_sum,189758.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Ahilyanagar,demographic,total_demo_sum,180457.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,demographic,total_demo_sum,179801.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,demographic,total_demo_sum,178629.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,demographic,total_demo_sum,177085.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.31372549019608,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Maharashtra,Nanded,demographic,total_demo_sum,175669.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Ghaziabad,demographic,total_demo_sum,170690.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bijnor,demographic,total_demo_sum,165779.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Uttar Pradesh,Prayagraj,demographic,total_demo_sum,160358.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Malda,demographic,total_demo_sum,157979.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,West Delhi,demographic,total_demo_sum,157605.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Hyderabad,demographic,total_demo_sum,156651.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.64052287581699,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Muzaffarpur,demographic,total_demo_sum,156263.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,155174.97924388436,32003.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Mohla-Manpur-Ambagarh Chowki,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,36.666666666666664,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,96.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Thoubal,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,34.25,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Bishnupur,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,24.115384615384613,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Sarangarh-Bilaigarh,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,22.25,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal East,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,20.6,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Assam,Sribhumi,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,20.5,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,97.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal West,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,17.90909090909091,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Warangal,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,16.666666666666668,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Warangal Rural,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,15.794117647058822,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,97.0,23,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Mancherial,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,15.764705882352942,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,21,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,Khammam,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.76984126984127,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,56,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,N. T. R,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.421052631578947,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Kakching,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.333333333333334,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,92.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Tamil Nadu,Chengalpattu,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.166666666666666,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Suryapet,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.091666666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,20,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,Nalgonda,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.805555555555555,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,57,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Vikarabad,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.584724005134788,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,26,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Chhattisgarh,Sakti,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,96.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Jalpaiguri,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.791666666666666,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Komaram Bheem,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.5,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,11,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Yadadri Bhuvanagiri,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.3,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,15,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Chhattisgarh,Khairagarh Chhuikhadan Gandai,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.25,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,Shahdara,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.116666666666667,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Eluru,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.11111111111111,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,97.0,2,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Nirmal,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,11.820512820512821,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,13,IQR_1.5x,contains_multistate_pincodes
+Maharashtra,Sindhudurg,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,11.76923076923077,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,101.0,0,IQR_1.5x,none
+Telangana,Siddipet,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,11.488249118683902,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,33,IQR_1.5x,contains_multistate_pincodes
+Chhattisgarh,Manendragarh-Chirmiri-Bharatpur,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.75,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,96.0,0,IQR_1.5x,none
+Chhattisgarh,Surguja,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.622641509433961,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,100.0,0,IQR_1.5x,none
+Telangana,Peddapalli,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.6,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,96.0,18,IQR_1.5x,contains_multistate_pincodes
+Delhi,South East Delhi,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.5,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,90.0,0,IQR_1.5x,none
+Telangana,Hanumakonda,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.5,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,97.0,31,IQR_1.5x,contains_multistate_pincodes
+Andhra Pradesh,Kakinada,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.352941176470589,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,1,IQR_1.5x,contains_multistate_pincodes
+Chhattisgarh,Balod,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,10.306122448979592,sep_dec_ge20_days_districts,IQR_1.5x,upper,10.296765119549931,4.891575602573045,99.0,0,IQR_1.5x,none
+Chhattisgarh,Mohla-Manpur-Ambagarh Chowki,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,36.666666666666664,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,96.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Thoubal,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,34.25,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Bishnupur,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,24.115384615384613,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Chhattisgarh,Sarangarh-Bilaigarh,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,22.25,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal East,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,20.6,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Assam,Sribhumi,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,20.5,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,97.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Imphal West,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,17.90909090909091,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Warangal,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,16.666666666666668,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Warangal Rural,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,15.794117647058822,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,97.0,23,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Mancherial,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,15.764705882352942,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,21,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,Khammam,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.76984126984127,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,56,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,N. T. R,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.421052631578947,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Manipur,Kakching,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.333333333333334,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,92.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Tamil Nadu,Chengalpattu,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.166666666666666,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Suryapet,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,14.091666666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,20,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Andhra Pradesh,Nalgonda,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.805555555555555,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,57,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Vikarabad,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.584724005134788,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,26,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Chhattisgarh,Sakti,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,13.0,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,96.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Jalpaiguri,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.791666666666666,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Komaram Bheem,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.5,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,99.0,11,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Telangana,Yadadri Bhuvanagiri,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.3,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,15,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Chhattisgarh,Khairagarh Chhuikhadan Gandai,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.25,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,94.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Delhi,Shahdara,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.116666666666667,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,98.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Andhra Pradesh,Eluru,demographic_vs_enrolment,sep_dec_demo_to_enroll_median,12.11111111111111,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,11.890114681899448,4.891575602573045,97.0,2,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+West Bengal,South 24 Parganas,enrolment,sep_dec_enroll_mean,470.126582278481,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,enrolment,sep_dec_enroll_mean,448.3076923076923,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,enrolment,sep_dec_enroll_mean,365.30379746835445,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,enrolment,sep_dec_enroll_mean,327.7564102564103,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,enrolment,sep_dec_enroll_mean,316.6623376623377,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,enrolment,sep_dec_enroll_mean,314.7974683544304,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,enrolment,sep_dec_enroll_mean,302.1948051948052,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,enrolment,sep_dec_enroll_mean,270.7974683544304,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,enrolment,sep_dec_enroll_mean,257.46835443037975,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,enrolment,sep_dec_enroll_mean,255.24358974358975,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Saran,enrolment,sep_dec_enroll_mean,249.22784810126583,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,enrolment,sep_dec_enroll_mean,234.8846153846154,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Uttar Pradesh,Lucknow,enrolment,sep_dec_enroll_mean,231.73076923076923,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Bihar,Samastipur,enrolment,sep_dec_enroll_mean,228.11688311688312,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,100.0,0,IQR_1.5x,none
+West Bengal,Barddhaman,enrolment,sep_dec_enroll_mean,227.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,100.0,0,IQR_1.5x,none
+Rajasthan,Alwar,enrolment,sep_dec_enroll_mean,226.23376623376623,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,100.0,0,IQR_1.5x,none
+Bihar,Madhubani,enrolment,sep_dec_enroll_mean,225.51282051282053,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Maharashtra,Nashik,enrolment,sep_dec_enroll_mean,224.0,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Gujarat,Ahmedabad,enrolment,sep_dec_enroll_mean,221.7051282051282,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Bihar,Gaya,enrolment,sep_dec_enroll_mean,221.21518987341773,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Telangana,Rangareddy,enrolment,sep_dec_enroll_mean,216.35443037974684,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,96,IQR_1.5x,contains_multistate_pincodes
+Uttar Pradesh,Bahraich,enrolment,sep_dec_enroll_mean,214.64935064935065,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Bihar,Vaishali,enrolment,sep_dec_enroll_mean,214.56962025316454,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+Bihar,Patna,enrolment,sep_dec_enroll_mean,213.21794871794873,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+West Bengal,Malda,enrolment,sep_dec_enroll_mean,210.73417721518987,sep_dec_ge20_days_districts,IQR_1.5x,upper,210.42788404835616,53.0,101.0,0,IQR_1.5x,none
+West Bengal,South 24 Parganas,enrolment,sep_dec_enroll_mean,470.126582278481,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,enrolment,sep_dec_enroll_mean,448.3076923076923,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,100.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,enrolment,sep_dec_enroll_mean,365.30379746835445,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,enrolment,sep_dec_enroll_mean,327.7564102564103,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,enrolment,sep_dec_enroll_mean,316.6623376623377,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,enrolment,sep_dec_enroll_mean,314.7974683544304,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,enrolment,sep_dec_enroll_mean,302.1948051948052,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,enrolment,sep_dec_enroll_mean,270.7974683544304,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,enrolment,sep_dec_enroll_mean,257.46835443037975,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Paschim Medinipur,enrolment,sep_dec_enroll_mean,255.24358974358975,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,100.0,1,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Saran,enrolment,sep_dec_enroll_mean,249.22784810126583,sep_dec_ge20_days_districts,MAD_modified_z_gt_3.5,upper,243.24193004919468,53.0,101.0,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,West Champaran,enrolment,total_enroll_sum,46271.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,enrolment,total_enroll_sum,43771.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,enrolment,total_enroll_sum,43142.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Sitamarhi,enrolment,total_enroll_sum,41652.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,36.27450980392157,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bahraich,enrolment,total_enroll_sum,38897.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,enrolment,total_enroll_sum,38454.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,enrolment,total_enroll_sum,37630.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,enrolment,total_enroll_sum,37481.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,enrolment,total_enroll_sum,35964.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,enrolment,total_enroll_sum,34968.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,enrolment,total_enroll_sum,31148.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Banaskantha,enrolment,total_enroll_sum,30492.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Sitapur,enrolment,total_enroll_sum,30475.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,enrolment,total_enroll_sum,30341.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Agra,enrolment,total_enroll_sum,29345.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Meghalaya,East Khasi Hills,enrolment,total_enroll_sum,28656.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Muzaffarpur,enrolment,total_enroll_sum,28298.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,enrolment,total_enroll_sum,27357.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Gaya,enrolment,total_enroll_sum,26760.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Aligarh,enrolment,total_enroll_sum,25851.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Hyderabad,enrolment,total_enroll_sum,25560.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Madhubani,enrolment,total_enroll_sum,25390.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,enrolment,total_enroll_sum,25146.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Lucknow,enrolment,total_enroll_sum,25019.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,enrolment,total_enroll_sum,24947.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Hardoi,enrolment,total_enroll_sum,24930.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kanpur Nagar,enrolment,total_enroll_sum,24279.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kheri,enrolment,total_enroll_sum,24274.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,enrolment,total_enroll_sum,24061.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Shahjahanpur,enrolment,total_enroll_sum,24054.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Saran,enrolment,total_enroll_sum,23658.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Meerut,enrolment,total_enroll_sum,23606.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Varanasi,enrolment,total_enroll_sum,23139.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Dahod,enrolment,total_enroll_sum,23127.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru Urban,enrolment,total_enroll_sum,23074.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,1.3071895424836601,0,IQR_1.5x|MAD_modified_z_gt_3.5,missing_biometric_source|missing_demographic_source
+Rajasthan,Alwar,enrolment,total_enroll_sum,22931.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Ghaziabad,enrolment,total_enroll_sum,22654.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Madhya Pradesh,Morena,enrolment,total_enroll_sum,22268.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,33.98692810457516,0,IQR_1.5x,none
+Madhya Pradesh,Indore,enrolment,total_enroll_sum,22058.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x,none
+Maharashtra,Nashik,enrolment,total_enroll_sum,22019.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x,none
+Madhya Pradesh,Barwani,enrolment,total_enroll_sum,21813.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.31372549019608,0,IQR_1.5x,none
+Rajasthan,Jodhpur,enrolment,total_enroll_sum,21793.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x,none
+Uttar Pradesh,Moradabad,enrolment,total_enroll_sum,21436.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.64052287581699,0,IQR_1.5x,none
+Bihar,Bhagalpur,enrolment,total_enroll_sum,20596.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.967320261437905,0,IQR_1.5x,none
+West Bengal,Paschim Medinipur,enrolment,total_enroll_sum,20554.0,all_observed_districts_cumulative,IQR_1.5x,upper,20230.875,4670.0,34.31372549019608,1,IQR_1.5x,contains_multistate_pincodes
+Bihar,West Champaran,enrolment,total_enroll_sum,46271.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,East Champaran,enrolment,total_enroll_sum,43771.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Thane,enrolment,total_enroll_sum,43142.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Sitamarhi,enrolment,total_enroll_sum,41652.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,36.27450980392157,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bahraich,enrolment,total_enroll_sum,38897.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Uttar Dinajpur,enrolment,total_enroll_sum,38454.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,South 24 Parganas,enrolment,total_enroll_sum,37630.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru,enrolment,total_enroll_sum,37481.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,North 24 Parganas,enrolment,total_enroll_sum,35964.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+West Bengal,Murshidabad,enrolment,total_enroll_sum,34968.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Maharashtra,Pune,enrolment,total_enroll_sum,31148.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Banaskantha,enrolment,total_enroll_sum,30492.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Sitapur,enrolment,total_enroll_sum,30475.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Rajasthan,Jaipur,enrolment,total_enroll_sum,30341.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Agra,enrolment,total_enroll_sum,29345.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Meghalaya,East Khasi Hills,enrolment,total_enroll_sum,28656.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Muzaffarpur,enrolment,total_enroll_sum,28298.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Bareilly,enrolment,total_enroll_sum,27357.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Gaya,enrolment,total_enroll_sum,26760.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Aligarh,enrolment,total_enroll_sum,25851.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Telangana,Hyderabad,enrolment,total_enroll_sum,25560.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,73,IQR_1.5x|MAD_modified_z_gt_3.5,contains_multistate_pincodes
+Bihar,Madhubani,enrolment,total_enroll_sum,25390.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.62091503267974,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Ahmedabad,enrolment,total_enroll_sum,25146.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Lucknow,enrolment,total_enroll_sum,25019.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Surat,enrolment,total_enroll_sum,24947.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Hardoi,enrolment,total_enroll_sum,24930.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kanpur Nagar,enrolment,total_enroll_sum,24279.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Kheri,enrolment,total_enroll_sum,24274.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Patna,enrolment,total_enroll_sum,24061.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.967320261437905,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Shahjahanpur,enrolment,total_enroll_sum,24054.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Bihar,Saran,enrolment,total_enroll_sum,23658.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Meerut,enrolment,total_enroll_sum,23606.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Varanasi,enrolment,total_enroll_sum,23139.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.64052287581699,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Gujarat,Dahod,enrolment,total_enroll_sum,23127.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Karnataka,Bengaluru Urban,enrolment,total_enroll_sum,23074.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,1.3071895424836601,0,IQR_1.5x|MAD_modified_z_gt_3.5,missing_biometric_source|missing_demographic_source
+Rajasthan,Alwar,enrolment,total_enroll_sum,22931.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,34.31372549019608,0,IQR_1.5x|MAD_modified_z_gt_3.5,none
+Uttar Pradesh,Ghaziabad,enrolment,total_enroll_sum,22654.0,all_observed_districts_cumulative,MAD_modified_z_gt_3.5,upper,22509.881393624906,4670.0,35.294117647058826,0,IQR_1.5x|MAD_modified_z_gt_3.5,none

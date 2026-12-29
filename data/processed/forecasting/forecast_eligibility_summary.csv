@@ -1,0 +1,845 @@
+geography_level,geography_id,sep_dec_union_days,sep_dec_bio_days,sep_dec_demo_days,cohort_eligible,cohort_tier,cohort_exclusion_reason
+national,ALL_INDIA,101,84,90,True,eligible_national_reference,eligible
+state,Andaman And Nicobar Islands,97,77,90,True,eligible_state_pooled,eligible
+state,Andhra Pradesh,101,83,90,True,eligible_state_pooled,eligible
+state,Arunachal Pradesh,100,82,90,True,eligible_state_pooled,eligible
+state,Assam,101,83,90,True,eligible_state_pooled,eligible
+state,Bihar,101,84,90,True,eligible_state_pooled,eligible
+state,Chandigarh,100,81,90,True,eligible_state_pooled,eligible
+state,Chhattisgarh,101,84,90,True,eligible_state_pooled,eligible
+state,Dadra And Nagar Haveli And Daman And Diu,99,82,90,True,eligible_state_pooled,eligible
+state,Delhi,101,83,90,True,eligible_state_pooled,eligible
+state,Goa,99,82,90,True,eligible_state_pooled,eligible
+state,Gujarat,101,84,90,True,eligible_state_pooled,eligible
+state,Haryana,101,83,90,True,eligible_state_pooled,eligible
+state,Himachal Pradesh,100,83,90,True,eligible_state_pooled,eligible
+state,Jammu And Kashmir,101,83,90,True,eligible_state_pooled,eligible
+state,Jharkhand,101,84,90,True,eligible_state_pooled,eligible
+state,Karnataka,101,84,90,True,eligible_state_pooled,eligible
+state,Kerala,101,83,90,True,eligible_state_pooled,eligible
+state,Ladakh,96,81,90,True,eligible_state_pooled,eligible
+state,Lakshadweep,93,79,85,True,eligible_state_pooled,eligible
+state,Madhya Pradesh,101,84,90,True,eligible_state_pooled,eligible
+state,Maharashtra,101,84,90,True,eligible_state_pooled,eligible
+state,Manipur,101,82,90,True,eligible_state_pooled,eligible
+state,Meghalaya,101,82,90,True,eligible_state_pooled,eligible
+state,Mizoram,100,82,90,True,eligible_state_pooled,eligible
+state,Nagaland,101,82,90,True,eligible_state_pooled,eligible
+state,Odisha,101,83,90,True,eligible_state_pooled,eligible
+state,Puducherry,100,83,90,True,eligible_state_pooled,eligible
+state,Punjab,101,83,90,True,eligible_state_pooled,eligible
+state,Rajasthan,101,84,90,True,eligible_state_pooled,eligible
+state,Sikkim,98,79,89,True,eligible_state_pooled,eligible
+state,Tamil Nadu,101,84,90,True,eligible_state_pooled,eligible
+state,Telangana,101,83,90,True,eligible_state_pooled,eligible
+state,Tripura,101,84,90,True,eligible_state_pooled,eligible
+state,Uttar Pradesh,101,84,90,True,eligible_state_pooled,eligible
+state,Uttarakhand,101,84,90,True,eligible_state_pooled,eligible
+state,West Bengal,101,83,90,True,eligible_state_pooled,eligible
+district,Andaman And Nicobar Islands | Andamans,93,76,80,True,sufficiently_observed,eligible
+district,Andaman And Nicobar Islands | Nicobar,84,70,59,False,limited_observations,excluded_district_cohort_union_84_bio_70_demo_59
+district,Andaman And Nicobar Islands | North And Middle Andaman,93,76,86,True,sufficiently_observed,eligible
+district,Andaman And Nicobar Islands | South Andaman,94,77,87,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Adilabad,99,80,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Alluri Sitharama Raju,98,81,88,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Anakapalli,98,78,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Anantapur,101,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Annamayya,96,79,89,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Bapatla,98,76,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Chittoor,100,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Dr. B. R. Ambedkar Konaseema,98,79,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | East Godavari,101,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Eluru,97,77,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Guntur,100,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Hyderabad,100,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Kakinada,99,80,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Karimnagar,98,81,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Khammam,98,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Krishna,101,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Kurnool,100,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Mahabubnagar,99,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Medak,97,81,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | N. T. R,99,81,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Nalgonda,98,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Nandyal,98,80,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Nizamabad,95,80,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Palnadu,98,77,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Parvathipuram Manyam,98,78,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Prakasam,100,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Rangareddy,98,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Sri Potti Sriramulu Nellore,100,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Sri Sathya Sai,98,78,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Srikakulam,99,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Tirupati,99,81,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Visakhapatnam,101,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Vizianagaram,101,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Warangal,98,83,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | West Godavari,101,82,90,True,sufficiently_observed,eligible
+district,Andhra Pradesh | Y.S.R. Kadapa,100,83,90,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Anjaw,84,62,67,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Changlang,98,78,90,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Dibang Valley,74,49,54,False,limited_observations,excluded_district_cohort_union_74_bio_49_demo_54
+district,Arunachal Pradesh | East Kameng,93,76,73,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | East Siang,92,75,78,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Kamle,54,30,36,False,highly_intermittent,excluded_intermittent_union_54_lt_80
+district,Arunachal Pradesh | Kra Daadi,86,64,69,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Kurung Kumey,89,73,59,False,limited_observations,excluded_district_cohort_union_89_bio_73_demo_59
+district,Arunachal Pradesh | Leparada,32,19,17,False,highly_intermittent,excluded_intermittent_union_32_lt_80
+district,Arunachal Pradesh | Lohit,92,76,87,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Longding,95,72,80,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Lower Dibang Valley,92,73,59,False,limited_observations,excluded_district_cohort_union_92_bio_73_demo_59
+district,Arunachal Pradesh | Lower Siang,82,55,66,False,limited_observations,excluded_district_cohort_union_82_bio_55_demo_66
+district,Arunachal Pradesh | Lower Subansiri,95,75,71,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Namsai,93,75,83,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Pakke Kessang,50,31,35,False,highly_intermittent,excluded_intermittent_union_50_lt_80
+district,Arunachal Pradesh | Papum Pare,99,79,89,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Shi-yomi,78,56,60,False,limited_observations,excluded_district_cohort_union_78_bio_56_demo_60
+district,Arunachal Pradesh | Siang,93,69,76,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Tawang,94,72,78,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Tirap,89,72,83,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Upper Siang,91,76,75,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | Upper Subansiri,91,68,67,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | West Kameng,98,81,88,True,sufficiently_observed,eligible
+district,Arunachal Pradesh | West Siang,96,76,82,True,sufficiently_observed,eligible
+district,Assam | Bajali,85,16,82,False,limited_observations,excluded_district_cohort_union_85_bio_16_demo_82
+district,Assam | Baksa,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Barpeta,101,83,90,True,sufficiently_observed,eligible
+district,Assam | Biswanath,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Bongaigaon,101,82,90,True,sufficiently_observed,eligible
+district,Assam | Cachar,101,82,90,True,sufficiently_observed,eligible
+district,Assam | Charaideo,97,82,90,True,sufficiently_observed,eligible
+district,Assam | Chirang,98,81,90,True,sufficiently_observed,eligible
+district,Assam | Darrang,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Dhemaji,101,82,90,True,sufficiently_observed,eligible
+district,Assam | Dhubri,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Dibrugarh,97,80,90,True,sufficiently_observed,eligible
+district,Assam | Dima Hasao,100,78,90,True,sufficiently_observed,eligible
+district,Assam | Goalpara,99,82,90,True,sufficiently_observed,eligible
+district,Assam | Golaghat,98,82,90,True,sufficiently_observed,eligible
+district,Assam | Hailakandi,99,82,90,True,sufficiently_observed,eligible
+district,Assam | Hojai,101,81,90,True,sufficiently_observed,eligible
+district,Assam | Jorhat,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Kamrup,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Kamrup Metro,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Karbi Anglong,100,83,90,True,sufficiently_observed,eligible
+district,Assam | Karimganj,100,83,90,True,sufficiently_observed,eligible
+district,Assam | Kokrajhar,101,82,90,True,sufficiently_observed,eligible
+district,Assam | Lakhimpur,101,82,90,True,sufficiently_observed,eligible
+district,Assam | Majuli,94,77,87,True,sufficiently_observed,eligible
+district,Assam | Morigaon,99,82,90,True,sufficiently_observed,eligible
+district,Assam | Nagaon,101,83,90,True,sufficiently_observed,eligible
+district,Assam | Nalbari,100,82,90,True,sufficiently_observed,eligible
+district,Assam | Sivasagar,97,82,90,True,sufficiently_observed,eligible
+district,Assam | Sonitpur,101,82,90,True,sufficiently_observed,eligible
+district,Assam | South Salmara Mankachar,100,80,89,True,sufficiently_observed,eligible
+district,Assam | Sribhumi,97,73,90,True,sufficiently_observed,eligible
+district,Assam | Tamulpur,87,40,85,False,limited_observations,excluded_district_cohort_union_87_bio_40_demo_85
+district,Assam | Tinsukia,99,82,90,True,sufficiently_observed,eligible
+district,Assam | Udalguri,98,82,90,True,sufficiently_observed,eligible
+district,Assam | West Karbi Anglong,95,76,87,True,sufficiently_observed,eligible
+district,Bihar | Araria,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Arwal,100,80,90,True,sufficiently_observed,eligible
+district,Bihar | Aurangabad,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Banka,100,80,90,True,sufficiently_observed,eligible
+district,Bihar | Begusarai,100,82,90,True,sufficiently_observed,eligible
+district,Bihar | Bhagalpur,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Bhojpur,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Buxar,100,81,90,True,sufficiently_observed,eligible
+district,Bihar | Darbhanga,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | East Champaran,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Gaya,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Gopalganj,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Jamui,100,81,90,True,sufficiently_observed,eligible
+district,Bihar | Jehanabad,101,81,90,True,sufficiently_observed,eligible
+district,Bihar | Kaimur (Bhabua),101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Katihar,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Khagaria,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Kishanganj,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Lakhisarai,99,81,90,True,sufficiently_observed,eligible
+district,Bihar | Madhepura,101,81,90,True,sufficiently_observed,eligible
+district,Bihar | Madhubani,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Munger,99,80,90,True,sufficiently_observed,eligible
+district,Bihar | Muzaffarpur,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Nalanda,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Nawada,101,81,90,True,sufficiently_observed,eligible
+district,Bihar | Patna,101,81,90,True,sufficiently_observed,eligible
+district,Bihar | Purnia,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Rohtas,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Saharsa,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Samastipur,100,82,90,True,sufficiently_observed,eligible
+district,Bihar | Saran,101,81,90,True,sufficiently_observed,eligible
+district,Bihar | Sheikhpura,101,80,90,True,sufficiently_observed,eligible
+district,Bihar | Sheohar,100,80,89,True,sufficiently_observed,eligible
+district,Bihar | Sitamarhi,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Siwan,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | Supaul,101,83,90,True,sufficiently_observed,eligible
+district,Bihar | Vaishali,101,82,90,True,sufficiently_observed,eligible
+district,Bihar | West Champaran,101,82,90,True,sufficiently_observed,eligible
+district,Chandigarh | Chandigarh,100,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Balod,99,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Baloda Bazar,100,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Balrampur,100,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Bastar,99,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Bemetara,99,82,89,True,sufficiently_observed,eligible
+district,Chhattisgarh | Bijapur,99,81,89,True,sufficiently_observed,eligible
+district,Chhattisgarh | Bilaspur,101,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Dantewada,97,80,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Dhamtari,98,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Durg,100,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Gariyaband,97,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Gaurela-Pendra-Marwahi,94,71,84,True,sufficiently_observed,eligible
+district,Chhattisgarh | Janjgir-Champa,101,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Jashpur,100,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Kabirdham,100,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Kanker,98,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Khairagarh Chhuikhadan Gandai,94,62,85,True,sufficiently_observed,eligible
+district,Chhattisgarh | Kondagaon,97,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Korba,99,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Koriya,98,81,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Mahasamund,99,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Manendragarh-Chirmiri-Bharatpur,96,62,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Mohla-Manpur-Ambagarh Chowki,96,72,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Mungeli,99,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Narayanpur,98,75,68,True,sufficiently_observed,eligible
+district,Chhattisgarh | Raigarh,99,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Raipur,100,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Rajnandgaon,98,82,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Sakti,96,78,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Sarangarh-Bilaigarh,94,78,88,True,sufficiently_observed,eligible
+district,Chhattisgarh | Sukma,97,79,85,True,sufficiently_observed,eligible
+district,Chhattisgarh | Surajpur,100,83,90,True,sufficiently_observed,eligible
+district,Chhattisgarh | Surguja,100,82,90,True,sufficiently_observed,eligible
+district,Dadra And Nagar Haveli And Daman And Diu | Dadra and Nagar Haveli,99,82,90,True,sufficiently_observed,eligible
+district,Dadra And Nagar Haveli And Daman And Diu | Daman,97,79,89,True,sufficiently_observed,eligible
+district,Dadra And Nagar Haveli And Daman And Diu | Diu,91,73,83,True,sufficiently_observed,eligible
+district,Delhi | Central Delhi,101,81,90,True,sufficiently_observed,eligible
+district,Delhi | East Delhi,100,82,90,True,sufficiently_observed,eligible
+district,Delhi | Najafgarh,84,71,54,False,limited_observations,excluded_district_cohort_union_84_bio_71_demo_54
+district,Delhi | New Delhi,95,78,88,True,sufficiently_observed,eligible
+district,Delhi | North Delhi,101,82,87,True,sufficiently_observed,eligible
+district,Delhi | North East Delhi,101,83,90,True,sufficiently_observed,eligible
+district,Delhi | North West Delhi,101,83,90,True,sufficiently_observed,eligible
+district,Delhi | Shahdara,98,78,89,True,sufficiently_observed,eligible
+district,Delhi | South Delhi,101,82,90,True,sufficiently_observed,eligible
+district,Delhi | South East Delhi,90,57,68,False,limited_observations,excluded_district_cohort_union_90_bio_57_demo_68
+district,Delhi | South West Delhi,101,82,90,True,sufficiently_observed,eligible
+district,Delhi | West Delhi,101,82,90,True,sufficiently_observed,eligible
+district,Goa | Bardez,41,25,18,False,highly_intermittent,excluded_intermittent_union_41_lt_80
+district,Goa | Bicholim,2,0,2,False,insufficient_observations,excluded_insufficient_union_2_lt_20
+district,Goa | North Goa,99,82,90,True,sufficiently_observed,eligible
+district,Goa | South Goa,99,80,90,True,sufficiently_observed,eligible
+district,Goa | Tiswadi,4,2,2,False,insufficient_observations,excluded_insufficient_union_4_lt_20
+district,Gujarat | Ahmedabad,101,83,90,True,sufficiently_observed,eligible
+district,Gujarat | Amreli,99,81,90,True,sufficiently_observed,eligible
+district,Gujarat | Anand,99,79,90,True,sufficiently_observed,eligible
+district,Gujarat | Arvalli,98,78,89,True,sufficiently_observed,eligible
+district,Gujarat | Banaskantha,99,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Bharuch,99,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Bhavnagar,99,81,90,True,sufficiently_observed,eligible
+district,Gujarat | Botad,98,79,89,True,sufficiently_observed,eligible
+district,Gujarat | Chhotaudepur,98,81,90,True,sufficiently_observed,eligible
+district,Gujarat | Dahod,99,82,89,True,sufficiently_observed,eligible
+district,Gujarat | Dang,98,80,86,True,sufficiently_observed,eligible
+district,Gujarat | Devbhumi Dwarka,97,79,89,True,sufficiently_observed,eligible
+district,Gujarat | Gandhinagar,98,79,90,True,sufficiently_observed,eligible
+district,Gujarat | Gir Somnath,100,81,89,True,sufficiently_observed,eligible
+district,Gujarat | Jamnagar,101,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Junagadh,98,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Kachchh,100,83,90,True,sufficiently_observed,eligible
+district,Gujarat | Kheda,99,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Mahesana,100,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Mahisagar,96,81,89,True,sufficiently_observed,eligible
+district,Gujarat | Morbi,98,78,89,True,sufficiently_observed,eligible
+district,Gujarat | Narmada,98,78,90,True,sufficiently_observed,eligible
+district,Gujarat | Navsari,97,79,90,True,sufficiently_observed,eligible
+district,Gujarat | Panchmahals,99,82,90,True,sufficiently_observed,eligible
+district,Gujarat | Patan,99,81,90,True,sufficiently_observed,eligible
+district,Gujarat | Porbandar,98,78,90,True,sufficiently_observed,eligible
+district,Gujarat | Rajkot,100,83,90,True,sufficiently_observed,eligible
+district,Gujarat | Sabarkantha,98,82,90,True,sufficiently_observed,eligible
+district,Gujarat | Surat,101,84,90,True,sufficiently_observed,eligible
+district,Gujarat | Surendranagar,98,81,89,True,sufficiently_observed,eligible
+district,Gujarat | Tapi,98,80,90,True,sufficiently_observed,eligible
+district,Gujarat | Vadodara,101,82,90,True,sufficiently_observed,eligible
+district,Gujarat | Valsad,99,81,90,True,sufficiently_observed,eligible
+district,Haryana | Akhera,1,1,0,False,insufficient_observations,excluded_insufficient_union_1_lt_20
+district,Haryana | Ambala,99,81,90,True,sufficiently_observed,eligible
+district,Haryana | Bhiwani,99,82,90,True,sufficiently_observed,eligible
+district,Haryana | Charkhi Dadri,100,78,90,True,sufficiently_observed,eligible
+district,Haryana | Faridabad,101,82,90,True,sufficiently_observed,eligible
+district,Haryana | Fatehabad,99,82,90,True,sufficiently_observed,eligible
+district,Haryana | Gurugram,100,82,90,True,sufficiently_observed,eligible
+district,Haryana | Hisar,101,83,90,True,sufficiently_observed,eligible
+district,Haryana | Jhajjar,99,80,90,True,sufficiently_observed,eligible
+district,Haryana | Jind,99,80,90,True,sufficiently_observed,eligible
+district,Haryana | Kaithal,98,81,90,True,sufficiently_observed,eligible
+district,Haryana | Karnal,98,82,90,True,sufficiently_observed,eligible
+district,Haryana | Kurukshetra,98,80,90,True,sufficiently_observed,eligible
+district,Haryana | Mahendragarh,100,82,90,True,sufficiently_observed,eligible
+district,Haryana | Nuh,100,81,90,True,sufficiently_observed,eligible
+district,Haryana | Palwal,100,81,90,True,sufficiently_observed,eligible
+district,Haryana | Panchkula,99,80,90,True,sufficiently_observed,eligible
+district,Haryana | Panipat,101,81,90,True,sufficiently_observed,eligible
+district,Haryana | Rewari,101,82,90,True,sufficiently_observed,eligible
+district,Haryana | Rohtak,100,81,90,True,sufficiently_observed,eligible
+district,Haryana | Sirsa,98,82,90,True,sufficiently_observed,eligible
+district,Haryana | Sonipat,100,82,90,True,sufficiently_observed,eligible
+district,Haryana | Yamunanagar,98,81,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Bilaspur,98,80,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Chamba,98,81,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Hamirpur,96,80,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Kangra,98,82,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Kinnaur,96,78,85,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Kullu,98,80,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Lahaul and Spiti,90,71,75,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Mandi,99,83,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Shimla,100,82,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Sirmaur,98,81,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Solan,97,80,90,True,sufficiently_observed,eligible
+district,Himachal Pradesh | Una,100,80,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Anantnag,98,81,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Bandipora,97,78,85,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Baramulla,100,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Budgam,99,80,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Doda,99,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Ganderbal,97,79,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Jammu,101,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Kargil,96,79,88,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Kathua,101,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Kishtwar,98,82,85,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Kulgam,97,80,86,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Kupwara,99,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Leh,92,79,85,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Poonch,98,82,86,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Pulwama,98,78,89,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Rajouri,99,82,89,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Ramban,99,81,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Reasi,99,82,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Samba,96,81,87,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Shopian,94,76,66,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Srinagar,100,81,90,True,sufficiently_observed,eligible
+district,Jammu And Kashmir | Udhampur,100,80,89,True,sufficiently_observed,eligible
+district,Jharkhand | Bokaro,100,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Chatra,100,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Deoghar,100,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Dhanbad,101,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Dumka,99,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | East Singhbhum,101,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Garhwa,100,83,90,True,sufficiently_observed,eligible
+district,Jharkhand | Giridih,100,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Godda,100,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Gumla,99,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Hazaribagh,100,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Jamtara,99,81,89,True,sufficiently_observed,eligible
+district,Jharkhand | Khunti,100,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Koderma,99,80,90,True,sufficiently_observed,eligible
+district,Jharkhand | Latehar,99,80,90,True,sufficiently_observed,eligible
+district,Jharkhand | Lohardaga,99,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Pakur,100,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Palamu,99,82,90,True,sufficiently_observed,eligible
+district,Jharkhand | Ramgarh,100,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Ranchi,100,80,90,True,sufficiently_observed,eligible
+district,Jharkhand | Sahibganj,101,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | Seraikela-Kharsawan,100,80,90,True,sufficiently_observed,eligible
+district,Jharkhand | Simdega,98,81,90,True,sufficiently_observed,eligible
+district,Jharkhand | West Singhbhum,100,82,90,True,sufficiently_observed,eligible
+district,Karnataka | Bagalkot,101,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Ballari,100,82,90,True,sufficiently_observed,eligible
+district,Karnataka | Belagavi,101,83,90,True,sufficiently_observed,eligible
+district,Karnataka | Bengaluru,101,83,90,True,sufficiently_observed,eligible
+district,Karnataka | Bengaluru Rural,99,79,90,True,sufficiently_observed,eligible
+district,Karnataka | Bengaluru South,90,63,88,True,sufficiently_observed,eligible
+district,Karnataka | Bengaluru Urban,0,0,0,False,insufficient_observations,excluded_unobserved_in_sep_dec
+district,Karnataka | Bidar,101,83,90,True,sufficiently_observed,eligible
+district,Karnataka | Chamarajanagar,99,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Chikkaballapur,100,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Chikkamagaluru,99,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Chitradurga,100,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Dakshina Kannada,101,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Davanagere,101,82,90,True,sufficiently_observed,eligible
+district,Karnataka | Dharwad,101,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Gadag,99,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Hassan,98,82,90,True,sufficiently_observed,eligible
+district,Karnataka | Haveri,101,82,90,True,sufficiently_observed,eligible
+district,Karnataka | Kalaburagi,100,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Kodagu,99,79,90,True,sufficiently_observed,eligible
+district,Karnataka | Kolar,99,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Koppal,99,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Mandya,99,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Mysuru,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Raichur,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Ramanagara,98,80,90,True,sufficiently_observed,eligible
+district,Karnataka | Shivamogga,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Tumakuru,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Udupi,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Uttara Kannada,100,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Vijayanagara,98,78,90,True,sufficiently_observed,eligible
+district,Karnataka | Vijayapura,101,81,90,True,sufficiently_observed,eligible
+district,Karnataka | Yadgir,100,81,90,True,sufficiently_observed,eligible
+district,Kerala | Alappuzha,101,82,90,True,sufficiently_observed,eligible
+district,Kerala | Ernakulam,99,83,90,True,sufficiently_observed,eligible
+district,Kerala | Idukki,97,81,89,True,sufficiently_observed,eligible
+district,Kerala | Kannur,99,82,90,True,sufficiently_observed,eligible
+district,Kerala | Kasaragod,100,82,90,True,sufficiently_observed,eligible
+district,Kerala | Kollam,99,82,90,True,sufficiently_observed,eligible
+district,Kerala | Kottayam,99,81,90,True,sufficiently_observed,eligible
+district,Kerala | Kozhikode,101,82,90,True,sufficiently_observed,eligible
+district,Kerala | Malappuram,99,81,90,True,sufficiently_observed,eligible
+district,Kerala | Palakkad,100,82,90,True,sufficiently_observed,eligible
+district,Kerala | Pathanamthitta,99,81,89,True,sufficiently_observed,eligible
+district,Kerala | Thiruvananthapuram,99,80,90,True,sufficiently_observed,eligible
+district,Kerala | Thrissur,99,81,90,True,sufficiently_observed,eligible
+district,Kerala | Wayanad,97,79,88,True,sufficiently_observed,eligible
+district,Ladakh | Kargil,94,77,88,True,sufficiently_observed,eligible
+district,Ladakh | Leh,91,79,86,True,sufficiently_observed,eligible
+district,Lakshadweep | Lakshadweep,93,79,85,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Agar Malwa,98,78,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Alirajpur,98,79,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Anuppur,98,79,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Ashoknagar,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Balaghat,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Barwani,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Betul,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Bhind,100,83,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Bhopal,101,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Burhanpur,99,80,88,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Chhatarpur,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Chhindwara,101,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Damoh,98,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Datia,98,80,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Dewas,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Dhar,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Dindori,98,80,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Guna,99,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Gwalior,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Harda,99,80,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Indore,101,83,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Jabalpur,98,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Jhabua,99,80,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Katni,100,79,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Khandwa,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Khargone,100,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Maihar,97,77,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Mandla,99,79,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Mandsaur,99,83,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Mauganj,98,80,88,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Morena,99,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Narmadapuram,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Narsinghpur,98,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Neemuch,101,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Niwari,94,74,88,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Pandhurna,89,68,83,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Panna,99,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Raisen,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Rajgarh,98,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Ratlam,100,80,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Rewa,101,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Sagar,100,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Satna,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Sehore,100,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Seoni,98,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Shahdol,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Shajapur,99,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Sheopur,98,81,88,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Shivpuri,101,81,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Sidhi,99,80,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Singrauli,99,82,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Tikamgarh,98,80,89,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Ujjain,99,80,90,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Umaria,100,80,88,True,sufficiently_observed,eligible
+district,Madhya Pradesh | Vidisha,99,81,90,True,sufficiently_observed,eligible
+district,Maharashtra | Ahilyanagar,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Akola,98,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Amravati,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Beed,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Bhandara,99,82,89,True,sufficiently_observed,eligible
+district,Maharashtra | Buldhana,100,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Chandrapur,98,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Chhatrapati Sambhajinagar,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Dharashiv,99,81,90,True,sufficiently_observed,eligible
+district,Maharashtra | Dhule,100,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Gadchiroli,98,80,90,True,sufficiently_observed,eligible
+district,Maharashtra | Gondiya,99,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Hingoli,99,81,90,True,sufficiently_observed,eligible
+district,Maharashtra | Jalgaon,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Jalna,100,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Kolhapur,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Latur,100,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Mumbai,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Mumbai City,99,81,90,True,sufficiently_observed,eligible
+district,Maharashtra | Mumbai Suburban,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Nagpur,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Nanded,100,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Nandurbar,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Nashik,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Palghar,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Parbhani,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Pune,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Raigad,101,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Ratnagiri,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Sangli,101,80,90,True,sufficiently_observed,eligible
+district,Maharashtra | Satara,99,84,90,True,sufficiently_observed,eligible
+district,Maharashtra | Sindhudurg,101,81,90,True,sufficiently_observed,eligible
+district,Maharashtra | Solapur,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Thane,101,83,90,True,sufficiently_observed,eligible
+district,Maharashtra | Wardha,100,82,89,True,sufficiently_observed,eligible
+district,Maharashtra | Washim,100,82,90,True,sufficiently_observed,eligible
+district,Maharashtra | Yavatmal,100,82,90,True,sufficiently_observed,eligible
+district,Manipur | Bishnupur,101,81,87,True,sufficiently_observed,eligible
+district,Manipur | Chandel,97,80,89,True,sufficiently_observed,eligible
+district,Manipur | Churachandpur,99,79,87,True,sufficiently_observed,eligible
+district,Manipur | Imphal East,101,82,90,True,sufficiently_observed,eligible
+district,Manipur | Imphal West,98,82,90,True,sufficiently_observed,eligible
+district,Manipur | Jiribam,94,74,83,True,sufficiently_observed,eligible
+district,Manipur | Kakching,92,76,83,True,sufficiently_observed,eligible
+district,Manipur | Kangpokpi,2,0,2,False,insufficient_observations,excluded_insufficient_union_2_lt_20
+district,Manipur | Pherzawl,47,2,44,False,highly_intermittent,excluded_intermittent_union_47_lt_80
+district,Manipur | Senapati,99,82,90,True,sufficiently_observed,eligible
+district,Manipur | Tamenglong,98,79,88,True,sufficiently_observed,eligible
+district,Manipur | Thoubal,100,82,90,True,sufficiently_observed,eligible
+district,Manipur | Ukhrul,98,82,88,True,sufficiently_observed,eligible
+district,Meghalaya | East Garo Hills,98,63,86,True,sufficiently_observed,eligible
+district,Meghalaya | East Jaintia Hills,96,71,78,True,sufficiently_observed,eligible
+district,Meghalaya | East Khasi Hills,101,79,90,True,sufficiently_observed,eligible
+district,Meghalaya | Eastern West Khasi Hills,81,8,60,False,limited_observations,excluded_district_cohort_union_81_bio_8_demo_60
+district,Meghalaya | Jaintia Hills,20,7,15,False,highly_intermittent,excluded_intermittent_union_20_lt_80
+district,Meghalaya | North Garo Hills,96,69,87,True,sufficiently_observed,eligible
+district,Meghalaya | Ri Bhoi,99,80,89,True,sufficiently_observed,eligible
+district,Meghalaya | South Garo Hills,94,60,80,True,sufficiently_observed,eligible
+district,Meghalaya | South West Garo Hills,96,77,83,True,sufficiently_observed,eligible
+district,Meghalaya | South West Khasi Hills,98,76,79,True,sufficiently_observed,eligible
+district,Meghalaya | West Garo Hills,100,77,90,True,sufficiently_observed,eligible
+district,Meghalaya | West Jaintia Hills,97,74,83,True,sufficiently_observed,eligible
+district,Meghalaya | West Khasi Hills,98,76,79,True,sufficiently_observed,eligible
+district,Mizoram | Aizawl,99,82,90,True,sufficiently_observed,eligible
+district,Mizoram | Champhai,96,75,85,True,sufficiently_observed,eligible
+district,Mizoram | Hnahthial,32,15,22,False,highly_intermittent,excluded_intermittent_union_32_lt_80
+district,Mizoram | Khawzawl,33,8,19,False,highly_intermittent,excluded_intermittent_union_33_lt_80
+district,Mizoram | Kolasib,94,78,80,True,sufficiently_observed,eligible
+district,Mizoram | Lawngtlai,96,80,86,True,sufficiently_observed,eligible
+district,Mizoram | Lunglei,97,76,86,True,sufficiently_observed,eligible
+district,Mizoram | Mamit,94,74,81,True,sufficiently_observed,eligible
+district,Mizoram | Saiha,95,75,76,True,sufficiently_observed,eligible
+district,Mizoram | Saitual,57,19,47,False,highly_intermittent,excluded_intermittent_union_57_lt_80
+district,Mizoram | Serchhip,89,78,77,True,sufficiently_observed,eligible
+district,Nagaland | Chumukedima,89,55,83,False,limited_observations,excluded_district_cohort_union_89_bio_55_demo_83
+district,Nagaland | Dimapur,99,81,90,True,sufficiently_observed,eligible
+district,Nagaland | Kiphire,97,77,71,True,sufficiently_observed,eligible
+district,Nagaland | Kohima,98,80,89,True,sufficiently_observed,eligible
+district,Nagaland | Longleng,97,76,77,True,sufficiently_observed,eligible
+district,Nagaland | Meluri,74,67,36,False,limited_observations,excluded_district_cohort_union_74_bio_67_demo_36
+district,Nagaland | Mokokchung,99,81,80,True,sufficiently_observed,eligible
+district,Nagaland | Mon,100,81,87,True,sufficiently_observed,eligible
+district,Nagaland | Niuland,74,36,58,False,limited_observations,excluded_district_cohort_union_74_bio_36_demo_58
+district,Nagaland | Noklak,86,67,68,True,sufficiently_observed,eligible
+district,Nagaland | Peren,99,77,82,True,sufficiently_observed,eligible
+district,Nagaland | Phek,96,78,84,True,sufficiently_observed,eligible
+district,Nagaland | Shamator,93,50,65,False,limited_observations,excluded_district_cohort_union_93_bio_50_demo_65
+district,Nagaland | Tseminyu,59,30,38,False,highly_intermittent,excluded_intermittent_union_59_lt_80
+district,Nagaland | Tuensang,100,81,83,True,sufficiently_observed,eligible
+district,Nagaland | Wokha,98,77,75,True,sufficiently_observed,eligible
+district,Nagaland | Zunheboto,98,79,83,True,sufficiently_observed,eligible
+district,Odisha | Angul,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Balangir,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Baleshwar,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Balianta,1,0,1,False,insufficient_observations,excluded_insufficient_union_1_lt_20
+district,Odisha | Bargarh,98,83,90,True,sufficiently_observed,eligible
+district,Odisha | Bhadrak,100,82,90,True,sufficiently_observed,eligible
+district,Odisha | Boudh,96,80,89,True,sufficiently_observed,eligible
+district,Odisha | Cuttack,101,82,90,True,sufficiently_observed,eligible
+district,Odisha | Deogarh,98,81,90,True,sufficiently_observed,eligible
+district,Odisha | Dhenkanal,98,81,90,True,sufficiently_observed,eligible
+district,Odisha | Gajapati,98,80,90,True,sufficiently_observed,eligible
+district,Odisha | Ganjam,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Jagatsinghapur,100,81,90,True,sufficiently_observed,eligible
+district,Odisha | Jagatsinghpur,96,80,89,True,sufficiently_observed,eligible
+district,Odisha | Jajpur,99,81,90,True,sufficiently_observed,eligible
+district,Odisha | Jharsuguda,98,82,90,True,sufficiently_observed,eligible
+district,Odisha | Kalahandi,100,83,90,True,sufficiently_observed,eligible
+district,Odisha | Kandhamal,100,82,90,True,sufficiently_observed,eligible
+district,Odisha | Kendrapara,98,82,90,True,sufficiently_observed,eligible
+district,Odisha | Kendujhar,100,82,90,True,sufficiently_observed,eligible
+district,Odisha | Khordha,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Koraput,100,83,90,True,sufficiently_observed,eligible
+district,Odisha | Malkangiri,98,82,90,True,sufficiently_observed,eligible
+district,Odisha | Mayurbhanj,100,82,90,True,sufficiently_observed,eligible
+district,Odisha | Nabarangpur,99,82,90,True,sufficiently_observed,eligible
+district,Odisha | Nayagarh,99,81,90,True,sufficiently_observed,eligible
+district,Odisha | Nuapada,98,81,89,True,sufficiently_observed,eligible
+district,Odisha | Puri,98,82,90,True,sufficiently_observed,eligible
+district,Odisha | Rayagada,100,81,90,True,sufficiently_observed,eligible
+district,Odisha | Sambalpur,99,81,90,True,sufficiently_observed,eligible
+district,Odisha | Subarnapur,98,82,90,True,sufficiently_observed,eligible
+district,Odisha | Sundargarh,99,82,90,True,sufficiently_observed,eligible
+district,Puducherry | Karaikal,99,80,89,True,sufficiently_observed,eligible
+district,Puducherry | Puducherry,100,83,90,True,sufficiently_observed,eligible
+district,Puducherry | Yanam,78,60,65,False,limited_observations,excluded_district_cohort_union_78_bio_60_demo_65
+district,Punjab | Amritsar,101,82,90,True,sufficiently_observed,eligible
+district,Punjab | Barnala,99,82,90,True,sufficiently_observed,eligible
+district,Punjab | Bathinda,99,83,90,True,sufficiently_observed,eligible
+district,Punjab | Faridkot,98,81,89,True,sufficiently_observed,eligible
+district,Punjab | Fatehgarh Sahib,99,82,88,True,sufficiently_observed,eligible
+district,Punjab | Fazilka,100,83,90,True,sufficiently_observed,eligible
+district,Punjab | Firozpur,98,82,90,True,sufficiently_observed,eligible
+district,Punjab | Gurdaspur,99,82,90,True,sufficiently_observed,eligible
+district,Punjab | Hoshiarpur,101,81,90,True,sufficiently_observed,eligible
+district,Punjab | Jalandhar,98,83,90,True,sufficiently_observed,eligible
+district,Punjab | Kapurthala,99,81,90,True,sufficiently_observed,eligible
+district,Punjab | Ludhiana,100,83,90,True,sufficiently_observed,eligible
+district,Punjab | Malerkotla,96,80,88,True,sufficiently_observed,eligible
+district,Punjab | Mansa,99,80,89,True,sufficiently_observed,eligible
+district,Punjab | Moga,99,81,90,True,sufficiently_observed,eligible
+district,Punjab | Pathankot,98,80,90,True,sufficiently_observed,eligible
+district,Punjab | Patiala,99,83,90,True,sufficiently_observed,eligible
+district,Punjab | Rupnagar,99,82,90,True,sufficiently_observed,eligible
+district,Punjab | SAS Nagar (Mohali),101,82,90,True,sufficiently_observed,eligible
+district,Punjab | Sangrur,99,81,90,True,sufficiently_observed,eligible
+district,Punjab | Shaheed Bhagat Singh Nagar,98,79,90,True,sufficiently_observed,eligible
+district,Punjab | Sri Muktsar Sahib,97,83,90,True,sufficiently_observed,eligible
+district,Punjab | Tarn Taran,99,80,90,True,sufficiently_observed,eligible
+district,Rajasthan | Ajmer,101,84,90,True,sufficiently_observed,eligible
+district,Rajasthan | Alwar,100,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Balotra,37,5,37,False,highly_intermittent,excluded_intermittent_union_37_lt_80
+district,Rajasthan | Banswara,100,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Baran,100,80,90,True,sufficiently_observed,eligible
+district,Rajasthan | Barmer,101,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Beawar,38,6,37,False,highly_intermittent,excluded_intermittent_union_38_lt_80
+district,Rajasthan | Bharatpur,101,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Bhilwara,101,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Bikaner,101,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Bundi,100,80,90,True,sufficiently_observed,eligible
+district,Rajasthan | Chittorgarh,101,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Churu,101,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Dausa,100,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Deeg,90,56,89,False,limited_observations,excluded_district_cohort_union_90_bio_56_demo_89
+district,Rajasthan | Dholpur,98,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Didwana-Kuchaman,39,7,39,False,highly_intermittent,excluded_intermittent_union_39_lt_80
+district,Rajasthan | Dungarpur,99,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Ganganagar,100,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Hanumangarh,99,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jaipur,101,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jaisalmer,100,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jalore,100,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jhalawar,99,80,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jhunjhunu,99,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Jodhpur,101,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Karauli,100,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Khairthal-Tijara,39,9,39,False,highly_intermittent,excluded_intermittent_union_39_lt_80
+district,Rajasthan | Kota,100,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Kotputli-Behror,39,7,39,False,highly_intermittent,excluded_intermittent_union_39_lt_80
+district,Rajasthan | Nagaur,101,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Pali,100,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Phalodi,37,2,37,False,highly_intermittent,excluded_intermittent_union_37_lt_80
+district,Rajasthan | Pratapgarh,100,81,89,True,sufficiently_observed,eligible
+district,Rajasthan | Rajsamand,101,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Salumbar,51,1,50,False,highly_intermittent,excluded_intermittent_union_51_lt_80
+district,Rajasthan | Sawai Madhopur,101,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Sikar,100,82,90,True,sufficiently_observed,eligible
+district,Rajasthan | Sirohi,99,81,90,True,sufficiently_observed,eligible
+district,Rajasthan | Tonk,100,83,90,True,sufficiently_observed,eligible
+district,Rajasthan | Udaipur,101,83,90,True,sufficiently_observed,eligible
+district,Sikkim | East Sikkim,97,78,88,True,sufficiently_observed,eligible
+district,Sikkim | Mangan,35,0,33,False,highly_intermittent,excluded_intermittent_union_35_lt_80
+district,Sikkim | Namchi,73,5,68,False,limited_observations,excluded_district_cohort_union_73_bio_5_demo_68
+district,Sikkim | North Sikkim,87,70,76,True,sufficiently_observed,eligible
+district,Sikkim | South Sikkim,92,75,86,True,sufficiently_observed,eligible
+district,Sikkim | West Sikkim,94,74,86,True,sufficiently_observed,eligible
+district,Tamil Nadu | Ariyalur,99,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Chengalpattu,98,78,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Chennai,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Coimbatore,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Cuddalore,101,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Dharmapuri,99,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Dindigul,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Erode,101,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Kallakurichi,99,80,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Kancheepuram,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Kanniyakumari,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Karur,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Krishnagiri,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Madurai,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Mayiladuthurai,98,78,89,True,sufficiently_observed,eligible
+district,Tamil Nadu | Nagapattinam,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Namakkal,101,81,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Perambalur,100,81,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Pudukkottai,101,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Ramanathapuram,98,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Ranipet,94,74,89,True,sufficiently_observed,eligible
+district,Tamil Nadu | Salem,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Sivaganga,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tenkasi,98,79,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Thanjavur,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | The Nilgiris,99,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Theni,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Thiruvarur,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Thoothukkudi,100,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tiruchirappalli,100,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tirunelveli,100,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tirupattur,98,80,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tiruppur,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tiruvallur,101,84,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Tiruvannamalai,101,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Vellore,100,83,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Viluppuram,100,82,90,True,sufficiently_observed,eligible
+district,Tamil Nadu | Virudhunagar,101,82,90,True,sufficiently_observed,eligible
+district,Telangana | Adilabad,99,82,89,True,sufficiently_observed,eligible
+district,Telangana | Bhadradri Kothagudem,100,81,90,True,sufficiently_observed,eligible
+district,Telangana | Hanumakonda,97,79,90,True,sufficiently_observed,eligible
+district,Telangana | Hyderabad,101,83,90,True,sufficiently_observed,eligible
+district,Telangana | Jagitial,98,81,90,True,sufficiently_observed,eligible
+district,Telangana | Jangaon,98,80,90,True,sufficiently_observed,eligible
+district,Telangana | Jayashankar Bhupalpally,98,82,90,True,sufficiently_observed,eligible
+district,Telangana | Jogulamba Gadwal,97,78,89,True,sufficiently_observed,eligible
+district,Telangana | Kamareddy,98,80,90,True,sufficiently_observed,eligible
+district,Telangana | Karimnagar,99,82,90,True,sufficiently_observed,eligible
+district,Telangana | Khammam,100,82,90,True,sufficiently_observed,eligible
+district,Telangana | Komaram Bheem,99,79,87,True,sufficiently_observed,eligible
+district,Telangana | Mahabubabad,98,81,90,True,sufficiently_observed,eligible
+district,Telangana | Mahabubnagar,99,83,90,True,sufficiently_observed,eligible
+district,Telangana | Mancherial,99,78,90,True,sufficiently_observed,eligible
+district,Telangana | Medak,98,82,90,True,sufficiently_observed,eligible
+district,Telangana | Medchal-Malkajgiri,100,81,90,True,sufficiently_observed,eligible
+district,Telangana | Medchalâmalkajgiri,1,0,1,False,insufficient_observations,excluded_insufficient_union_1_lt_20
+district,Telangana | Mulugu,98,78,90,True,sufficiently_observed,eligible
+district,Telangana | Nagarkurnool,98,82,90,True,sufficiently_observed,eligible
+district,Telangana | Nalgonda,100,83,90,True,sufficiently_observed,eligible
+district,Telangana | Narayanpet,99,78,90,True,sufficiently_observed,eligible
+district,Telangana | Nirmal,99,79,90,True,sufficiently_observed,eligible
+district,Telangana | Nizamabad,99,82,90,True,sufficiently_observed,eligible
+district,Telangana | Peddapalli,96,79,90,True,sufficiently_observed,eligible
+district,Telangana | Rajanna Sircilla,98,78,90,True,sufficiently_observed,eligible
+district,Telangana | Rangareddy,101,83,90,True,sufficiently_observed,eligible
+district,Telangana | Sangareddy,99,81,90,True,sufficiently_observed,eligible
+district,Telangana | Siddipet,99,81,90,True,sufficiently_observed,eligible
+district,Telangana | Suryapet,99,82,90,True,sufficiently_observed,eligible
+district,Telangana | Vikarabad,99,80,90,True,sufficiently_observed,eligible
+district,Telangana | Wanaparthy,99,78,90,True,sufficiently_observed,eligible
+district,Telangana | Warangal,99,81,90,True,sufficiently_observed,eligible
+district,Telangana | Warangal Rural,97,80,90,True,sufficiently_observed,eligible
+district,Telangana | Warangal Urban,99,79,90,True,sufficiently_observed,eligible
+district,Telangana | Yadadri Bhuvanagiri,98,80,90,True,sufficiently_observed,eligible
+district,Tripura | Dhalai,99,82,89,True,sufficiently_observed,eligible
+district,Tripura | Gomati,96,78,90,True,sufficiently_observed,eligible
+district,Tripura | Khowai,96,80,89,True,sufficiently_observed,eligible
+district,Tripura | North Tripura,99,80,90,True,sufficiently_observed,eligible
+district,Tripura | Sepahijala,96,76,89,True,sufficiently_observed,eligible
+district,Tripura | South Tripura,96,82,89,True,sufficiently_observed,eligible
+district,Tripura | Unakoti,96,79,90,True,sufficiently_observed,eligible
+district,Tripura | West Tripura,97,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Agra,101,84,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Aligarh,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Ambedkar Nagar,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Amethi,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Amroha,100,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Auraiya,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Ayodhya,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Azamgarh,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Baghpat,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Bahraich,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Ballia,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Balrampur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Banda,99,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Barabanki,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Bareilly,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Basti,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Bhadohi,100,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Bijnor,101,84,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Budaun,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Bulandshahr,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Chandauli,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Chitrakoot,99,82,89,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Deoria,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Etah,101,80,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Etawah,100,79,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Farrukhabad,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Fatehpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Firozabad,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Gautam Buddha Nagar,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Ghaziabad,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Ghazipur,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Gonda,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Gorakhpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Hamirpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Hapur,100,80,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Hardoi,101,84,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Hathras,99,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Jalaun,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Jaunpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Jhansi,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kannauj,101,80,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kanpur Dehat,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kanpur Nagar,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kasganj,100,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kaushambi,100,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kheri,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Kushinagar,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Lalitpur,100,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Lucknow,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Maharajganj,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Mahoba,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Mainpuri,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Mathura,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Mau,100,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Meerut,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Mirzapur,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Moradabad,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Muzaffarnagar,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Pilibhit,100,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Pratapgarh,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Prayagraj,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Raebareli,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Rampur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Saharanpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Sambhal,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Sant Kabir Nagar,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Shahjahanpur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Shamli,101,83,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Shravasti,100,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Siddharthnagar,101,81,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Sitapur,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Sonbhadra,99,80,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Sultanpur,100,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Unnao,101,82,90,True,sufficiently_observed,eligible
+district,Uttar Pradesh | Varanasi,101,82,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Almora,98,80,89,True,sufficiently_observed,eligible
+district,Uttarakhand | Bageshwar,97,80,89,True,sufficiently_observed,eligible
+district,Uttarakhand | Chamoli,99,82,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Champawat,97,80,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Dehradun,101,82,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Haridwar,101,83,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Nainital,100,81,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Pauri Garhwal,100,82,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Pithoragarh,98,80,89,True,sufficiently_observed,eligible
+district,Uttarakhand | Rudraprayag,99,81,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Tehri Garhwal,99,80,89,True,sufficiently_observed,eligible
+district,Uttarakhand | Udham Singh Nagar,101,81,90,True,sufficiently_observed,eligible
+district,Uttarakhand | Uttarkashi,97,80,89,True,sufficiently_observed,eligible
+district,West Bengal | Alipurduar,98,80,90,True,sufficiently_observed,eligible
+district,West Bengal | Bally Jagachha,6,5,1,False,insufficient_observations,excluded_insufficient_union_6_lt_20
+district,West Bengal | Bankura,101,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Barddhaman,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Birbhum,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Cooch Behar,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Dakshin Dinajpur,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Darjeeling,101,81,90,True,sufficiently_observed,eligible
+district,West Bengal | Domjur,4,3,1,False,insufficient_observations,excluded_insufficient_union_4_lt_20
+district,West Bengal | Hooghly,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Howrah,101,83,90,True,sufficiently_observed,eligible
+district,West Bengal | Jalpaiguri,99,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Jhargram,98,80,88,True,sufficiently_observed,eligible
+district,West Bengal | Kalimpong,93,72,86,True,sufficiently_observed,eligible
+district,West Bengal | Kolkata,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Malda,101,83,90,True,sufficiently_observed,eligible
+district,West Bengal | Medinipur,74,43,60,False,limited_observations,excluded_district_cohort_union_74_bio_43_demo_60
+district,West Bengal | Murshidabad,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Nadia,100,83,90,True,sufficiently_observed,eligible
+district,West Bengal | Naihati Anandabazar,1,0,1,False,insufficient_observations,excluded_insufficient_union_1_lt_20
+district,West Bengal | North 24 Parganas,101,83,90,True,sufficiently_observed,eligible
+district,West Bengal | Paschim Bardhaman,101,80,89,True,sufficiently_observed,eligible
+district,West Bengal | Paschim Medinipur,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Purba Bardhaman,100,79,90,True,sufficiently_observed,eligible
+district,West Bengal | Purba Medinipur,100,82,90,True,sufficiently_observed,eligible
+district,West Bengal | Purulia,100,83,90,True,sufficiently_observed,eligible
+district,West Bengal | South 24 Parganas,101,83,90,True,sufficiently_observed,eligible
+district,West Bengal | South DumDum(M),10,6,5,False,insufficient_observations,excluded_insufficient_union_10_lt_20
+district,West Bengal | Uttar Dinajpur,101,82,90,True,sufficiently_observed,eligible

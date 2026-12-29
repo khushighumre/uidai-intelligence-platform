@@ -1,0 +1,41 @@
+grain,entity_scope,period_regime,source_category,calendar_start,calendar_end,calendar_days,observed_days,missing_days,observed_pct,longest_missing_run,longest_observed_run,gap_count_gt_0,gap_median_days,gap_p75_days,gap_max_days,weekday_obs_days,weekend_obs_days
+national,India (1 national aggregate),full_mar_dec,all_union,2025-03-01,2025-12-31,306,115.0,191.0,37.58169934640523,61.0,36.0,16.0,0.0,0.0,61.0,81.0,34.0
+national,India (1 national aggregate),full_mar_dec,biometric,2025-03-01,2025-12-31,306,89.0,217.0,29.08496732026144,61.0,36.0,12.0,0.0,0.0,61.0,65.0,24.0
+national,India (1 national aggregate),full_mar_dec,demographic,2025-03-01,2025-12-31,306,95.0,211.0,31.045751633986928,61.0,36.0,10.0,0.0,0.0,61.0,69.0,26.0
+national,India (1 national aggregate),full_mar_dec,enrolment,2025-03-01,2025-12-31,306,92.0,214.0,30.065359477124183,61.0,36.0,16.0,0.0,0.0,61.0,65.0,27.0
+national,India (1 national aggregate),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,14.0,139.0,9.15032679738562,30.0,4.0,9.0,2.0,6.0,30.0,7.0,7.0
+national,India (1 national aggregate),sparse_mar_jul,biometric,2025-03-01,2025-07-31,153,5.0,148.0,3.2679738562091507,30.0,1.0,4.0,29.5,30.0,30.0,3.0,2.0
+national,India (1 national aggregate),sparse_mar_jul,demographic,2025-03-01,2025-07-31,153,5.0,148.0,3.2679738562091507,30.0,1.0,4.0,29.5,30.0,30.0,3.0,2.0
+national,India (1 national aggregate),sparse_mar_jul,enrolment,2025-03-01,2025-07-31,153,13.0,140.0,8.49673202614379,30.0,4.0,9.0,3.0,11.75,30.0,7.0,6.0
+national,India (1 national aggregate),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+national,India (1 national aggregate),gap_aug,biometric,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+national,India (1 national aggregate),gap_aug,demographic,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+national,India (1 national aggregate),gap_aug,enrolment,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+national,India (1 national aggregate),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,101.0,21.0,82.78688524590164,12.0,36.0,6.0,0.0,0.0,12.0,74.0,27.0
+national,India (1 national aggregate),dense_sep_dec,biometric,2025-09-01,2025-12-31,122,84.0,38.0,68.85245901639344,22.0,36.0,7.0,0.0,0.0,22.0,62.0,22.0
+national,India (1 national aggregate),dense_sep_dec,demographic,2025-09-01,2025-12-31,122,90.0,32.0,73.77049180327869,22.0,36.0,5.0,0.0,0.0,22.0,66.0,24.0
+national,India (1 national aggregate),dense_sep_dec,enrolment,2025-09-01,2025-12-31,122,79.0,43.0,64.75409836065575,19.0,36.0,6.0,0.0,0.0,19.0,58.0,21.0
+state,36 states/UTs (median),full_mar_dec,all_union,2025-03-01,2025-12-31,306,106.5,199.5,34.803921568627445,61.0,36.0,12.0,0.0,0.0,61.0,77.0,29.0
+state,36 states/UTs (min),full_mar_dec,all_union,2025-03-01,2025-12-31,306,98.0,193.0,32.02614379084967,61.0,28.0,11.0,0.0,0.0,61.0,72.0,26.0
+state,36 states/UTs (max),full_mar_dec,all_union,2025-03-01,2025-12-31,306,113.0,208.0,36.9281045751634,61.0,36.0,16.0,0.0,0.0,61.0,80.0,33.0
+district,807 districts (median),full_mar_dec,all_union,2025-03-01,2025-12-31,306,104.0,202.0,33.98692810457516,61.0,36.0,12.0,0.0,0.0,61.0,76.0,28.0
+district,807 districts (p10),full_mar_dec,all_union,2025-03-01,2025-12-31,306,99.0,200.0,32.35294117647059,61.0,28.0,11.0,0.0,0.0,61.0,73.0,25.0
+district,807 districts (p90),full_mar_dec,all_union,2025-03-01,2025-12-31,306,106.0,207.0,34.64052287581699,61.0,36.0,14.0,0.0,0.0,61.0,77.0,29.0
+state,36 states/UTs (median),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,5.5,147.5,3.5947712418300655,30.0,1.0,4.5,29.25,29.5,30.0,3.0,2.0
+state,36 states/UTs (min),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,5.0,141.0,3.2679738562091507,30.0,1.0,4.0,2.0,20.5,30.0,3.0,2.0
+state,36 states/UTs (max),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,12.0,148.0,7.8431372549019605,30.0,2.0,9.0,29.5,30.0,30.0,6.0,6.0
+district,807 districts (median),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,5.0,148.0,3.2679738562091507,30.0,1.0,4.0,29.5,30.0,30.0,3.0,2.0
+district,807 districts (p10),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,5.0,148.0,3.2679738562091507,30.0,1.0,4.0,29.5,29.950000000000003,30.0,3.0,2.0
+district,807 districts (p90),sparse_mar_jul,all_union,2025-03-01,2025-07-31,153,5.0,148.0,3.2679738562091507,30.0,1.0,4.0,29.5,30.0,30.0,3.0,2.0
+state,36 states/UTs (median),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+state,36 states/UTs (min),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+state,36 states/UTs (max),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+district,807 districts (median),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+district,807 districts (p10),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+district,807 districts (p90),gap_aug,all_union,2025-08-01,2025-08-31,31,0.0,31.0,0.0,31.0,0.0,0.0,,,0.0,0.0,0.0
+state,36 states/UTs (median),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,101.0,21.0,82.78688524590164,12.0,36.0,6.0,0.0,0.0,12.0,74.0,27.0
+state,36 states/UTs (min),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,93.0,21.0,76.22950819672131,12.0,28.0,6.0,0.0,0.0,12.0,69.0,24.0
+state,36 states/UTs (max),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,101.0,29.0,82.78688524590164,17.0,36.0,9.0,0.0,0.0,17.0,74.0,27.0
+district,807 districts (median),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,99.0,23.0,81.14754098360656,13.0,36.0,7.0,0.0,0.0,12.0,73.0,26.0
+district,807 districts (p10),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,94.0,21.0,77.04918032786885,12.0,28.0,6.0,0.0,0.0,12.0,70.60000000000001,24.0
+district,807 districts (p90),dense_sep_dec,all_union,2025-09-01,2025-12-31,122,101.0,28.0,82.78688524590164,15.0,36.0,9.0,0.0,0.0,15.0,74.0,27.0
