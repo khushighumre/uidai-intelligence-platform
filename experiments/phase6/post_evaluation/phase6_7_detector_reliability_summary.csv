@@ -1,0 +1,7 @@
+analysis_status,detector_name,grain,nov_bio_demo_scorable_pct,dec_bio_demo_scorable_pct,dec_enroll_scorable_pct,dec_bio_demo_triggered,dec_corroborated_triggers,dec_solo_uncorroborated_triggers,dec_solo_trigger_share_pct,dec_triggers_in_high_or_crit,dec_low_vol_trigger_rate_pct,dec_std_vol_trigger_rate_pct
+POST_HOC_DIAGNOSTIC,rolling_median_mad,district,86.29,89.48,3.11,866,241,625,72.17,38,2.71,2.06
+POST_HOC_DIAGNOSTIC,weekday_stratified_mad,district,86.03,89.34,36.01,54,15,39,72.22,3,0.16,0.13
+POST_HOC_DIAGNOSTIC,cusum_persistent_shift,district,86.29,89.48,3.11,2954,476,2478,83.89,87,4.45,8.38
+POST_HOC_DIAGNOSTIC,two_window_median_shift,district,72.95,84.11,3.11,1611,272,1339,83.12,32,5.04,4.17
+POST_HOC_DIAGNOSTIC,district_isolation_forest,district,72.59,82.53,0.0,428,243,185,43.22,82,,
+POST_HOC_DIAGNOSTIC,state_isolation_forest,state,73.33,86.11,0.0,82,50,32,39.02,18,,

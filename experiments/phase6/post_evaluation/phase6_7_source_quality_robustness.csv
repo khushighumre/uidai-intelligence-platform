@@ -1,0 +1,8 @@
+condition,expected_behavior,observed_severity,observed_caveat,passed
+unobserved_source,"severity=NOT_SCORABLE, combined_score=NaN, never NORMAL",NOT_SCORABLE,OPERATIONAL_ANOMALY_INDICATOR_NOT_FRAUD_OR_DEMAND,True
+insufficient_history,severity=NOT_SCORABLE when <10 trailing obs,NOT_SCORABLE,INSUFFICIENT_HISTORICAL_OBSERVATIONS,True
+low_volume_district,low_volume_flag=True preserved on median28<100,CRITICAL,low_volume_flag=True,True
+directional_disagreement,"WATCH with CONFLICTING_DETECTOR_SIGNALS, not CRITICAL",WATCH,CONFLICTING_DETECTOR_SIGNALS,True
+single_pillar_scorable_extreme,Single extreme detector never triggers CRITICAL,WATCH,SINGLE_DETECTOR_ELEVATION,True
+multi_pillar_corroboration,Corroborated multi-pillar spike escalates cleanly to HIGH/CRITICAL,CRITICAL,pillars=2,True
+regional_reporting_cluster_no_adjacency,multi_district_state_event=True with physical_adjacency_inferred=False & non-fraud caveat,event=True,OPERATIONAL_ANOMALY_INDICATOR_NOT_FRAUD_OR_DEMAND,True
