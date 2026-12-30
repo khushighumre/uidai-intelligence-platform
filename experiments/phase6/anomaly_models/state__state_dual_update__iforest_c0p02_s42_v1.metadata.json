@@ -1,0 +1,102 @@
+{
+  "phase": "6.4",
+  "created_utc": "2026-12-30T17:21:09.630238+00:00",
+  "model_id": "state__state_dual_update__iforest_c0p02_s42_v1",
+  "model_version": "state__state_dual_update__iforest_c0p02_s42_v1",
+  "algorithm": "sklearn.ensemble.IsolationForest",
+  "feature_configuration": "state_dual_update",
+  "geography_level": "state",
+  "predictor_columns": [
+    "bio_log1p_dev_28d",
+    "demo_log1p_dev_28d",
+    "bio_log1p_dev_dow",
+    "demo_log1p_dev_dow",
+    "bio_short_vs_long_log1p_trend",
+    "demo_short_vs_long_log1p_trend",
+    "bio_per_active_pincode_log1p_dev_28d",
+    "demo_per_active_pincode_log1p_dev_28d",
+    "cross_bio_to_demo_log_ratio_dev_28d",
+    "is_weekend"
+  ],
+  "model_params": {
+    "n_estimators": 100,
+    "max_samples": 256,
+    "contamination": 0.02,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "training_period": [
+    "2025-09-01",
+    "2025-11-09"
+  ],
+  "validation_period": [
+    "2025-11-10",
+    "2025-11-29"
+  ],
+  "december_data_accessed": false,
+  "random_seed": 42,
+  "train_rows": 956,
+  "val_rows": 396,
+  "training_data_fingerprint": "f001c72776ae213e54658427e99e2123f34866f46fa76d8b58084b6a24422038",
+  "preprocessing_metadata": {
+    "imputer_strategy": "median",
+    "imputer_add_indicator": true,
+    "train_medians": [
+      0.14730969071388245,
+      0.15108194947242737,
+      0.11083976924419403,
+      0.02974196895956993,
+      0.04484299570322037,
+      0.04602804034948349,
+      0.1253805309534073,
+      0.12491723895072937,
+      0.18556201457977295,
+      0.0
+    ],
+    "missing_indicator_feature_indices": [
+      2,
+      3
+    ],
+    "missing_indicator_feature_names": [
+      "bio_log1p_dev_dow",
+      "demo_log1p_dev_dow"
+    ],
+    "scaler": "RobustScaler",
+    "scaler_center": [
+      0.14730969071388245,
+      0.15108194947242737,
+      0.11083976924419403,
+      0.02974196895956993,
+      0.04484299570322037,
+      0.04602804034948349,
+      0.1253805309534073,
+      0.12491723895072937,
+      0.18556201457977295,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scaler_scale": [
+      0.6287797354161739,
+      0.6862013936042786,
+      0.5468573868274689,
+      0.5212727077305317,
+      0.2732694149017334,
+      0.2629300616681576,
+      0.5421389825642109,
+      0.5869614519178867,
+      0.6393709778785706,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "input_dtype": "float32"
+  },
+  "sklearn_version": "1.8.0",
+  "fit_runtime_seconds": 3.769,
+  "peak_traced_mb": 0.54,
+  "artifact_filename": "state__state_dual_update__iforest_c0p02_s42_v1.joblib",
+  "artifact_bytes": 298709,
+  "artifact_sha256": "ae0385385ef17f59284099a607ff1a2b05cfb6c394dd7147eb1c06b93cea0f2d",
+  "selection_rationale": "Separate state-grain Isolation Forest across 36 states (956 train / 396 val rows) preserving strict district/state feature-space isolation (synthetic ROC-AUC=0.9268, PR-AUC=0.7255, rho=0.9653)."
+}

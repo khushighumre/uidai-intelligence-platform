@@ -1,0 +1,98 @@
+{
+  "phase": "6.4",
+  "created_utc": "2026-12-30T17:21:09.542200+00:00",
+  "model_id": "district__dual_update_core__iforest_c0p02_s42_v1",
+  "model_version": "district__dual_update_core__iforest_c0p02_s42_v1",
+  "algorithm": "sklearn.ensemble.IsolationForest",
+  "feature_configuration": "dual_update_core",
+  "geography_level": "district",
+  "predictor_columns": [
+    "bio_log1p_dev_28d",
+    "demo_log1p_dev_28d",
+    "bio_short_vs_long_log1p_trend",
+    "demo_short_vs_long_log1p_trend",
+    "bio_per_active_pincode_log1p_dev_28d",
+    "demo_per_active_pincode_log1p_dev_28d",
+    "bio_district_share_log1p_dev_28d",
+    "demo_district_share_log1p_dev_28d",
+    "cross_bio_to_demo_log_ratio_dev_28d"
+  ],
+  "model_params": {
+    "n_estimators": 100,
+    "max_samples": 256,
+    "contamination": 0.02,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "training_period": [
+    "2025-09-01",
+    "2025-11-09"
+  ],
+  "validation_period": [
+    "2025-11-10",
+    "2025-11-29"
+  ],
+  "december_data_accessed": false,
+  "random_seed": 42,
+  "train_rows": 19262,
+  "val_rows": 8250,
+  "training_data_fingerprint": "967b2831d128b7f13669a7ea0f077ffa194df4e30fc42c95180e9db6cc5f42e4",
+  "preprocessing_metadata": {
+    "imputer_strategy": "median",
+    "imputer_add_indicator": true,
+    "train_medians": [
+      0.14649149775505066,
+      0.14467620849609375,
+      0.04800922051072121,
+      0.05240967124700546,
+      0.10430800914764404,
+      0.07410797476768494,
+      -0.00011699597234837711,
+      2.81566444755299e-05,
+      0.17812611162662506
+    ],
+    "missing_indicator_feature_indices": [
+      5,
+      8
+    ],
+    "missing_indicator_feature_names": [
+      "demo_per_active_pincode_log1p_dev_28d",
+      "cross_bio_to_demo_log_ratio_dev_28d"
+    ],
+    "scaler": "RobustScaler",
+    "scaler_center": [
+      0.14649149775505066,
+      0.14467620849609375,
+      0.04800922051072121,
+      0.05240967124700546,
+      0.10430800914764404,
+      0.07410797476768494,
+      -0.00011699597234837711,
+      2.81566444755299e-05,
+      0.17812611162662506,
+      0.0,
+      0.0
+    ],
+    "scaler_scale": [
+      0.6833005733788013,
+      0.7618045806884766,
+      0.2976768109947443,
+      0.3132639601826668,
+      0.5514574833214283,
+      0.5167092755436897,
+      0.006636659556534141,
+      0.008245340082794428,
+      0.7630458474159241,
+      1.0,
+      1.0
+    ],
+    "input_dtype": "float32"
+  },
+  "sklearn_version": "1.8.0",
+  "fit_runtime_seconds": 2.6102,
+  "peak_traced_mb": 3.88,
+  "artifact_filename": "district__dual_update_core__iforest_c0p02_s42_v1.joblib",
+  "artifact_bytes": 220220,
+  "artifact_sha256": "d9718a9093e529a46953c1f70c146c40aff5ac54631f06f6bd8922e99214fe91",
+  "selection_rationale": "Selected dual_update_core (9 scale-invariant predictors) with contamination=0.02: achieved highest synthetic ROC-AUC (0.9761) and PR-AUC (0.6051), avoiding sparsity dilution from missing early-Sep weekday indicators (dual_update_calendar PR-AUC=0.2907) and partial-enrolment coverage loss (tri_source_full PR-AUC=0.2413), while retaining high cross-cutoff rank stability (rho=0.9581) and 3.9 MB peak memory."
+}

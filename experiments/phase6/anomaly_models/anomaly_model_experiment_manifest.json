@@ -1,0 +1,92 @@
+{
+  "phase": "6.4",
+  "december_data_accessed": false,
+  "selected_district_model": {
+    "model_id": "district__dual_update_core__iforest_c0p02_s42_v1",
+    "feature_configuration": "dual_update_core",
+    "geography_level": "district",
+    "predictor_columns": [
+      "bio_log1p_dev_28d",
+      "demo_log1p_dev_28d",
+      "bio_short_vs_long_log1p_trend",
+      "demo_short_vs_long_log1p_trend",
+      "bio_per_active_pincode_log1p_dev_28d",
+      "demo_per_active_pincode_log1p_dev_28d",
+      "bio_district_share_log1p_dev_28d",
+      "demo_district_share_log1p_dev_28d",
+      "cross_bio_to_demo_log_ratio_dev_28d"
+    ],
+    "model_params": {
+      "n_estimators": 100,
+      "max_samples": 256,
+      "contamination": 0.02,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "training_period": [
+      "2025-09-01",
+      "2025-11-09"
+    ],
+    "validation_period": [
+      "2025-11-10",
+      "2025-11-29"
+    ],
+    "train_rows": 19262,
+    "val_rows": 8250,
+    "artifact_filename": "district__dual_update_core__iforest_c0p02_s42_v1.joblib",
+    "artifact_sha256": "d9718a9093e529a46953c1f70c146c40aff5ac54631f06f6bd8922e99214fe91",
+    "training_data_fingerprint": "967b2831d128b7f13669a7ea0f077ffa194df4e30fc42c95180e9db6cc5f42e4",
+    "selection_rationale": "Selected dual_update_core (9 scale-invariant predictors) with contamination=0.02: achieved highest synthetic ROC-AUC (0.9761) and PR-AUC (0.6051), avoiding sparsity dilution from missing early-Sep weekday indicators (dual_update_calendar PR-AUC=0.2907) and partial-enrolment coverage loss (tri_source_full PR-AUC=0.2413), while retaining high cross-cutoff rank stability (rho=0.9581) and 3.9 MB peak memory."
+  },
+  "selected_state_model": {
+    "model_id": "state__state_dual_update__iforest_c0p02_s42_v1",
+    "feature_configuration": "state_dual_update",
+    "geography_level": "state",
+    "predictor_columns": [
+      "bio_log1p_dev_28d",
+      "demo_log1p_dev_28d",
+      "bio_log1p_dev_dow",
+      "demo_log1p_dev_dow",
+      "bio_short_vs_long_log1p_trend",
+      "demo_short_vs_long_log1p_trend",
+      "bio_per_active_pincode_log1p_dev_28d",
+      "demo_per_active_pincode_log1p_dev_28d",
+      "cross_bio_to_demo_log_ratio_dev_28d",
+      "is_weekend"
+    ],
+    "model_params": {
+      "n_estimators": 100,
+      "max_samples": 256,
+      "contamination": 0.02,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "training_period": [
+      "2025-09-01",
+      "2025-11-09"
+    ],
+    "validation_period": [
+      "2025-11-10",
+      "2025-11-29"
+    ],
+    "train_rows": 956,
+    "val_rows": 396,
+    "artifact_filename": "state__state_dual_update__iforest_c0p02_s42_v1.joblib",
+    "artifact_sha256": "ae0385385ef17f59284099a607ff1a2b05cfb6c394dd7147eb1c06b93cea0f2d",
+    "training_data_fingerprint": "f001c72776ae213e54658427e99e2123f34866f46fa76d8b58084b6a24422038",
+    "selection_rationale": "Separate state-grain Isolation Forest across 36 states (956 train / 396 val rows) preserving strict district/state feature-space isolation (synthetic ROC-AUC=0.9268, PR-AUC=0.7255, rho=0.9653)."
+  },
+  "comparison_csv": "experiments/phase6/anomaly_models/isolation_forest_candidate_comparison.csv",
+  "validation_flagged_top_states": {
+    "Manipur": 10,
+    "Mizoram": 5,
+    "Arunachal Pradesh": 5,
+    "Maharashtra": 5,
+    "Meghalaya": 5,
+    "Sikkim": 4,
+    "Uttarakhand": 4,
+    "Dadra And Nagar Haveli And Daman And Diu": 4,
+    "Nagaland": 3,
+    "Chhattisgarh": 2
+  }
+}
