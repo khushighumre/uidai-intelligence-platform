@@ -1,0 +1,17 @@
+period,grain,source_name,calendar_days,observed_calendar_days,missing_calendar_days,total_panel_rows,observed_rows,unobserved_rows,observed_row_pct
+nov_val,district,total_bio,20,11,9,11365,8313,3052,73.15
+nov_val,district,total_demo,20,15,5,11365,11301,64,99.44
+nov_val,district,total_enroll,20,11,9,11365,8204,3161,72.19
+nov_val,district,all_sources,20,11,9,11365,8124,3241,71.48
+nov_val,state,total_bio,20,11,9,540,396,144,73.33
+nov_val,state,total_demo,20,15,5,540,540,0,100.0
+nov_val,state,total_enroll,20,11,9,540,395,145,73.15
+nov_val,state,all_sources,20,11,9,540,395,145,73.15
+dec_holdout,district,total_bio,31,26,5,21967,18297,3670,83.29
+dec_holdout,district,total_demo,31,28,3,21967,21013,954,95.66
+dec_holdout,district,total_enroll,31,11,20,21967,8137,13830,37.04
+dec_holdout,district,all_sources,31,8,23,21967,4589,17378,20.89
+dec_holdout,state,total_bio,31,26,5,1044,900,144,86.21
+dec_holdout,state,total_demo,31,28,3,1044,1007,37,96.46
+dec_holdout,state,total_enroll,31,11,20,1044,393,651,37.64
+dec_holdout,state,all_sources,31,8,23,1044,249,795,23.85

@@ -1,0 +1,2278 @@
+geography_id,parent_state,target_name,total_rows,scorable_rows,not_scorable_rows,watch_count,high_count,critical_count,high_or_critical_count,high_critical_rate_pct,max_combined_score,max_persistence_streak_days,low_volume_district
+Mizoram | Aizawl,Mizoram,total_demo,29,28,1,7,1,3,4,14.29,0.9161,6,True
+Jammu And Kashmir | Anantnag,Jammu And Kashmir,total_bio,29,25,4,5,0,4,4,16.0,0.9592,5,False
+Nagaland | Tuensang,Nagaland,total_demo,29,26,3,6,1,2,3,11.54,0.9126,5,True
+Tamil Nadu | Madurai,Tamil Nadu,total_demo,29,28,1,20,1,1,2,7.14,0.9671,20,False
+Mizoram | Lawngtlai,Mizoram,total_bio,29,24,5,12,1,1,2,8.33,0.9151,4,True
+Tripura | West Tripura,Tripura,total_bio,29,25,4,10,2,0,2,8.0,0.9632,6,False
+Madhya Pradesh | Indore,Madhya Pradesh,total_bio,29,25,4,9,0,2,2,8.0,0.955,5,False
+Nagaland | Zunheboto,Nagaland,total_demo,29,25,4,8,2,0,2,8.0,0.903,3,True
+Rajasthan | Ajmer,Rajasthan,total_bio,29,26,3,7,1,1,2,7.69,0.9291,5,False
+Tamil Nadu | Tiruvallur,Tamil Nadu,total_bio,29,26,3,6,1,1,2,7.69,0.9532,5,False
+Maharashtra | Satara,Maharashtra,total_bio,29,26,3,6,1,1,2,7.69,0.9322,5,False
+Meghalaya | West Garo Hills,Meghalaya,total_demo,29,28,1,6,2,0,2,7.14,0.8582,6,True
+Arunachal Pradesh | Upper Siang,Arunachal Pradesh,total_bio,28,23,5,5,0,2,2,8.7,0.9534,7,True
+Rajasthan | Tonk,Rajasthan,total_bio,29,26,3,5,1,1,2,7.69,0.941,2,False
+Maharashtra | Solapur,Maharashtra,total_demo,29,28,1,27,0,1,1,3.57,0.8655,33,False
+Maharashtra | Nanded,Maharashtra,total_demo,29,28,1,27,0,1,1,3.57,0.8205,31,False
+Maharashtra | Ahilyanagar,Maharashtra,total_demo,29,28,1,24,0,1,1,3.57,0.8617,25,False
+Tamil Nadu | Karur,Tamil Nadu,total_demo,29,28,1,21,1,0,1,3.57,0.9233,20,False
+Manipur | Senapati,Manipur,total_demo,29,28,1,21,1,0,1,3.57,0.8608,22,False
+Maharashtra | Chhatrapati Sambhajinagar,Maharashtra,total_demo,29,28,1,21,1,0,1,3.57,0.8483,15,False
+Maharashtra | Jalna,Maharashtra,total_demo,29,28,1,21,0,1,1,3.57,0.7876,22,False
+Tamil Nadu | Pudukkottai,Tamil Nadu,total_demo,29,28,1,20,0,1,1,3.57,0.8672,20,False
+Tamil Nadu | Perambalur,Tamil Nadu,total_demo,29,28,1,20,1,0,1,3.57,0.859,20,False
+Tamil Nadu | The Nilgiris,Tamil Nadu,total_demo,29,28,1,19,1,0,1,3.57,0.8979,19,False
+Uttar Pradesh | Shamli,Uttar Pradesh,total_demo,29,28,1,18,0,1,1,3.57,0.9264,16,False
+Tamil Nadu | Tiruvallur,Tamil Nadu,total_demo,29,28,1,17,1,0,1,3.57,0.9217,12,False
+Maharashtra | Latur,Maharashtra,total_demo,29,28,1,16,1,0,1,3.57,0.8378,15,False
+Telangana | Sangareddy,Telangana,total_demo,29,28,1,15,1,0,1,3.57,0.9241,16,False
+Tamil Nadu | Viluppuram,Tamil Nadu,total_demo,29,28,1,15,0,1,1,3.57,0.8722,16,False
+Madhya Pradesh | Balaghat,Madhya Pradesh,total_bio,29,25,4,13,1,0,1,4.0,0.9117,8,False
+Tamil Nadu | The Nilgiris,Tamil Nadu,total_bio,29,25,4,12,1,0,1,4.0,0.9195,5,False
+Tamil Nadu | Tiruchirappalli,Tamil Nadu,total_demo,29,28,1,11,1,0,1,3.57,0.931,12,False
+West Bengal | Howrah,West Bengal,total_demo,29,28,1,11,0,1,1,3.57,0.8966,12,False
+Tamil Nadu | Thoothukkudi,Tamil Nadu,total_demo,29,28,1,11,1,0,1,3.57,0.8638,12,False
+Mizoram | Mamit,Mizoram,total_bio,29,22,7,10,0,1,1,4.55,0.9431,8,True
+Meghalaya | East Khasi Hills,Meghalaya,total_demo,29,28,1,10,0,1,1,3.57,0.8474,10,True
+Maharashtra | Latur,Maharashtra,total_bio,29,25,4,9,0,1,1,4.0,0.9608,5,False
+Maharashtra | Nanded,Maharashtra,total_bio,29,25,4,9,0,1,1,4.0,0.9588,5,False
+Tamil Nadu | Tirunelveli,Tamil Nadu,total_bio,29,25,4,9,0,1,1,4.0,0.9477,5,False
+Tamil Nadu | Namakkal,Tamil Nadu,total_bio,29,25,4,9,1,0,1,4.0,0.9463,5,False
+Punjab | Sangrur,Punjab,total_bio,29,24,5,9,1,0,1,4.17,0.9251,6,False
+Maharashtra | Mumbai Suburban,Maharashtra,total_bio,29,25,4,8,0,1,1,4.0,0.957,3,False
+Punjab | Ludhiana,Punjab,total_bio,29,25,4,8,0,1,1,4.0,0.9377,5,False
+Jharkhand | Hazaribagh,Jharkhand,total_bio,29,25,4,8,1,0,1,4.0,0.929,3,False
+Nagaland | Longleng,Nagaland,total_demo,28,25,3,8,1,0,1,4.0,0.9263,6,True
+Manipur | Ukhrul,Manipur,total_bio,29,24,5,8,1,0,1,4.17,0.9069,5,True
+Punjab | Bathinda,Punjab,total_demo,29,28,1,8,1,0,1,3.57,0.8981,8,False
+Uttarakhand | Haridwar,Uttarakhand,total_bio,29,25,4,8,0,1,1,4.0,0.8966,4,False
+Madhya Pradesh | Damoh,Madhya Pradesh,total_demo,29,28,1,8,1,0,1,3.57,0.8842,9,False
+Maharashtra | Jalna,Maharashtra,total_bio,29,25,4,7,0,1,1,4.0,0.9569,3,False
+Jammu And Kashmir | Shopian,Jammu And Kashmir,total_demo,29,22,7,7,0,1,1,4.55,0.9533,3,True
+Odisha | Kendrapara,Odisha,total_bio,29,25,4,7,0,1,1,4.0,0.9529,3,False
+Punjab | Gurdaspur,Punjab,total_bio,29,25,4,7,1,0,1,4.0,0.9393,3,False
+Uttar Pradesh | Hardoi,Uttar Pradesh,total_bio,29,26,3,7,0,1,1,3.85,0.9388,5,False
+Bihar | Kishanganj,Bihar,total_bio,29,25,4,7,1,0,1,4.0,0.9348,5,False
+Jammu And Kashmir | Ganderbal,Jammu And Kashmir,total_bio,29,24,5,7,0,1,1,4.17,0.9051,5,True
+Bihar | Gaya,Bihar,total_bio,29,25,4,6,1,0,1,4.0,0.9365,4,False
+Rajasthan | Nagaur,Rajasthan,total_bio,29,26,3,6,0,1,1,3.85,0.9337,2,False
+Jharkhand | Garhwa,Jharkhand,total_bio,29,25,4,6,1,0,1,4.0,0.9192,1,False
+Uttar Pradesh | Bijnor,Uttar Pradesh,total_bio,29,26,3,6,0,1,1,3.85,0.9095,3,False
+Arunachal Pradesh | Tawang,Arunachal Pradesh,total_bio,29,22,7,6,0,1,1,4.55,0.8688,3,True
+Odisha | Malkangiri,Odisha,total_demo,29,28,1,5,1,0,1,3.57,0.848,6,True
+Himachal Pradesh | Mandi,Himachal Pradesh,total_bio,29,25,4,4,1,0,1,4.0,0.9533,3,False
+Bihar | Bhojpur,Bihar,total_bio,29,25,4,3,0,1,1,4.0,0.9627,1,False
+Odisha | Ganjam,Odisha,total_bio,29,25,4,3,0,1,1,4.0,0.9445,1,False
+Tamil Nadu | Madurai,Tamil Nadu,total_bio,29,25,4,3,0,1,1,4.0,0.9442,2,False
+Maharashtra | Chhatrapati Sambhajinagar,Maharashtra,total_bio,29,25,4,3,0,1,1,4.0,0.9358,1,False
+Tamil Nadu | Coimbatore,Tamil Nadu,total_bio,29,25,4,3,1,0,1,4.0,0.9264,2,False
+Uttar Pradesh | Agra,Uttar Pradesh,total_bio,29,26,3,3,0,1,1,3.85,0.8987,2,False
+Maharashtra | Thane,Maharashtra,total_bio,29,25,4,2,0,1,1,4.0,0.968,1,False
+Bihar | Gopalganj,Bihar,total_bio,29,25,4,2,1,0,1,4.0,0.9567,1,False
+Bihar | Darbhanga,Bihar,total_bio,29,25,4,2,1,0,1,4.0,0.9502,1,False
+Tamil Nadu | Pudukkottai,Tamil Nadu,total_bio,29,25,4,2,1,0,1,4.0,0.9365,1,False
+Uttar Pradesh | Kaushambi,Uttar Pradesh,total_bio,29,26,3,2,1,0,1,3.85,0.8976,2,False
+Tamil Nadu | Vellore,Tamil Nadu,total_bio,29,25,4,1,0,1,1,4.0,0.9533,1,False
+Maharashtra | Ahilyanagar,Maharashtra,total_bio,29,25,4,1,0,1,1,4.0,0.9488,1,False
+Tamil Nadu | Viluppuram,Tamil Nadu,total_bio,29,25,4,1,1,0,1,4.0,0.9474,1,False
+Tamil Nadu | Salem,Tamil Nadu,total_bio,29,25,4,1,1,0,1,4.0,0.9405,1,False
+Maharashtra | Nagpur,Maharashtra,total_bio,29,25,4,1,1,0,1,4.0,0.926,1,False
+Maharashtra | Wardha,Maharashtra,total_demo,29,28,1,28,0,0,0,0.0,0.8475,33,False
+Maharashtra | Amravati,Maharashtra,total_demo,29,28,1,28,0,0,0,0.0,0.8169,29,False
+Maharashtra | Yavatmal,Maharashtra,total_demo,29,28,1,28,0,0,0,0.0,0.8088,30,False
+Maharashtra | Ratnagiri,Maharashtra,total_demo,29,28,1,27,0,0,0,0.0,0.7992,27,False
+Maharashtra | Raigad,Maharashtra,total_demo,29,28,1,25,0,0,0,0.0,0.8664,25,False
+Tamil Nadu | Kancheepuram,Tamil Nadu,total_demo,29,28,1,24,0,0,0,0.0,0.9106,20,False
+Maharashtra | Gadchiroli,Maharashtra,total_demo,29,28,1,24,0,0,0,0.0,0.8459,24,False
+Maharashtra | Washim,Maharashtra,total_demo,29,28,1,24,0,0,0,0.0,0.8448,24,False
+Maharashtra | Sangli,Maharashtra,total_demo,29,28,1,24,0,0,0,0.0,0.7811,24,False
+Manipur | Bishnupur,Manipur,total_demo,29,27,2,23,0,0,0,0.0,0.8803,11,True
+Tamil Nadu | Erode,Tamil Nadu,total_demo,29,28,1,22,0,0,0,0.0,0.9197,20,False
+Tamil Nadu | Kanniyakumari,Tamil Nadu,total_demo,29,28,1,22,0,0,0,0.0,0.9096,20,False
+Uttar Pradesh | Mahoba,Uttar Pradesh,total_demo,29,28,1,22,0,0,0,0.0,0.9079,10,False
+Punjab | Shaheed Bhagat Singh Nagar,Punjab,total_demo,29,28,1,22,0,0,0,0.0,0.8794,16,True
+Maharashtra | Kolhapur,Maharashtra,total_demo,29,28,1,22,0,0,0,0.0,0.8427,15,False
+Tamil Nadu | Chengalpattu,Tamil Nadu,total_demo,29,28,1,21,0,0,0,0.0,0.9134,20,False
+Tamil Nadu | Ariyalur,Tamil Nadu,total_demo,29,28,1,21,0,0,0,0.0,0.9033,20,False
+Maharashtra | Dharashiv,Maharashtra,total_demo,29,28,1,21,0,0,0,0.0,0.8864,15,False
+Maharashtra | Sindhudurg,Maharashtra,total_demo,29,28,1,21,0,0,0,0.0,0.8411,13,False
+Maharashtra | Chandrapur,Maharashtra,total_demo,29,28,1,21,0,0,0,0.0,0.8385,15,False
+Maharashtra | Buldhana,Maharashtra,total_demo,29,28,1,21,0,0,0,0.0,0.8317,15,False
+Tamil Nadu | Krishnagiri,Tamil Nadu,total_demo,29,28,1,20,0,0,0,0.0,0.9075,18,False
+Tamil Nadu | Tiruppur,Tamil Nadu,total_demo,29,28,1,20,0,0,0,0.0,0.907,20,False
+Tamil Nadu | Namakkal,Tamil Nadu,total_demo,29,28,1,20,0,0,0,0.0,0.8669,15,False
+Manipur | Imphal West,Manipur,total_demo,29,28,1,20,0,0,0,0.0,0.8098,17,False
+Tamil Nadu | Virudhunagar,Tamil Nadu,total_demo,29,28,1,19,0,0,0,0.0,0.8831,18,False
+Tamil Nadu | Tenkasi,Tamil Nadu,total_demo,29,28,1,19,0,0,0,0.0,0.8713,18,True
+Telangana | Mahabubabad,Telangana,total_demo,29,28,1,19,0,0,0,0.0,0.8371,14,False
+Maharashtra | Gondiya,Maharashtra,total_demo,29,28,1,19,0,0,0,0.0,0.7616,10,False
+Jammu And Kashmir | Kulgam,Jammu And Kashmir,total_demo,29,26,3,18,0,0,0,0.0,0.8866,11,True
+Manipur | Ukhrul,Manipur,total_demo,29,27,2,18,0,0,0,0.0,0.8622,13,True
+Manipur | Thoubal,Manipur,total_bio,29,24,5,18,0,0,0,0.0,0.8583,7,False
+Maharashtra | Akola,Maharashtra,total_demo,29,28,1,18,0,0,0,0.0,0.852,15,False
+Manipur | Thoubal,Manipur,total_demo,29,28,1,17,0,0,0,0.0,0.8696,12,False
+Assam | Goalpara,Assam,total_demo,29,28,1,17,0,0,0,0.0,0.8445,9,False
+Maharashtra | Hingoli,Maharashtra,total_demo,29,28,1,17,0,0,0,0.0,0.8369,15,False
+Maharashtra | Nashik,Maharashtra,total_demo,29,28,1,17,0,0,0,0.0,0.8218,15,False
+Maharashtra | Satara,Maharashtra,total_demo,29,28,1,17,0,0,0,0.0,0.8059,10,False
+Jharkhand | Garhwa,Jharkhand,total_demo,29,28,1,16,0,0,0,0.0,0.8941,16,False
+Punjab | Amritsar,Punjab,total_demo,29,28,1,16,0,0,0,0.0,0.8759,14,False
+Jharkhand | Sahibganj,Jharkhand,total_demo,29,28,1,16,0,0,0,0.0,0.875,15,False
+Chhattisgarh | Kanker,Chhattisgarh,total_demo,29,28,1,15,0,0,0,0.0,0.9212,9,False
+Chhattisgarh | Rajnandgaon,Chhattisgarh,total_demo,29,28,1,15,0,0,0,0.0,0.9111,9,False
+Tamil Nadu | Chennai,Tamil Nadu,total_demo,29,28,1,15,0,0,0,0.0,0.9014,12,False
+Manipur | Churachandpur,Manipur,total_demo,29,27,2,15,0,0,0,0.0,0.8878,9,True
+Andhra Pradesh | Alluri Sitharama Raju,Andhra Pradesh,total_demo,29,28,1,15,0,0,0,0.0,0.8822,12,True
+Madhya Pradesh | Ratlam,Madhya Pradesh,total_demo,29,28,1,15,0,0,0,0.0,0.8774,14,False
+Dadra And Nagar Haveli And Daman And Diu | Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,total_demo,29,28,1,15,0,0,0,0.0,0.8704,13,True
+Tamil Nadu | Vellore,Tamil Nadu,total_demo,29,28,1,15,0,0,0,0.0,0.8598,12,False
+Andhra Pradesh | Rangareddy,Andhra Pradesh,total_demo,29,28,1,15,0,0,0,0.0,0.8576,9,False
+Chhattisgarh | Bastar,Chhattisgarh,total_demo,29,28,1,15,0,0,0,0.0,0.8434,9,False
+Maharashtra | Jalgaon,Maharashtra,total_demo,29,28,1,15,0,0,0,0.0,0.7822,14,False
+Madhya Pradesh | Katni,Madhya Pradesh,total_bio,29,24,5,14,0,0,0,0.0,0.9211,13,False
+Telangana | Hanumakonda,Telangana,total_demo,29,28,1,14,0,0,0,0.0,0.8985,14,False
+Uttar Pradesh | Varanasi,Uttar Pradesh,total_demo,29,28,1,14,0,0,0,0.0,0.89,12,False
+Telangana | Nagarkurnool,Telangana,total_demo,29,28,1,14,0,0,0,0.0,0.8649,11,True
+Odisha | Jajpur,Odisha,total_demo,29,28,1,14,0,0,0,0.0,0.8561,12,False
+Maharashtra | Dhule,Maharashtra,total_demo,29,28,1,14,0,0,0,0.0,0.8492,14,False
+Maharashtra | Mumbai,Maharashtra,total_demo,29,28,1,14,0,0,0,0.0,0.844,10,False
+Chhattisgarh | Mahasamund,Chhattisgarh,total_demo,29,28,1,14,0,0,0,0.0,0.8264,9,False
+Ladakh | Leh,Ladakh,total_demo,29,28,1,13,0,0,0,0.0,0.9545,12,True
+Chhattisgarh | Surajpur,Chhattisgarh,total_demo,29,28,1,13,0,0,0,0.0,0.9252,10,False
+Haryana | Panipat,Haryana,total_demo,29,28,1,13,0,0,0,0.0,0.9238,12,False
+Odisha | Nabarangpur,Odisha,total_demo,29,28,1,13,0,0,0,0.0,0.9189,12,False
+Mizoram | Aizawl,Mizoram,total_bio,29,24,5,13,0,0,0,0.0,0.9084,6,True
+Uttar Pradesh | Mainpuri,Uttar Pradesh,total_demo,29,28,1,13,0,0,0,0.0,0.8826,9,False
+Puducherry | Puducherry,Puducherry,total_demo,29,28,1,13,0,0,0,0.0,0.8812,12,False
+Karnataka | Vijayanagara,Karnataka,total_demo,29,28,1,13,0,0,0,0.0,0.8767,12,True
+Delhi | Central Delhi,Delhi,total_demo,29,28,1,13,0,0,0,0.0,0.8748,12,False
+Andhra Pradesh | Prakasam,Andhra Pradesh,total_demo,29,28,1,13,0,0,0,0.0,0.8667,12,False
+Andhra Pradesh | Sri Sathya Sai,Andhra Pradesh,total_demo,29,28,1,13,0,0,0,0.0,0.8642,12,False
+Tamil Nadu | Kallakurichi,Tamil Nadu,total_demo,29,28,1,13,0,0,0,0.0,0.8636,12,True
+Andhra Pradesh | Eluru,Andhra Pradesh,total_demo,29,28,1,13,0,0,0,0.0,0.8522,8,False
+Andhra Pradesh | Nandyal,Andhra Pradesh,total_demo,29,28,1,13,0,0,0,0.0,0.8498,12,False
+Manipur | Imphal East,Manipur,total_demo,29,28,1,13,0,0,0,0.0,0.8439,12,False
+Maharashtra | Beed,Maharashtra,total_demo,29,28,1,13,0,0,0,0.0,0.8007,7,False
+Arunachal Pradesh | Lohit,Arunachal Pradesh,total_bio,29,23,6,12,0,0,0,0.0,0.9488,9,True
+Madhya Pradesh | Ratlam,Madhya Pradesh,total_bio,29,24,5,12,0,0,0,0.0,0.9279,8,False
+Odisha | Koraput,Odisha,total_demo,29,28,1,12,0,0,0,0.0,0.9226,10,False
+Punjab | Barnala,Punjab,total_demo,29,28,1,12,0,0,0,0.0,0.9198,12,True
+Uttar Pradesh | Unnao,Uttar Pradesh,total_demo,29,28,1,12,0,0,0,0.0,0.9061,12,False
+West Bengal | Darjeeling,West Bengal,total_demo,29,28,1,12,0,0,0,0.0,0.9049,12,False
+Chhattisgarh | Narayanpur,Chhattisgarh,total_demo,29,25,4,12,0,0,0,0.0,0.9029,9,True
+West Bengal | Murshidabad,West Bengal,total_demo,29,28,1,12,0,0,0,0.0,0.9024,12,False
+Telangana | Nirmal,Telangana,total_demo,29,28,1,12,0,0,0,0.0,0.8972,12,False
+Telangana | Bhadradri Kothagudem,Telangana,total_demo,29,28,1,12,0,0,0,0.0,0.8884,12,False
+Andhra Pradesh | Annamayya,Andhra Pradesh,total_demo,29,28,1,12,0,0,0,0.0,0.8857,12,False
+West Bengal | Jalpaiguri,West Bengal,total_demo,29,28,1,12,0,0,0,0.0,0.885,12,False
+Uttar Pradesh | Shahjahanpur,Uttar Pradesh,total_demo,29,28,1,12,0,0,0,0.0,0.8839,12,False
+Haryana | Jind,Haryana,total_demo,29,28,1,12,0,0,0,0.0,0.8731,12,False
+Uttar Pradesh | Rampur,Uttar Pradesh,total_demo,29,28,1,12,0,0,0,0.0,0.8722,12,False
+West Bengal | Kolkata,West Bengal,total_demo,29,28,1,12,0,0,0,0.0,0.8698,12,False
+Mizoram | Lawngtlai,Mizoram,total_demo,29,25,4,12,0,0,0,0.0,0.8664,3,True
+West Bengal | Hooghly,West Bengal,total_demo,29,28,1,12,0,0,0,0.0,0.8604,12,False
+Bihar | Darbhanga,Bihar,total_demo,29,28,1,12,0,0,0,0.0,0.8587,12,False
+Nagaland | Dimapur,Nagaland,total_demo,29,28,1,12,0,0,0,0.0,0.8556,5,True
+Jharkhand | Lohardaga,Jharkhand,total_demo,29,28,1,12,0,0,0,0.0,0.8524,12,False
+Assam | South Salmara Mankachar,Assam,total_demo,29,27,2,12,0,0,0,0.0,0.848,12,False
+Assam | Barpeta,Assam,total_demo,29,28,1,12,0,0,0,0.0,0.8435,10,False
+Chhattisgarh | Kondagaon,Chhattisgarh,total_demo,29,28,1,12,0,0,0,0.0,0.8396,7,False
+Delhi | New Delhi,Delhi,total_demo,29,28,1,12,0,0,0,0.0,0.8367,6,True
+Uttar Pradesh | Pilibhit,Uttar Pradesh,total_demo,29,28,1,12,0,0,0,0.0,0.8329,10,False
+Nagaland | Dimapur,Nagaland,total_bio,29,24,5,12,0,0,0,0.0,0.8314,5,False
+Odisha | Nuapada,Odisha,total_demo,29,28,1,12,0,0,0,0.0,0.8008,6,False
+Punjab | Fatehgarh Sahib,Punjab,total_bio,29,24,5,11,0,0,0,0.0,0.9168,3,False
+Nagaland | Mokokchung,Nagaland,total_bio,29,24,5,11,0,0,0,0.0,0.9078,7,True
+West Bengal | Malda,West Bengal,total_demo,29,28,1,11,0,0,0,0.0,0.8938,11,False
+Uttar Pradesh | Bhadohi,Uttar Pradesh,total_demo,29,28,1,11,0,0,0,0.0,0.8855,10,False
+Assam | Tinsukia,Assam,total_bio,29,24,5,11,0,0,0,0.0,0.8796,9,False
+Uttar Pradesh | Sant Kabir Nagar,Uttar Pradesh,total_demo,29,28,1,11,0,0,0,0.0,0.869,10,False
+Chhattisgarh | Sakti,Chhattisgarh,total_demo,29,28,1,11,0,0,0,0.0,0.8673,9,False
+Telangana | Medchal-Malkajgiri,Telangana,total_demo,29,28,1,11,0,0,0,0.0,0.8597,10,False
+Tamil Nadu | Tirunelveli,Tamil Nadu,total_demo,29,28,1,11,0,0,0,0.0,0.852,10,False
+Manipur | Imphal West,Manipur,total_bio,29,24,5,11,0,0,0,0.0,0.8417,6,False
+Andhra Pradesh | Palnadu,Andhra Pradesh,total_demo,29,28,1,11,0,0,0,0.0,0.8383,7,False
+Tamil Nadu | Sivaganga,Tamil Nadu,total_demo,29,28,1,11,0,0,0,0.0,0.8341,9,False
+Meghalaya | West Jaintia Hills,Meghalaya,total_bio,29,21,8,11,0,0,0,0.0,0.8317,7,True
+Andhra Pradesh | Adilabad,Andhra Pradesh,total_demo,29,28,1,11,0,0,0,0.0,0.8001,10,False
+Andhra Pradesh | Hyderabad,Andhra Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.927,8,False
+Gujarat | Ahmedabad,Gujarat,total_demo,29,28,1,10,0,0,0,0.0,0.922,9,False
+Chhattisgarh | Sukma,Chhattisgarh,total_bio,29,24,5,10,0,0,0,0.0,0.92,8,False
+Delhi | South Delhi,Delhi,total_demo,29,28,1,10,0,0,0,0.0,0.9161,9,False
+Bihar | Jamui,Bihar,total_demo,29,28,1,10,0,0,0,0.0,0.8963,9,False
+Madhya Pradesh | Jhabua,Madhya Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.8899,9,False
+Haryana | Fatehabad,Haryana,total_demo,29,28,1,10,0,0,0,0.0,0.889,9,False
+Chhattisgarh | Surajpur,Chhattisgarh,total_bio,29,25,4,10,0,0,0,0.0,0.8845,6,False
+Telangana | Hyderabad,Telangana,total_demo,29,28,1,10,0,0,0,0.0,0.8827,8,False
+Tripura | Unakoti,Tripura,total_bio,29,24,5,10,0,0,0,0.0,0.8783,7,True
+Madhya Pradesh | Chhindwara,Madhya Pradesh,total_bio,29,24,5,10,0,0,0,0.0,0.8772,8,False
+Assam | Morigaon,Assam,total_demo,29,28,1,10,0,0,0,0.0,0.877,6,False
+Odisha | Rayagada,Odisha,total_demo,29,28,1,10,0,0,0,0.0,0.8723,9,False
+Bihar | Begusarai,Bihar,total_demo,29,28,1,10,0,0,0,0.0,0.8689,9,False
+Madhya Pradesh | Burhanpur,Madhya Pradesh,total_demo,29,27,2,10,0,0,0,0.0,0.8655,9,True
+Andhra Pradesh | East Godavari,Andhra Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.8583,5,False
+Odisha | Bhadrak,Odisha,total_demo,29,28,1,10,0,0,0,0.0,0.8582,10,False
+West Bengal | Alipurduar,West Bengal,total_demo,29,28,1,10,0,0,0,0.0,0.8556,10,True
+Sikkim | South Sikkim,Sikkim,total_demo,27,26,1,10,0,0,0,0.0,0.8543,3,True
+Meghalaya | West Jaintia Hills,Meghalaya,total_demo,29,25,4,10,0,0,0,0.0,0.853,4,True
+Uttar Pradesh | Mau,Uttar Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.8516,9,False
+Andhra Pradesh | Srikakulam,Andhra Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.8489,9,False
+Chhattisgarh | Balod,Chhattisgarh,total_demo,29,28,1,10,0,0,0,0.0,0.8446,9,False
+Odisha | Kandhamal,Odisha,total_demo,29,28,1,10,0,0,0,0.0,0.8431,9,False
+Andhra Pradesh | Medak,Andhra Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.8305,9,False
+Madhya Pradesh | Mandla,Madhya Pradesh,total_demo,29,28,1,10,0,0,0,0.0,0.818,5,False
+Haryana | Rohtak,Haryana,total_demo,29,28,1,9,0,0,0,0.0,0.9251,9,False
+Tripura | Khowai,Tripura,total_bio,29,24,5,9,0,0,0,0.0,0.9172,5,True
+Uttarakhand | Nainital,Uttarakhand,total_bio,29,25,4,9,0,0,0,0.0,0.9035,4,False
+Punjab | Moga,Punjab,total_demo,29,28,1,9,0,0,0,0.0,0.8974,9,False
+Andhra Pradesh | Kurnool,Andhra Pradesh,total_demo,29,28,1,9,0,0,0,0.0,0.8942,9,False
+Haryana | Kurukshetra,Haryana,total_demo,29,28,1,9,0,0,0,0.0,0.8816,6,False
+Tripura | Dhalai,Tripura,total_demo,29,28,1,9,0,0,0,0.0,0.881,4,False
+Arunachal Pradesh | Upper Siang,Arunachal Pradesh,total_demo,28,24,4,9,0,0,0,0.0,0.8787,7,True
+Telangana | Suryapet,Telangana,total_demo,29,28,1,9,0,0,0,0.0,0.8719,9,False
+Tripura | Dhalai,Tripura,total_bio,29,24,5,9,0,0,0,0.0,0.8691,3,False
+Arunachal Pradesh | West Kameng,Arunachal Pradesh,total_bio,29,24,5,9,0,0,0,0.0,0.8664,6,True
+Maharashtra | Thane,Maharashtra,total_demo,29,28,1,9,0,0,0,0.0,0.8617,9,False
+Nagaland | Mokokchung,Nagaland,total_demo,29,26,3,9,0,0,0,0.0,0.8617,3,True
+Mizoram | Mamit,Mizoram,total_demo,29,24,5,9,0,0,0,0.0,0.8614,5,True
+Nagaland | Phek,Nagaland,total_demo,27,24,3,9,0,0,0,0.0,0.8587,3,True
+Uttar Pradesh | Firozabad,Uttar Pradesh,total_demo,29,28,1,9,0,0,0,0.0,0.8573,6,False
+West Bengal | Paschim Medinipur,West Bengal,total_demo,29,28,1,9,0,0,0,0.0,0.8549,6,False
+Sikkim | East Sikkim,Sikkim,total_bio,29,24,5,9,0,0,0,0.0,0.8533,4,True
+Chhattisgarh | Mungeli,Chhattisgarh,total_demo,29,28,1,9,0,0,0,0.0,0.852,7,False
+Delhi | Shahdara,Delhi,total_bio,29,23,6,9,0,0,0,0.0,0.8516,5,True
+Mizoram | Lunglei,Mizoram,total_demo,29,27,2,9,0,0,0,0.0,0.8458,4,True
+Andhra Pradesh | Sri Potti Sriramulu Nellore,Andhra Pradesh,total_demo,29,28,1,9,0,0,0,0.0,0.8448,9,False
+Madhya Pradesh | Seoni,Madhya Pradesh,total_demo,29,28,1,9,0,0,0,0.0,0.8429,8,False
+Madhya Pradesh | Umaria,Madhya Pradesh,total_bio,29,24,5,9,0,0,0,0.0,0.8427,6,False
+Jharkhand | Pakur,Jharkhand,total_bio,29,24,5,9,0,0,0,0.0,0.8412,6,False
+Assam | Karimganj,Assam,total_bio,29,25,4,9,0,0,0,0.0,0.8396,8,False
+Kerala | Wayanad,Kerala,total_demo,29,28,1,9,0,0,0,0.0,0.8378,9,False
+Tamil Nadu | Thanjavur,Tamil Nadu,total_demo,29,28,1,9,0,0,0,0.0,0.8266,8,False
+Chhattisgarh | Balod,Chhattisgarh,total_bio,29,24,5,9,0,0,0,0.0,0.8252,4,False
+Chhattisgarh | Bilaspur,Chhattisgarh,total_demo,29,28,1,9,0,0,0,0.0,0.8208,3,False
+Uttarakhand | Udham Singh Nagar,Uttarakhand,total_bio,29,24,5,9,0,0,0,0.0,0.8182,5,False
+Sikkim | South Sikkim,Sikkim,total_bio,27,24,3,9,0,0,0,0.0,0.8165,3,True
+Chhattisgarh | Bijapur,Chhattisgarh,total_bio,29,24,5,9,0,0,0,0.0,0.7927,4,False
+Chhattisgarh | Janjgir-Champa,Chhattisgarh,total_demo,29,28,1,9,0,0,0,0.0,0.7908,3,False
+Arunachal Pradesh | Changlang,Arunachal Pradesh,total_demo,29,28,1,9,0,0,0,0.0,0.7643,4,True
+Tamil Nadu | Thoothukkudi,Tamil Nadu,total_bio,29,25,4,8,0,0,0,0.0,0.9156,3,False
+Odisha | Gajapati,Odisha,total_bio,29,24,5,8,0,0,0,0.0,0.9058,6,False
+Meghalaya | West Garo Hills,Meghalaya,total_bio,29,24,5,8,0,0,0,0.0,0.9022,5,True
+Madhya Pradesh | Khandwa,Madhya Pradesh,total_bio,29,24,5,8,0,0,0,0.0,0.8996,3,False
+Odisha | Subarnapur,Odisha,total_bio,29,24,5,8,0,0,0,0.0,0.8982,7,False
+Madhya Pradesh | Jhabua,Madhya Pradesh,total_bio,29,24,5,8,0,0,0,0.0,0.8957,5,False
+Jammu And Kashmir | Kishtwar,Jammu And Kashmir,total_demo,29,28,1,8,0,0,0,0.0,0.8943,8,True
+Mizoram | Kolasib,Mizoram,total_bio,27,22,5,8,0,0,0,0.0,0.879,5,True
+Chhattisgarh | Mungeli,Chhattisgarh,total_bio,29,25,4,8,0,0,0,0.0,0.8789,5,False
+Madhya Pradesh | Dindori,Madhya Pradesh,total_bio,29,24,5,8,0,0,0,0.0,0.8713,4,False
+Telangana | Peddapalli,Telangana,total_demo,29,28,1,8,0,0,0,0.0,0.8682,5,True
+Madhya Pradesh | Mandsaur,Madhya Pradesh,total_bio,29,25,4,8,0,0,0,0.0,0.8674,4,False
+Jammu And Kashmir | Bandipora,Jammu And Kashmir,total_bio,29,23,6,8,0,0,0,0.0,0.8622,3,False
+Jammu And Kashmir | Poonch,Jammu And Kashmir,total_demo,29,28,1,8,0,0,0,0.0,0.8622,3,True
+Chhattisgarh | Surguja,Chhattisgarh,total_demo,29,28,1,8,0,0,0,0.0,0.8615,6,False
+Bihar | Jehanabad,Bihar,total_demo,29,28,1,8,0,0,0,0.0,0.8611,5,False
+Chhattisgarh | Raipur,Chhattisgarh,total_bio,29,25,4,8,0,0,0,0.0,0.8605,5,False
+Tamil Nadu | Tirupattur,Tamil Nadu,total_demo,29,28,1,8,0,0,0,0.0,0.8576,8,True
+Telangana | Wanaparthy,Telangana,total_demo,29,28,1,8,0,0,0,0.0,0.8574,4,False
+Uttarakhand | Chamoli,Uttarakhand,total_bio,29,25,4,8,0,0,0,0.0,0.852,4,False
+Telangana | Peddapalli,Telangana,total_bio,29,24,5,8,0,0,0,0.0,0.8424,3,True
+Madhya Pradesh | Dewas,Madhya Pradesh,total_demo,29,28,1,8,0,0,0,0.0,0.8416,5,False
+Himachal Pradesh | Kangra,Himachal Pradesh,total_demo,29,28,1,8,0,0,0,0.0,0.8394,6,False
+Haryana | Jhajjar,Haryana,total_demo,29,28,1,8,0,0,0,0.0,0.8364,6,False
+Rajasthan | Jhalawar,Rajasthan,total_bio,29,24,5,8,0,0,0,0.0,0.8351,4,False
+Chhattisgarh | Baloda Bazar,Chhattisgarh,total_demo,29,28,1,8,0,0,0,0.0,0.8321,7,False
+Madhya Pradesh | Shahdol,Madhya Pradesh,total_bio,29,24,5,8,0,0,0,0.0,0.8317,4,False
+Meghalaya | West Khasi Hills,Meghalaya,total_demo,29,21,8,8,0,0,0,0.0,0.8259,2,True
+Arunachal Pradesh | Papum Pare,Arunachal Pradesh,total_bio,29,23,6,8,0,0,0,0.0,0.8241,4,True
+Madhya Pradesh | Sehore,Madhya Pradesh,total_bio,29,24,5,8,0,0,0,0.0,0.8239,5,False
+Arunachal Pradesh | Changlang,Arunachal Pradesh,total_bio,29,23,6,8,0,0,0,0.0,0.8211,4,True
+Andhra Pradesh | Krishna,Andhra Pradesh,total_demo,29,28,1,8,0,0,0,0.0,0.8201,5,False
+Jharkhand | Deoghar,Jharkhand,total_demo,29,28,1,8,0,0,0,0.0,0.8121,6,False
+Kerala | Idukki,Kerala,total_bio,29,24,5,8,0,0,0,0.0,0.8115,8,False
+Chhattisgarh | Raigarh,Chhattisgarh,total_demo,29,28,1,8,0,0,0,0.0,0.8045,4,False
+Andhra Pradesh | West Godavari,Andhra Pradesh,total_demo,29,28,1,8,0,0,0,0.0,0.798,5,False
+Andhra Pradesh | Kakinada,Andhra Pradesh,total_demo,29,28,1,7,0,0,0,0.0,0.9449,3,False
+Madhya Pradesh | Alirajpur,Madhya Pradesh,total_bio,29,24,5,7,0,0,0,0.0,0.9305,3,False
+Maharashtra | Chandrapur,Maharashtra,total_bio,29,24,5,7,0,0,0,0.0,0.9279,3,False
+Chhattisgarh | Narayanpur,Chhattisgarh,total_bio,29,24,5,7,0,0,0,0.0,0.9237,5,False
+Rajasthan | Churu,Rajasthan,total_bio,29,25,4,7,0,0,0,0.0,0.9189,3,False
+Punjab | Patiala,Punjab,total_bio,29,25,4,7,0,0,0,0.0,0.9172,3,False
+Punjab | Sri Muktsar Sahib,Punjab,total_bio,29,25,4,7,0,0,0,0.0,0.9119,3,False
+Punjab | Rupnagar,Punjab,total_bio,29,24,5,7,0,0,0,0.0,0.9088,5,False
+Bihar | East Champaran,Bihar,total_bio,29,25,4,7,0,0,0,0.0,0.9068,3,False
+Haryana | Yamunanagar,Haryana,total_bio,29,24,5,7,0,0,0,0.0,0.904,4,False
+Andhra Pradesh | Parvathipuram Manyam,Andhra Pradesh,total_demo,29,28,1,7,0,0,0,0.0,0.8985,5,True
+Assam | Hojai,Assam,total_demo,29,28,1,7,0,0,0,0.0,0.8957,6,False
+Telangana | Yadadri Bhuvanagiri,Telangana,total_demo,29,28,1,7,0,0,0,0.0,0.8905,5,False
+Tamil Nadu | Salem,Tamil Nadu,total_demo,29,28,1,7,0,0,0,0.0,0.8878,6,False
+Chhattisgarh | Kabirdham,Chhattisgarh,total_bio,29,24,5,7,0,0,0,0.0,0.8815,4,False
+Chhattisgarh | Bilaspur,Chhattisgarh,total_bio,29,25,4,7,0,0,0,0.0,0.8813,5,False
+Assam | Dhubri,Assam,total_bio,29,24,5,7,0,0,0,0.0,0.879,6,False
+Karnataka | Haveri,Karnataka,total_demo,29,28,1,7,0,0,0,0.0,0.8707,5,False
+Nagaland | Longleng,Nagaland,total_bio,28,22,6,7,0,0,0,0.0,0.8685,6,True
+Madhya Pradesh | Chhatarpur,Madhya Pradesh,total_bio,29,25,4,7,0,0,0,0.0,0.868,2,False
+Chhattisgarh | Koriya,Chhattisgarh,total_bio,29,25,4,7,0,0,0,0.0,0.8671,4,False
+Delhi | North West Delhi,Delhi,total_demo,29,28,1,7,0,0,0,0.0,0.8671,6,False
+Ladakh | Leh,Ladakh,total_bio,29,24,5,7,0,0,0,0.0,0.8666,3,True
+Jammu And Kashmir | Kulgam,Jammu And Kashmir,total_bio,29,24,5,7,0,0,0,0.0,0.862,5,False
+Chhattisgarh | Surguja,Chhattisgarh,total_bio,29,25,4,7,0,0,0,0.0,0.8605,5,False
+Assam | Nalbari,Assam,total_demo,29,28,1,7,0,0,0,0.0,0.8598,5,False
+Odisha | Deogarh,Odisha,total_bio,29,24,5,7,0,0,0,0.0,0.8553,4,True
+Madhya Pradesh | Raisen,Madhya Pradesh,total_bio,29,25,4,7,0,0,0,0.0,0.8529,5,False
+Mizoram | Champhai,Mizoram,total_demo,29,25,4,7,0,0,0,0.0,0.8523,3,True
+Jharkhand | West Singhbhum,Jharkhand,total_bio,29,24,5,7,0,0,0,0.0,0.8502,2,False
+Mizoram | Lunglei,Mizoram,total_bio,29,23,6,7,0,0,0,0.0,0.8471,2,True
+Chhattisgarh | Balrampur,Chhattisgarh,total_demo,29,28,1,7,0,0,0,0.0,0.8459,3,False
+Assam | Kokrajhar,Assam,total_demo,29,28,1,7,0,0,0,0.0,0.8419,6,False
+Rajasthan | Banswara,Rajasthan,total_demo,29,28,1,7,0,0,0,0.0,0.8417,6,False
+Assam | Darrang,Assam,total_demo,29,28,1,7,0,0,0,0.0,0.8399,6,False
+Bihar | Madhubani,Bihar,total_demo,29,28,1,7,0,0,0,0.0,0.8395,3,False
+Madhya Pradesh | Anuppur,Madhya Pradesh,total_bio,29,24,5,7,0,0,0,0.0,0.8357,5,False
+Telangana | Medak,Telangana,total_demo,29,28,1,7,0,0,0,0.0,0.8341,5,False
+Uttar Pradesh | Mathura,Uttar Pradesh,total_demo,29,28,1,7,0,0,0,0.0,0.8328,3,False
+Madhya Pradesh | Mandla,Madhya Pradesh,total_bio,29,24,5,7,0,0,0,0.0,0.8317,4,False
+Assam | Dhemaji,Assam,total_bio,29,24,5,7,0,0,0,0.0,0.8306,6,False
+Madhya Pradesh | Ujjain,Madhya Pradesh,total_bio,29,24,5,7,0,0,0,0.0,0.8293,4,False
+Gujarat | Navsari,Gujarat,total_demo,29,28,1,7,0,0,0,0.0,0.8176,5,False
+Nagaland | Mon,Nagaland,total_demo,29,26,3,7,0,0,0,0.0,0.8107,5,True
+Andaman And Nicobar Islands | South Andaman,Andaman And Nicobar Islands,total_bio,29,24,5,7,0,0,0,0.0,0.8105,3,True
+Punjab | Tarn Taran,Punjab,total_bio,29,24,5,7,0,0,0,0.0,0.8104,5,False
+Jharkhand | Koderma,Jharkhand,total_bio,29,24,5,7,0,0,0,0.0,0.809,6,False
+Assam | Baksa,Assam,total_demo,29,28,1,7,0,0,0,0.0,0.801,7,False
+Bihar | Jamui,Bihar,total_bio,29,24,5,7,0,0,0,0.0,0.7963,4,False
+Telangana | Yadadri Bhuvanagiri,Telangana,total_bio,29,24,5,7,0,0,0,0.0,0.7937,4,True
+Bihar | Sitamarhi,Bihar,total_bio,29,24,5,7,0,0,0,0.0,0.7819,5,False
+Andhra Pradesh | Anakapalli,Andhra Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.9325,3,True
+Madhya Pradesh | Sagar,Madhya Pradesh,total_bio,29,24,5,6,0,0,0,0.0,0.9226,4,False
+Madhya Pradesh | Gwalior,Madhya Pradesh,total_bio,29,25,4,6,0,0,0,0.0,0.9172,3,False
+Punjab | Bathinda,Punjab,total_bio,29,25,4,6,0,0,0,0.0,0.9152,2,False
+Chhattisgarh | Mohla-Manpur-Ambagarh Chowki,Chhattisgarh,total_demo,29,28,1,6,0,0,0,0.0,0.9131,4,False
+Rajasthan | Udaipur,Rajasthan,total_bio,29,25,4,6,0,0,0,0.0,0.9058,3,False
+Sikkim | West Sikkim,Sikkim,total_bio,29,22,7,6,0,0,0,0.0,0.9012,1,True
+Chhattisgarh | Bemetara,Chhattisgarh,total_bio,29,25,4,6,0,0,0,0.0,0.8926,2,False
+Madhya Pradesh | Jabalpur,Madhya Pradesh,total_bio,29,24,5,6,0,0,0,0.0,0.8904,4,False
+Rajasthan | Hanumangarh,Rajasthan,total_bio,29,24,5,6,0,0,0,0.0,0.89,2,False
+Odisha | Jagatsinghapur,Odisha,total_bio,29,24,5,6,0,0,0,0.0,0.8894,6,False
+Jammu And Kashmir | Ramban,Jammu And Kashmir,total_demo,29,28,1,6,0,0,0,0.0,0.8875,2,True
+Madhya Pradesh | Narmadapuram,Madhya Pradesh,total_bio,29,24,5,6,0,0,0,0.0,0.8849,4,False
+Maharashtra | Hingoli,Maharashtra,total_bio,29,24,5,6,0,0,0,0.0,0.8823,2,False
+Gujarat | Devbhumi Dwarka,Gujarat,total_bio,29,24,5,6,0,0,0,0.0,0.8785,4,False
+Meghalaya | East Khasi Hills,Meghalaya,total_bio,29,24,5,6,0,0,0,0.0,0.8727,2,True
+Jharkhand | Simdega,Jharkhand,total_bio,29,24,5,6,0,0,0,0.0,0.8704,2,False
+Chhattisgarh | Baloda Bazar,Chhattisgarh,total_bio,29,25,4,6,0,0,0,0.0,0.8685,3,False
+Madhya Pradesh | Niwari,Madhya Pradesh,total_demo,29,27,2,6,0,0,0,0.0,0.8657,6,True
+Manipur | Tamenglong,Manipur,total_demo,29,27,2,6,0,0,0,0.0,0.8631,5,True
+Andaman And Nicobar Islands | South Andaman,Andaman And Nicobar Islands,total_demo,29,28,1,6,0,0,0,0.0,0.8584,2,True
+Dadra And Nagar Haveli And Daman And Diu | Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,total_bio,29,24,5,6,0,0,0,0.0,0.8535,3,True
+Delhi | North Delhi,Delhi,total_bio,29,24,5,6,0,0,0,0.0,0.853,3,False
+Uttarakhand | Pithoragarh,Uttarakhand,total_bio,29,24,5,6,0,0,0,0.0,0.8506,2,False
+Andhra Pradesh | Guntur,Andhra Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.8495,5,False
+Madhya Pradesh | Harda,Madhya Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.8437,5,True
+Andaman And Nicobar Islands | North And Middle Andaman,Andaman And Nicobar Islands,total_bio,29,23,6,6,0,0,0,0.0,0.8395,2,True
+Gujarat | Chhotaudepur,Gujarat,total_bio,29,24,5,6,0,0,0,0.0,0.8363,1,False
+Madhya Pradesh | Sidhi,Madhya Pradesh,total_bio,29,24,5,6,0,0,0,0.0,0.8358,4,False
+Odisha | Ganjam,Odisha,total_demo,29,28,1,6,0,0,0,0.0,0.8331,6,False
+Andhra Pradesh | Chittoor,Andhra Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.8309,3,False
+Jharkhand | Lohardaga,Jharkhand,total_bio,29,24,5,6,0,0,0,0.0,0.8232,3,False
+Uttar Pradesh | Agra,Uttar Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.823,2,False
+Mizoram | Champhai,Mizoram,total_bio,29,21,8,6,0,0,0,0.0,0.8207,2,True
+Odisha | Malkangiri,Odisha,total_bio,29,24,5,6,0,0,0,0.0,0.8202,6,False
+Jammu And Kashmir | Baramulla,Jammu And Kashmir,total_demo,29,28,1,6,0,0,0,0.0,0.8185,2,False
+Arunachal Pradesh | Lohit,Arunachal Pradesh,total_demo,29,28,1,6,0,0,0,0.0,0.8156,1,True
+Manipur | Imphal East,Manipur,total_bio,29,24,5,6,0,0,0,0.0,0.8134,2,False
+Meghalaya | South West Garo Hills,Meghalaya,total_demo,28,26,2,6,0,0,0,0.0,0.8117,3,True
+Maharashtra | Sindhudurg,Maharashtra,total_bio,29,24,5,6,0,0,0,0.0,0.799,2,False
+Gujarat | Porbandar,Gujarat,total_bio,29,24,5,6,0,0,0,0.0,0.7915,3,True
+Sikkim | West Sikkim,Sikkim,total_demo,29,27,2,6,0,0,0,0.0,0.7812,1,True
+Bihar | Araria,Bihar,total_demo,29,28,1,6,0,0,0,0.0,0.7767,4,False
+Chhattisgarh | Jashpur,Chhattisgarh,total_demo,29,28,1,6,0,0,0,0.0,0.7744,2,False
+Karnataka | Bengaluru South,Karnataka,total_demo,29,27,2,6,0,0,0,0.0,0.774,5,True
+Bihar | Sheohar,Bihar,total_bio,29,24,5,6,0,0,0,0.0,0.7674,3,False
+Meghalaya | South West Garo Hills,Meghalaya,total_bio,28,23,5,6,0,0,0,0.0,0.7617,3,True
+Assam | Biswanath,Assam,total_bio,29,24,5,6,0,0,0,0.0,0.7513,6,True
+Assam | Dhubri,Assam,total_demo,29,28,1,5,0,0,0,0.0,0.9359,4,False
+Odisha | Bargarh,Odisha,total_bio,29,25,4,5,0,0,0,0.0,0.9305,3,False
+Tamil Nadu | Tenkasi,Tamil Nadu,total_bio,29,25,4,5,0,0,0,0.0,0.9252,1,True
+Maharashtra | Pune,Maharashtra,total_bio,29,25,4,5,0,0,0,0.0,0.9067,2,False
+Chhattisgarh | Rajnandgaon,Chhattisgarh,total_bio,29,25,4,5,0,0,0,0.0,0.9065,1,False
+Madhya Pradesh | Bhind,Madhya Pradesh,total_bio,29,25,4,5,0,0,0,0.0,0.9001,1,False
+Goa | South Goa,Goa,total_bio,29,24,5,5,0,0,0,0.0,0.8999,1,False
+Punjab | Jalandhar,Punjab,total_bio,29,25,4,5,0,0,0,0.0,0.8989,2,False
+Tamil Nadu | Tirupattur,Tamil Nadu,total_bio,29,24,5,5,0,0,0,0.0,0.8988,3,True
+Jammu And Kashmir | Rajouri,Jammu And Kashmir,total_bio,29,24,5,5,0,0,0,0.0,0.8978,1,False
+Jammu And Kashmir | Ramban,Jammu And Kashmir,total_bio,29,24,5,5,0,0,0,0.0,0.8947,2,False
+Maharashtra | Gadchiroli,Maharashtra,total_bio,29,24,5,5,0,0,0,0.0,0.8922,1,False
+Tripura | Sepahijala,Tripura,total_bio,29,24,5,5,0,0,0,0.0,0.8919,2,True
+Delhi | North East Delhi,Delhi,total_bio,29,25,4,5,0,0,0,0.0,0.891,2,False
+Gujarat | Morbi,Gujarat,total_demo,29,28,1,5,0,0,0,0.0,0.889,2,True
+Chhattisgarh | Bijapur,Chhattisgarh,total_demo,29,28,1,5,0,0,0,0.0,0.888,2,True
+Jharkhand | Gumla,Jharkhand,total_bio,29,24,5,5,0,0,0,0.0,0.8869,2,False
+Maharashtra | Buldhana,Maharashtra,total_bio,29,24,5,5,0,0,0,0.0,0.8862,3,False
+Madhya Pradesh | Seoni,Madhya Pradesh,total_bio,29,25,4,5,0,0,0,0.0,0.8827,2,False
+Himachal Pradesh | Chamba,Himachal Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8795,3,False
+Madhya Pradesh | Khargone,Madhya Pradesh,total_bio,29,25,4,5,0,0,0,0.0,0.8778,2,False
+Andhra Pradesh | N. T. R,Andhra Pradesh,total_demo,29,28,1,5,0,0,0,0.0,0.8776,2,False
+Chhattisgarh | Korba,Chhattisgarh,total_bio,29,24,5,5,0,0,0,0.0,0.8775,3,False
+Dadra And Nagar Haveli And Daman And Diu | Daman,Dadra And Nagar Haveli And Daman And Diu,total_bio,29,24,5,5,0,0,0,0.0,0.8771,2,True
+Tamil Nadu | Coimbatore,Tamil Nadu,total_demo,29,28,1,5,0,0,0,0.0,0.8755,3,False
+Maharashtra | Kolhapur,Maharashtra,total_bio,29,24,5,5,0,0,0,0.0,0.8739,3,False
+Nagaland | Noklak,Nagaland,total_bio,25,19,6,5,0,0,0,0.0,0.8712,3,True
+Maharashtra | Washim,Maharashtra,total_bio,29,24,5,5,0,0,0,0.0,0.8697,1,False
+Nagaland | Tuensang,Nagaland,total_bio,29,24,5,5,0,0,0,0.0,0.8692,2,True
+Goa | North Goa,Goa,total_demo,29,28,1,5,0,0,0,0.0,0.8682,2,False
+Haryana | Faridabad,Haryana,total_bio,29,24,5,5,0,0,0,0.0,0.8671,1,False
+Madhya Pradesh | Dhar,Madhya Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8668,1,False
+Chhattisgarh | Kondagaon,Chhattisgarh,total_bio,29,24,5,5,0,0,0,0.0,0.8661,3,False
+Haryana | Rewari,Haryana,total_bio,29,25,4,5,0,0,0,0.0,0.8642,1,False
+Madhya Pradesh | Shivpuri,Madhya Pradesh,total_bio,29,25,4,5,0,0,0,0.0,0.864,1,False
+Odisha | Jagatsinghapur,Odisha,total_demo,29,28,1,5,0,0,0,0.0,0.8633,3,True
+Madhya Pradesh | Satna,Madhya Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8612,2,False
+Rajasthan | Ganganagar,Rajasthan,total_bio,29,25,4,5,0,0,0,0.0,0.8599,1,False
+Madhya Pradesh | Tikamgarh,Madhya Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8564,3,False
+Andaman And Nicobar Islands | Andamans,Andaman And Nicobar Islands,total_bio,28,23,5,5,0,0,0,0.0,0.8563,2,True
+Assam | Udalguri,Assam,total_bio,29,24,5,5,0,0,0,0.0,0.8555,5,False
+Bihar | Khagaria,Bihar,total_bio,29,24,5,5,0,0,0,0.0,0.8552,3,False
+Punjab | SAS Nagar (Mohali),Punjab,total_bio,29,24,5,5,0,0,0,0.0,0.8528,3,False
+Assam | Sonitpur,Assam,total_demo,29,28,1,5,0,0,0,0.0,0.8526,4,False
+Manipur | Tamenglong,Manipur,total_bio,29,23,6,5,0,0,0,0.0,0.8517,4,True
+Madhya Pradesh | Dewas,Madhya Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8494,1,False
+Rajasthan | Jaipur,Rajasthan,total_bio,29,25,4,5,0,0,0,0.0,0.8448,1,False
+Jharkhand | Dumka,Jharkhand,total_bio,29,24,5,5,0,0,0,0.0,0.844,3,False
+Chhattisgarh | Balrampur,Chhattisgarh,total_bio,29,25,4,5,0,0,0,0.0,0.8414,1,False
+Chhattisgarh | Korba,Chhattisgarh,total_demo,29,28,1,5,0,0,0,0.0,0.8411,2,False
+Andhra Pradesh | Anantapur,Andhra Pradesh,total_demo,29,28,1,5,0,0,0,0.0,0.8392,3,False
+Himachal Pradesh | Lahaul and Spiti,Himachal Pradesh,total_bio,29,23,6,5,0,0,0,0.0,0.8355,3,True
+Maharashtra | Parbhani,Maharashtra,total_bio,29,24,5,5,0,0,0,0.0,0.8352,2,False
+Himachal Pradesh | Kangra,Himachal Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8348,1,False
+Uttar Pradesh | Shravasti,Uttar Pradesh,total_demo,29,28,1,5,0,0,0,0.0,0.8334,2,False
+Bihar | Khagaria,Bihar,total_demo,29,28,1,5,0,0,0,0.0,0.8311,2,False
+Sikkim | East Sikkim,Sikkim,total_demo,29,28,1,5,0,0,0,0.0,0.8273,4,True
+West Bengal | Purulia,West Bengal,total_demo,29,28,1,5,0,0,0,0.0,0.8273,1,False
+Madhya Pradesh | Ashoknagar,Madhya Pradesh,total_bio,29,24,5,5,0,0,0,0.0,0.8263,4,False
+Bihar | Madhepura,Bihar,total_bio,29,24,5,5,0,0,0,0.0,0.8247,2,False
+Rajasthan | Chittorgarh,Rajasthan,total_bio,29,25,4,5,0,0,0,0.0,0.8198,1,False
+Tamil Nadu | Nagapattinam,Tamil Nadu,total_demo,29,28,1,5,0,0,0,0.0,0.8188,4,False
+Punjab | Shaheed Bhagat Singh Nagar,Punjab,total_bio,29,24,5,5,0,0,0,0.0,0.8176,2,False
+Jammu And Kashmir | Budgam,Jammu And Kashmir,total_demo,29,28,1,5,0,0,0,0.0,0.8149,9,False
+Chhattisgarh | Gaurela-Pendra-Marwahi,Chhattisgarh,total_demo,28,27,1,5,0,0,0,0.0,0.8125,2,True
+Meghalaya | South Garo Hills,Meghalaya,total_demo,26,22,4,5,0,0,0,0.0,0.8115,4,True
+Gujarat | Junagadh,Gujarat,total_bio,29,24,5,5,0,0,0,0.0,0.8094,4,False
+Haryana | Palwal,Haryana,total_bio,29,24,5,5,0,0,0,0.0,0.8069,3,False
+Arunachal Pradesh | East Siang,Arunachal Pradesh,total_bio,28,23,5,5,0,0,0,0.0,0.8068,2,True
+Manipur | Bishnupur,Manipur,total_bio,29,24,5,5,0,0,0,0.0,0.8042,3,True
+Maharashtra | Nagpur,Maharashtra,total_demo,29,28,1,5,0,0,0,0.0,0.8031,5,False
+Kerala | Kottayam,Kerala,total_demo,29,28,1,5,0,0,0,0.0,0.7934,2,False
+Meghalaya | West Khasi Hills,Meghalaya,total_bio,29,23,6,5,0,0,0,0.0,0.7907,2,True
+Andhra Pradesh | Mahabubnagar,Andhra Pradesh,total_demo,29,28,1,5,0,0,0,0.0,0.7883,4,False
+Nagaland | Mon,Nagaland,total_bio,29,24,5,5,0,0,0,0.0,0.7881,3,True
+Jharkhand | Godda,Jharkhand,total_demo,29,28,1,5,0,0,0,0.0,0.7846,5,False
+Uttarakhand | Almora,Uttarakhand,total_bio,29,24,5,5,0,0,0,0.0,0.7808,3,False
+Assam | Hojai,Assam,total_bio,29,24,5,5,0,0,0,0.0,0.7636,5,False
+Maharashtra | Parbhani,Maharashtra,total_demo,29,28,1,5,0,0,0,0.0,0.7635,2,False
+Jammu And Kashmir | Pulwama,Jammu And Kashmir,total_demo,29,28,1,5,0,0,0,0.0,0.7586,3,True
+Chhattisgarh | Khairagarh Chhuikhadan Gandai,Chhattisgarh,total_bio,29,20,9,5,0,0,0,0.0,0.7465,3,True
+Manipur | Kakching,Manipur,total_bio,28,21,7,5,0,0,0,0.0,0.7443,3,True
+Telangana | Warangal Rural,Telangana,total_bio,29,24,5,5,0,0,0,0.0,0.7334,4,True
+Bihar | Muzaffarpur,Bihar,total_enroll,29,11,18,4,0,0,0,0.0,0.9926,2,False
+Bihar | Patna,Bihar,total_enroll,29,11,18,4,0,0,0,0.0,0.9893,1,False
+Tamil Nadu | Tiruppur,Tamil Nadu,total_enroll,29,11,18,4,0,0,0,0.0,0.9885,1,False
+Maharashtra | Chhatrapati Sambhajinagar,Maharashtra,total_enroll,29,11,18,4,0,0,0,0.0,0.9879,1,False
+Madhya Pradesh | Shahdol,Madhya Pradesh,total_enroll,29,11,18,4,0,0,0,0.0,0.9874,2,False
+Madhya Pradesh | Raisen,Madhya Pradesh,total_enroll,29,11,18,4,0,0,0,0.0,0.9856,1,False
+Maharashtra | Dhule,Maharashtra,total_enroll,29,11,18,4,0,0,0,0.0,0.9856,2,False
+Bihar | Bhojpur,Bihar,total_enroll,29,11,18,4,0,0,0,0.0,0.9829,1,False
+Himachal Pradesh | Kangra,Himachal Pradesh,total_enroll,29,11,18,4,0,0,0,0.0,0.9653,1,False
+Bihar | Supaul,Bihar,total_bio,29,25,4,4,0,0,0,0.0,0.9312,1,False
+Tamil Nadu | Theni,Tamil Nadu,total_bio,29,25,4,4,0,0,0,0.0,0.931,1,False
+Tamil Nadu | Virudhunagar,Tamil Nadu,total_bio,29,24,5,4,0,0,0,0.0,0.9219,1,False
+Haryana | Hisar,Haryana,total_bio,29,25,4,4,0,0,0,0.0,0.9195,1,False
+Chhattisgarh | Dhamtari,Chhattisgarh,total_bio,29,24,5,4,0,0,0,0.0,0.9144,2,False
+Tamil Nadu | Kancheepuram,Tamil Nadu,total_bio,29,25,4,4,0,0,0,0.0,0.9144,2,False
+Himachal Pradesh | Bilaspur,Himachal Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.911,3,False
+Uttar Pradesh | Gonda,Uttar Pradesh,total_demo,29,28,1,4,0,0,0,0.0,0.9093,1,False
+Nagaland | Peren,Nagaland,total_bio,29,23,6,4,0,0,0,0.0,0.9077,4,True
+Madhya Pradesh | Bhopal,Madhya Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.9022,3,False
+Madhya Pradesh | Guna,Madhya Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.9002,3,False
+Rajasthan | Dungarpur,Rajasthan,total_bio,29,25,4,4,0,0,0,0.0,0.8996,1,False
+Puducherry | Puducherry,Puducherry,total_bio,29,25,4,4,0,0,0,0.0,0.8989,1,False
+Tamil Nadu | Erode,Tamil Nadu,total_bio,29,25,4,4,0,0,0,0.0,0.898,2,False
+Chhattisgarh | Bemetara,Chhattisgarh,total_demo,29,27,2,4,0,0,0,0.0,0.8971,1,False
+Chhattisgarh | Bastar,Chhattisgarh,total_bio,29,24,5,4,0,0,0,0.0,0.8902,2,False
+Punjab | Rupnagar,Punjab,total_demo,29,28,1,4,0,0,0,0.0,0.8876,2,True
+Uttarakhand | Uttarkashi,Uttarakhand,total_bio,29,25,4,4,0,0,0,0.0,0.8863,1,False
+Bihar | West Champaran,Bihar,total_bio,29,25,4,4,0,0,0,0.0,0.884,1,False
+Gujarat | Surat,Gujarat,total_bio,29,26,3,4,0,0,0,0.0,0.8834,2,False
+Uttarakhand | Nainital,Uttarakhand,total_demo,29,28,1,4,0,0,0,0.0,0.88,1,False
+Himachal Pradesh | Solan,Himachal Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.8799,2,False
+Goa | North Goa,Goa,total_bio,29,24,5,4,0,0,0,0.0,0.8785,2,False
+Andhra Pradesh | Sri Sathya Sai,Andhra Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.8784,4,True
+Rajasthan | Bharatpur,Rajasthan,total_bio,29,25,4,4,0,0,0,0.0,0.8746,1,False
+Arunachal Pradesh | Papum Pare,Arunachal Pradesh,total_demo,29,28,1,4,0,0,0,0.0,0.874,1,True
+Gujarat | Gir Somnath,Gujarat,total_bio,29,25,4,4,0,0,0,0.0,0.8734,1,False
+Rajasthan | Jaisalmer,Rajasthan,total_demo,29,28,1,4,0,0,0,0.0,0.8714,2,True
+Madhya Pradesh | Damoh,Madhya Pradesh,total_bio,29,25,4,4,0,0,0,0.0,0.8708,2,False
+Madhya Pradesh | Vidisha,Madhya Pradesh,total_bio,29,25,4,4,0,0,0,0.0,0.8704,1,False
+Uttar Pradesh | Muzaffarnagar,Uttar Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.8702,1,False
+Haryana | Panipat,Haryana,total_bio,29,24,5,4,0,0,0,0.0,0.8672,1,False
+Punjab | Pathankot,Punjab,total_bio,29,24,5,4,0,0,0,0.0,0.8664,2,False
+Jharkhand | Bokaro,Jharkhand,total_demo,29,28,1,4,0,0,0,0.0,0.8656,2,False
+Telangana | Jangaon,Telangana,total_demo,29,28,1,4,0,0,0,0.0,0.8653,3,False
+Haryana | Gurugram,Haryana,total_bio,29,25,4,4,0,0,0,0.0,0.8646,1,False
+Kerala | Alappuzha,Kerala,total_bio,29,24,5,4,0,0,0,0.0,0.8634,4,False
+Telangana | Vikarabad,Telangana,total_demo,29,28,1,4,0,0,0,0.0,0.8629,3,False
+Maharashtra | Amravati,Maharashtra,total_bio,29,24,5,4,0,0,0,0.0,0.8601,3,False
+Odisha | Nabarangpur,Odisha,total_bio,29,25,4,4,0,0,0,0.0,0.8599,1,False
+Andhra Pradesh | Anakapalli,Andhra Pradesh,total_bio,29,25,4,4,0,0,0,0.0,0.8591,1,True
+Uttarakhand | Tehri Garhwal,Uttarakhand,total_demo,29,28,1,4,0,0,0,0.0,0.8575,1,False
+Maharashtra | Nandurbar,Maharashtra,total_bio,29,25,4,4,0,0,0,0.0,0.8558,1,False
+Maharashtra | Yavatmal,Maharashtra,total_bio,29,24,5,4,0,0,0,0.0,0.8554,1,False
+Chhattisgarh | Khairagarh Chhuikhadan Gandai,Chhattisgarh,total_demo,29,27,2,4,0,0,0,0.0,0.8548,4,True
+Kerala | Malappuram,Kerala,total_demo,29,28,1,4,0,0,0,0.0,0.8543,4,False
+Tamil Nadu | Chengalpattu,Tamil Nadu,total_bio,29,24,5,4,0,0,0,0.0,0.8539,1,True
+Haryana | Gurugram,Haryana,total_demo,29,28,1,4,0,0,0,0.0,0.8532,2,False
+Rajasthan | Nagaur,Rajasthan,total_demo,29,28,1,4,0,0,0,0.0,0.8516,2,False
+Maharashtra | Sangli,Maharashtra,total_bio,29,24,5,4,0,0,0,0.0,0.8497,1,False
+Chhattisgarh | Mahasamund,Chhattisgarh,total_bio,29,25,4,4,0,0,0,0.0,0.8496,1,False
+Haryana | Mahendragarh,Haryana,total_demo,29,28,1,4,0,0,0,0.0,0.8493,2,False
+Ladakh | Kargil,Ladakh,total_bio,29,24,5,4,0,0,0,0.0,0.8491,1,True
+Maharashtra | Akola,Maharashtra,total_bio,29,24,5,4,0,0,0,0.0,0.8464,1,False
+Jammu And Kashmir | Ganderbal,Jammu And Kashmir,total_demo,29,28,1,4,0,0,0,0.0,0.8463,3,True
+Chhattisgarh | Dhamtari,Chhattisgarh,total_demo,29,28,1,4,0,0,0,0.0,0.8454,3,False
+Nagaland | Phek,Nagaland,total_bio,27,23,4,4,0,0,0,0.0,0.8449,2,True
+Haryana | Nuh,Haryana,total_bio,29,24,5,4,0,0,0,0.0,0.8446,1,False
+Haryana | Faridabad,Haryana,total_demo,29,28,1,4,0,0,0,0.0,0.8443,1,False
+Odisha | Nuapada,Odisha,total_bio,29,24,5,4,0,0,0,0.0,0.8431,1,False
+Telangana | Komaram Bheem,Telangana,total_demo,29,26,3,4,0,0,0,0.0,0.8431,3,False
+Karnataka | Belagavi,Karnataka,total_bio,29,25,4,4,0,0,0,0.0,0.8422,2,False
+Tripura | South Tripura,Tripura,total_demo,29,28,1,4,0,0,0,0.0,0.8409,2,False
+Delhi | East Delhi,Delhi,total_bio,29,24,5,4,0,0,0,0.0,0.8402,3,False
+Dadra And Nagar Haveli And Daman And Diu | Diu,Dadra And Nagar Haveli And Daman And Diu,total_demo,29,27,2,4,0,0,0,0.0,0.8401,1,True
+Assam | Kamrup,Assam,total_bio,29,24,5,4,0,0,0,0.0,0.8398,1,False
+Bihar | Nalanda,Bihar,total_demo,29,28,1,4,0,0,0,0.0,0.8389,3,False
+Jammu And Kashmir | Anantnag,Jammu And Kashmir,total_demo,29,28,1,4,0,0,0,0.0,0.838,2,False
+Tripura | South Tripura,Tripura,total_bio,29,25,4,4,0,0,0,0.0,0.8376,2,False
+Kerala | Wayanad,Kerala,total_bio,29,24,5,4,0,0,0,0.0,0.8368,2,False
+Kerala | Malappuram,Kerala,total_bio,29,24,5,4,0,0,0,0.0,0.8365,3,False
+Telangana | Kamareddy,Telangana,total_demo,29,28,1,4,0,0,0,0.0,0.8363,3,False
+Kerala | Kasaragod,Kerala,total_bio,29,24,5,4,0,0,0,0.0,0.833,3,False
+Punjab | Firozpur,Punjab,total_demo,29,28,1,4,0,0,0,0.0,0.833,2,False
+Kerala | Kasaragod,Kerala,total_demo,29,28,1,4,0,0,0,0.0,0.8328,3,False
+Telangana | Rangareddy,Telangana,total_demo,29,28,1,4,0,0,0,0.0,0.8317,1,False
+Bihar | Nalanda,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.8315,2,False
+Assam | Dima Hasao,Assam,total_demo,29,28,1,4,0,0,0,0.0,0.83,4,True
+Tripura | West Tripura,Tripura,total_demo,29,28,1,4,0,0,0,0.0,0.8274,1,False
+Chhattisgarh | Mohla-Manpur-Ambagarh Chowki,Chhattisgarh,total_bio,29,23,6,4,0,0,0,0.0,0.8262,3,True
+Bihar | Nawada,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.8253,2,False
+Odisha | Cuttack,Odisha,total_demo,29,28,1,4,0,0,0,0.0,0.8242,2,False
+Madhya Pradesh | Rajgarh,Madhya Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.824,1,False
+Nagaland | Peren,Nagaland,total_demo,29,27,2,4,0,0,0,0.0,0.8232,1,True
+Bihar | Siwan,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.8224,2,False
+Jharkhand | Ranchi,Jharkhand,total_bio,29,24,5,4,0,0,0,0.0,0.8216,1,False
+Chhattisgarh | Durg,Chhattisgarh,total_demo,29,28,1,4,0,0,0,0.0,0.8207,1,False
+Manipur | Senapati,Manipur,total_bio,29,24,5,4,0,0,0,0.0,0.8195,2,False
+Rajasthan | Bundi,Rajasthan,total_bio,29,24,5,4,0,0,0,0.0,0.8164,1,False
+Goa | South Goa,Goa,total_demo,29,28,1,4,0,0,0,0.0,0.8159,1,False
+Andhra Pradesh | Tirupati,Andhra Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.8129,1,True
+Bihar | Patna,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.812,3,False
+Chandigarh | Chandigarh,Chandigarh,total_bio,29,24,5,4,0,0,0,0.0,0.8111,2,False
+Kerala | Palakkad,Kerala,total_bio,29,24,5,4,0,0,0,0.0,0.8043,3,False
+Chhattisgarh | Gaurela-Pendra-Marwahi,Chhattisgarh,total_bio,28,23,5,4,0,0,0,0.0,0.8019,4,True
+Bihar | Rohtas,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.8005,2,False
+Gujarat | Panchmahals,Gujarat,total_demo,29,28,1,4,0,0,0,0.0,0.8003,3,False
+Uttarakhand | Tehri Garhwal,Uttarakhand,total_bio,29,24,5,4,0,0,0,0.0,0.7955,2,False
+Chhattisgarh | Kabirdham,Chhattisgarh,total_demo,29,28,1,4,0,0,0,0.0,0.7945,6,False
+Jharkhand | Dumka,Jharkhand,total_demo,29,28,1,4,0,0,0,0.0,0.7945,2,False
+Bihar | Aurangabad,Bihar,total_bio,29,24,5,4,0,0,0,0.0,0.7861,3,False
+Tamil Nadu | Ranipet,Tamil Nadu,total_bio,29,24,5,4,0,0,0,0.0,0.786,3,True
+Odisha | Jharsuguda,Odisha,total_demo,29,28,1,4,0,0,0,0.0,0.7858,2,True
+Telangana | Jagitial,Telangana,total_bio,29,24,5,4,0,0,0,0.0,0.784,2,True
+Andaman And Nicobar Islands | North And Middle Andaman,Andaman And Nicobar Islands,total_demo,29,27,2,4,0,0,0,0.0,0.7788,2,True
+Assam | Baksa,Assam,total_bio,29,24,5,4,0,0,0,0.0,0.7765,4,True
+Himachal Pradesh | Una,Himachal Pradesh,total_bio,29,24,5,4,0,0,0,0.0,0.7759,2,False
+Gujarat | Vadodara,Gujarat,total_bio,29,24,5,4,0,0,0,0.0,0.7694,2,False
+Arunachal Pradesh | West Siang,Arunachal Pradesh,total_demo,29,25,4,4,0,0,0,0.0,0.7681,1,True
+Assam | Cachar,Assam,total_bio,29,24,5,4,0,0,0,0.0,0.7616,4,False
+Odisha | Puri,Odisha,total_demo,29,28,1,4,0,0,0,0.0,0.7351,1,False
+Karnataka | Ballari,Karnataka,total_demo,29,28,1,4,0,0,0,0.0,0.7311,2,False
+Telangana | Mulugu,Telangana,total_bio,29,24,5,4,0,0,0,0.0,0.69,2,True
+Maharashtra | Ahilyanagar,Maharashtra,total_enroll,29,11,18,3,0,0,0,0.0,0.9994,1,False
+Bihar | Begusarai,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9986,1,False
+Rajasthan | Jaipur,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9949,1,False
+Karnataka | Davanagere,Karnataka,total_enroll,29,11,18,3,0,0,0,0.0,0.9945,1,False
+Uttar Pradesh | Chitrakoot,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9942,1,False
+Madhya Pradesh | Khargone,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9939,1,False
+Rajasthan | Jaisalmer,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9939,1,False
+Haryana | Rewari,Haryana,total_enroll,29,11,18,3,0,0,0,0.0,0.9935,1,False
+Bihar | Samastipur,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9912,1,False
+Madhya Pradesh | Seoni,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.989,1,False
+Karnataka | Chitradurga,Karnataka,total_enroll,29,11,18,3,0,0,0,0.0,0.9876,1,False
+Bihar | Bhagalpur,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9866,1,False
+Rajasthan | Ganganagar,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9865,1,False
+Uttar Pradesh | Bijnor,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9862,1,False
+Tamil Nadu | Pudukkottai,Tamil Nadu,total_enroll,29,11,18,3,0,0,0,0.0,0.9859,1,False
+Uttar Pradesh | Balrampur,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9858,1,False
+Madhya Pradesh | Bhopal,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9856,1,False
+Odisha | Dhenkanal,Odisha,total_enroll,29,11,18,3,0,0,0,0.0,0.9839,1,False
+Madhya Pradesh | Rajgarh,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9836,1,False
+Uttar Pradesh | Basti,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9825,1,False
+Rajasthan | Hanumangarh,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9822,1,False
+Bihar | Gopalganj,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9819,1,False
+Chhattisgarh | Sukma,Chhattisgarh,total_enroll,29,11,18,3,0,0,0,0.0,0.9819,1,False
+Kerala | Thiruvananthapuram,Kerala,total_enroll,29,11,18,3,0,0,0,0.0,0.9819,1,False
+Bihar | Purnia,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9818,1,False
+Odisha | Kendujhar,Odisha,total_enroll,29,11,18,3,0,0,0,0.0,0.9814,2,False
+Maharashtra | Gadchiroli,Maharashtra,total_enroll,29,11,18,3,0,0,0,0.0,0.9808,1,False
+Odisha | Kendrapara,Odisha,total_enroll,29,11,18,3,0,0,0,0.0,0.9797,1,False
+Tamil Nadu | Erode,Tamil Nadu,total_enroll,29,11,18,3,0,0,0,0.0,0.9793,1,False
+Uttar Pradesh | Kaushambi,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9789,1,False
+Uttar Pradesh | Raebareli,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9788,1,False
+Tamil Nadu | Kanniyakumari,Tamil Nadu,total_enroll,29,11,18,3,0,0,0,0.0,0.9777,1,False
+Andhra Pradesh | Guntur,Andhra Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9772,1,False
+Jharkhand | Chatra,Jharkhand,total_enroll,29,11,18,3,0,0,0,0.0,0.9751,1,False
+Tamil Nadu | Thanjavur,Tamil Nadu,total_enroll,29,11,18,3,0,0,0,0.0,0.975,1,False
+Himachal Pradesh | Solan,Himachal Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9734,1,False
+Rajasthan | Jodhpur,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9734,1,False
+Madhya Pradesh | Dindori,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9731,2,False
+Madhya Pradesh | Bhind,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9728,2,False
+Chhattisgarh | Balrampur,Chhattisgarh,total_enroll,29,11,18,3,0,0,0,0.0,0.9721,1,False
+Odisha | Deogarh,Odisha,total_enroll,29,10,19,3,0,0,0,0.0,0.9721,2,False
+Madhya Pradesh | Sheopur,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9719,1,False
+Madhya Pradesh | Jabalpur,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9714,2,False
+Uttar Pradesh | Etah,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9714,1,False
+Meghalaya | Ri Bhoi,Meghalaya,total_enroll,29,11,18,3,0,0,0,0.0,0.9708,1,False
+Uttar Pradesh | Deoria,Uttar Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9708,1,False
+Madhya Pradesh | Sehore,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9679,1,False
+Odisha | Kalahandi,Odisha,total_enroll,29,11,18,3,0,0,0,0.0,0.9668,1,False
+Madhya Pradesh | Shivpuri,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.966,1,False
+Chhattisgarh | Bastar,Chhattisgarh,total_enroll,29,11,18,3,0,0,0,0.0,0.9645,1,False
+Maharashtra | Kolhapur,Maharashtra,total_enroll,29,11,18,3,0,0,0,0.0,0.9638,1,False
+Kerala | Malappuram,Kerala,total_enroll,29,11,18,3,0,0,0,0.0,0.9636,1,False
+Madhya Pradesh | Umaria,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.96,1,False
+Tamil Nadu | Tiruvannamalai,Tamil Nadu,total_enroll,29,11,18,3,0,0,0,0.0,0.96,1,False
+Madhya Pradesh | Balaghat,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9592,1,False
+Madhya Pradesh | Burhanpur,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.959,1,False
+Bihar | Aurangabad,Bihar,total_enroll,29,11,18,3,0,0,0,0.0,0.9589,1,False
+Kerala | Kasaragod,Kerala,total_enroll,29,11,18,3,0,0,0,0.0,0.9579,1,False
+Madhya Pradesh | Katni,Madhya Pradesh,total_enroll,29,11,18,3,0,0,0,0.0,0.9562,1,False
+Rajasthan | Bharatpur,Rajasthan,total_enroll,29,11,18,3,0,0,0,0.0,0.9521,1,False
+Tamil Nadu | Tirupattur,Tamil Nadu,total_enroll,29,10,19,3,0,0,0,0.0,0.9433,1,False
+Uttarakhand | Uttarkashi,Uttarakhand,total_enroll,29,11,18,3,0,0,0,0.0,0.9417,1,False
+Uttar Pradesh | Jhansi,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9386,1,False
+Maharashtra | Buldhana,Maharashtra,total_enroll,29,11,18,3,0,0,0,0.0,0.9354,1,False
+Maharashtra | Hingoli,Maharashtra,total_enroll,29,11,18,3,0,0,0,0.0,0.935,1,False
+Uttar Pradesh | Balrampur,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9293,1,False
+Chhattisgarh | Kanker,Chhattisgarh,total_bio,29,25,4,3,0,0,0,0.0,0.9213,1,False
+Uttar Pradesh | Shravasti,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9202,1,False
+Himachal Pradesh | Shimla,Himachal Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9175,1,False
+West Bengal | South 24 Parganas,West Bengal,total_bio,29,25,4,3,0,0,0,0.0,0.9162,1,False
+Punjab | Amritsar,Punjab,total_bio,29,24,5,3,0,0,0,0.0,0.9133,1,False
+Puducherry | Karaikal,Puducherry,total_bio,29,25,4,3,0,0,0,0.0,0.9115,1,True
+Tamil Nadu | Karur,Tamil Nadu,total_bio,29,25,4,3,0,0,0,0.0,0.9109,2,False
+Uttar Pradesh | Prayagraj,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9106,1,False
+Madhya Pradesh | Rewa,Madhya Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.9086,2,False
+Tamil Nadu | Tiruppur,Tamil Nadu,total_bio,29,25,4,3,0,0,0,0.0,0.9071,1,False
+Haryana | Bhiwani,Haryana,total_bio,29,24,5,3,0,0,0,0.0,0.9048,1,False
+Uttar Pradesh | Gonda,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.9048,1,False
+Delhi | North West Delhi,Delhi,total_bio,29,25,4,3,0,0,0,0.0,0.9004,1,False
+Assam | Chirang,Assam,total_bio,29,24,5,3,0,0,0,0.0,0.8974,3,False
+Telangana | Bhadradri Kothagudem,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.8967,3,False
+Haryana | Mahendragarh,Haryana,total_bio,29,24,5,3,0,0,0,0.0,0.8959,2,False
+Uttar Pradesh | Hardoi,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8945,2,False
+Gujarat | Sabarkantha,Gujarat,total_bio,29,25,4,3,0,0,0,0.0,0.8942,1,False
+Bihar | Sheohar,Bihar,total_demo,29,28,1,3,0,0,0,0.0,0.8937,2,False
+Delhi | Shahdara,Delhi,total_demo,29,28,1,3,0,0,0,0.0,0.8936,2,True
+Uttar Pradesh | Hathras,Uttar Pradesh,total_bio,29,26,3,3,0,0,0,0.0,0.8922,2,False
+Chhattisgarh | Janjgir-Champa,Chhattisgarh,total_bio,29,25,4,3,0,0,0,0.0,0.8909,1,False
+Haryana | Charkhi Dadri,Haryana,total_bio,29,24,5,3,0,0,0,0.0,0.8909,1,True
+Uttar Pradesh | Ghaziabad,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8907,1,False
+West Bengal | Howrah,West Bengal,total_bio,29,25,4,3,0,0,0,0.0,0.8889,1,False
+West Bengal | Malda,West Bengal,total_bio,29,25,4,3,0,0,0,0.0,0.8884,1,False
+Uttar Pradesh | Gorakhpur,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8881,2,False
+Gujarat | Ahmedabad,Gujarat,total_bio,29,25,4,3,0,0,0,0.0,0.8876,1,False
+Tamil Nadu | Cuddalore,Tamil Nadu,total_demo,29,28,1,3,0,0,0,0.0,0.8864,2,False
+Bihar | Sitamarhi,Bihar,total_demo,29,28,1,3,0,0,0,0.0,0.8832,2,False
+Karnataka | Bidar,Karnataka,total_bio,29,25,4,3,0,0,0,0.0,0.8822,1,False
+Uttar Pradesh | Pratapgarh,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8818,1,False
+West Bengal | North 24 Parganas,West Bengal,total_bio,29,25,4,3,0,0,0,0.0,0.8818,1,False
+Uttar Pradesh | Amethi,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8805,1,False
+Tripura | Unakoti,Tripura,total_demo,29,28,1,3,0,0,0,0.0,0.8803,2,True
+Uttar Pradesh | Maharajganj,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8793,1,False
+Andhra Pradesh | Tirupati,Andhra Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8786,1,False
+Madhya Pradesh | Dhar,Madhya Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8768,3,False
+Uttar Pradesh | Shamli,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8767,1,False
+Madhya Pradesh | Indore,Madhya Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8759,1,False
+Tamil Nadu | Krishnagiri,Tamil Nadu,total_bio,29,24,5,3,0,0,0,0.0,0.8756,2,False
+Uttar Pradesh | Pilibhit,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8749,1,False
+Jammu And Kashmir | Baramulla,Jammu And Kashmir,total_bio,29,25,4,3,0,0,0,0.0,0.8748,1,False
+Uttar Pradesh | Etawah,Uttar Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8745,1,False
+Telangana | Rajanna Sircilla,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.8739,3,True
+Odisha | Puri,Odisha,total_bio,29,25,4,3,0,0,0,0.0,0.872,1,False
+Punjab | Malerkotla,Punjab,total_bio,29,24,5,3,0,0,0,0.0,0.8719,1,True
+Uttar Pradesh | Lucknow,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8713,1,False
+Tamil Nadu | Kallakurichi,Tamil Nadu,total_bio,29,25,4,3,0,0,0,0.0,0.8701,2,True
+Maharashtra | Beed,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.869,1,False
+Uttar Pradesh | Kaushambi,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8689,2,False
+Rajasthan | Ajmer,Rajasthan,total_demo,29,28,1,3,0,0,0,0.0,0.8672,2,False
+Uttar Pradesh | Kheri,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8666,1,False
+Rajasthan | Jhunjhunu,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.8661,1,False
+Uttarakhand | Udham Singh Nagar,Uttarakhand,total_demo,29,28,1,3,0,0,0,0.0,0.8654,1,False
+Uttar Pradesh | Kushinagar,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.865,1,False
+Delhi | West Delhi,Delhi,total_demo,29,28,1,3,0,0,0,0.0,0.8638,2,False
+Maharashtra | Dharashiv,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.8634,1,False
+Uttar Pradesh | Azamgarh,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8628,1,False
+Jharkhand | Bokaro,Jharkhand,total_bio,29,24,5,3,0,0,0,0.0,0.8627,1,False
+Telangana | Warangal Rural,Telangana,total_demo,29,28,1,3,0,0,0,0.0,0.8599,3,False
+Kerala | Kozhikode,Kerala,total_bio,29,25,4,3,0,0,0,0.0,0.8584,1,False
+Punjab | Fazilka,Punjab,total_bio,29,25,4,3,0,0,0,0.0,0.8582,1,False
+Uttar Pradesh | Bareilly,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8578,1,False
+Telangana | Nizamabad,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.8562,1,False
+Jharkhand | Pakur,Jharkhand,total_demo,29,28,1,3,0,0,0,0.0,0.8554,2,False
+Uttar Pradesh | Mahoba,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8539,1,False
+Chhattisgarh | Jashpur,Chhattisgarh,total_bio,29,24,5,3,0,0,0,0.0,0.8536,1,False
+Andhra Pradesh | Y.S.R. Kadapa,Andhra Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8529,1,False
+Madhya Pradesh | Barwani,Madhya Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8528,1,False
+Andhra Pradesh | Warangal,Andhra Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8516,1,False
+Uttar Pradesh | Barabanki,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.851,1,False
+Maharashtra | Dhule,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.85,1,False
+Rajasthan | Alwar,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.849,1,False
+Rajasthan | Pali,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.8488,1,False
+Bihar | Kishanganj,Bihar,total_demo,29,28,1,3,0,0,0,0.0,0.8473,1,False
+Maharashtra | Palghar,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.8473,1,False
+Ladakh | Kargil,Ladakh,total_demo,29,28,1,3,0,0,0,0.0,0.8472,1,True
+Telangana | Mahabubnagar,Telangana,total_demo,29,28,1,3,0,0,0,0.0,0.8465,1,False
+Uttar Pradesh | Azamgarh,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8443,1,False
+Haryana | Fatehabad,Haryana,total_bio,29,25,4,3,0,0,0,0.0,0.8437,1,False
+Assam | Jorhat,Assam,total_bio,29,24,5,3,0,0,0,0.0,0.8436,2,True
+Jharkhand | Latehar,Jharkhand,total_bio,29,24,5,3,0,0,0,0.0,0.8435,1,False
+Gujarat | Panchmahals,Gujarat,total_bio,29,25,4,3,0,0,0,0.0,0.843,1,False
+Uttarakhand | Champawat,Uttarakhand,total_bio,29,25,4,3,0,0,0,0.0,0.843,1,False
+Gujarat | Banaskantha,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.8429,1,False
+Rajasthan | Bhilwara,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.8427,1,False
+Maharashtra | Gondiya,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.842,1,False
+Jharkhand | Chatra,Jharkhand,total_bio,29,24,5,3,0,0,0,0.0,0.8419,1,False
+Haryana | Hisar,Haryana,total_demo,29,28,1,3,0,0,0,0.0,0.8409,1,False
+Dadra And Nagar Haveli And Daman And Diu | Daman,Dadra And Nagar Haveli And Daman And Diu,total_demo,29,27,2,3,0,0,0,0.0,0.8398,2,True
+Gujarat | Surat,Gujarat,total_demo,29,28,1,3,0,0,0,0.0,0.8396,2,False
+Uttarakhand | Haridwar,Uttarakhand,total_demo,29,28,1,3,0,0,0,0.0,0.8385,1,False
+Rajasthan | Sikar,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.8384,3,False
+Uttar Pradesh | Mau,Uttar Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8379,1,False
+Uttar Pradesh | Amethi,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8377,1,False
+Gujarat | Arvalli,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.8364,1,False
+Madhya Pradesh | Singrauli,Madhya Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8364,1,False
+Uttar Pradesh | Barabanki,Uttar Pradesh,total_bio,29,25,4,3,0,0,0,0.0,0.8356,1,False
+Tripura | Sepahijala,Tripura,total_demo,29,28,1,3,0,0,0,0.0,0.8353,1,False
+Telangana | Mahabubnagar,Telangana,total_bio,29,25,4,3,0,0,0,0.0,0.8349,1,False
+Himachal Pradesh | Sirmaur,Himachal Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8344,1,False
+Nagaland | Zunheboto,Nagaland,total_bio,29,24,5,3,0,0,0,0.0,0.8338,1,True
+Bihar | Vaishali,Bihar,total_bio,29,24,5,3,0,0,0,0.0,0.8336,1,False
+Manipur | Kakching,Manipur,total_demo,28,25,3,3,0,0,0,0.0,0.8332,1,True
+Uttar Pradesh | Shahjahanpur,Uttar Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8331,1,False
+Karnataka | Bengaluru,Karnataka,total_demo,29,28,1,3,0,0,0,0.0,0.8326,1,False
+Assam | Biswanath,Assam,total_demo,29,28,1,3,0,0,0,0.0,0.8322,1,True
+Andhra Pradesh | Visakhapatnam,Andhra Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8308,1,False
+Bihar | Lakhisarai,Bihar,total_bio,29,24,5,3,0,0,0,0.0,0.8307,1,False
+Mizoram | Serchhip,Mizoram,total_bio,27,23,4,3,0,0,0,0.0,0.8303,1,True
+Uttar Pradesh | Bareilly,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.83,1,False
+Punjab | Hoshiarpur,Punjab,total_bio,29,24,5,3,0,0,0,0.0,0.8293,1,False
+Gujarat | Tapi,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.8284,2,False
+Jharkhand | Seraikela-Kharsawan,Jharkhand,total_bio,29,24,5,3,0,0,0,0.0,0.8277,2,False
+Arunachal Pradesh | East Siang,Arunachal Pradesh,total_demo,28,24,4,3,0,0,0,0.0,0.8262,2,True
+Madhya Pradesh | Katni,Madhya Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8262,2,False
+Uttar Pradesh | Maharajganj,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8256,1,False
+Rajasthan | Sirohi,Rajasthan,total_bio,29,24,5,3,0,0,0,0.0,0.8255,1,False
+Maharashtra | Bhandara,Maharashtra,total_bio,29,24,5,3,0,0,0,0.0,0.825,1,False
+Uttar Pradesh | Sant Kabir Nagar,Uttar Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8246,1,False
+Punjab | Moga,Punjab,total_bio,29,24,5,3,0,0,0,0.0,0.8242,1,False
+West Bengal | Kalimpong,West Bengal,total_demo,29,27,2,3,0,0,0,0.0,0.8236,3,True
+Puducherry | Karaikal,Puducherry,total_demo,29,27,2,3,0,0,0,0.0,0.8235,1,True
+Uttar Pradesh | Hathras,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8226,2,False
+Uttar Pradesh | Basti,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8224,2,False
+Madhya Pradesh | Agar Malwa,Madhya Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8217,2,True
+Chhattisgarh | Durg,Chhattisgarh,total_bio,29,25,4,3,0,0,0,0.0,0.8204,1,False
+Jammu And Kashmir | Srinagar,Jammu And Kashmir,total_bio,29,24,5,3,0,0,0,0.0,0.8197,1,False
+Bihar | Araria,Bihar,total_bio,29,25,4,3,0,0,0,0.0,0.8189,1,False
+Rajasthan | Tonk,Rajasthan,total_demo,29,28,1,3,0,0,0,0.0,0.8174,2,False
+Uttar Pradesh | Moradabad,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8174,2,False
+Madhya Pradesh | Neemuch,Madhya Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8154,1,False
+Assam | Karimganj,Assam,total_demo,29,28,1,3,0,0,0,0.0,0.8148,2,False
+Delhi | North East Delhi,Delhi,total_demo,29,28,1,3,0,0,0,0.0,0.8127,1,False
+Punjab | Kapurthala,Punjab,total_bio,29,24,5,3,0,0,0,0.0,0.8118,1,False
+Gujarat | Patan,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.8114,1,False
+Jammu And Kashmir | Rajouri,Jammu And Kashmir,total_demo,29,28,1,3,0,0,0,0.0,0.8106,2,True
+Dadra And Nagar Haveli And Daman And Diu | Diu,Dadra And Nagar Haveli And Daman And Diu,total_bio,29,23,6,3,0,0,0,0.0,0.8105,1,True
+Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.8099,2,False
+Jharkhand | Simdega,Jharkhand,total_demo,29,28,1,3,0,0,0,0.0,0.809,1,False
+Arunachal Pradesh | Tawang,Arunachal Pradesh,total_demo,29,27,2,3,0,0,0,0.0,0.8078,1,True
+Manipur | Churachandpur,Manipur,total_bio,29,24,5,3,0,0,0,0.0,0.8077,1,True
+Telangana | Jayashankar Bhupalpally,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.8075,1,True
+Bihar | Samastipur,Bihar,total_demo,29,28,1,3,0,0,0,0.0,0.807,1,False
+Assam | Nagaon,Assam,total_demo,29,28,1,3,0,0,0,0.0,0.8058,1,False
+West Bengal | Jalpaiguri,West Bengal,total_bio,29,24,5,3,0,0,0,0.0,0.8051,1,False
+Arunachal Pradesh | Upper Subansiri,Arunachal Pradesh,total_demo,28,20,8,3,0,0,0,0.0,0.8049,2,True
+Uttar Pradesh | Bijnor,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8044,2,False
+Uttar Pradesh | Kasganj,Uttar Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.8032,1,False
+Jharkhand | Dhanbad,Jharkhand,total_bio,29,24,5,3,0,0,0,0.0,0.7977,3,False
+Nagaland | Wokha,Nagaland,total_demo,29,21,8,3,0,0,0,0.0,0.7974,1,True
+Bihar | Buxar,Bihar,total_bio,29,24,5,3,0,0,0,0.0,0.7941,2,False
+Odisha | Deogarh,Odisha,total_demo,29,28,1,3,0,0,0,0.0,0.7939,2,True
+Telangana | Warangal Urban,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.7936,1,True
+Arunachal Pradesh | West Kameng,Arunachal Pradesh,total_demo,29,28,1,3,0,0,0,0.0,0.7921,1,True
+Jammu And Kashmir | Kupwara,Jammu And Kashmir,total_bio,29,24,5,3,0,0,0,0.0,0.7895,1,False
+Telangana | Karimnagar,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.7826,1,False
+Telangana | Medchal-Malkajgiri,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.7817,1,False
+Haryana | Nuh,Haryana,total_demo,29,28,1,3,0,0,0,0.0,0.7814,1,False
+Nagaland | Kiphire,Nagaland,total_demo,28,20,8,3,0,0,0,0.0,0.7758,2,True
+Kerala | Kannur,Kerala,total_bio,29,24,5,3,0,0,0,0.0,0.7754,3,False
+Karnataka | Bidar,Karnataka,total_demo,29,28,1,3,0,0,0,0.0,0.7722,1,False
+Gujarat | Botad,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.771,2,True
+Telangana | Hanumakonda,Telangana,total_bio,29,24,5,3,0,0,0,0.0,0.7661,1,True
+Assam | Hailakandi,Assam,total_bio,29,24,5,3,0,0,0,0.0,0.7635,3,False
+Gujarat | Surendranagar,Gujarat,total_bio,29,24,5,3,0,0,0,0.0,0.7582,1,False
+Bihar | Arwal,Bihar,total_bio,29,24,5,3,0,0,0,0.0,0.7574,1,False
+Chhattisgarh | Sarangarh-Bilaigarh,Chhattisgarh,total_bio,29,23,6,3,0,0,0,0.0,0.7571,2,True
+Andhra Pradesh | Kakinada,Andhra Pradesh,total_bio,29,24,5,3,0,0,0,0.0,0.7517,2,True
+Karnataka | Bengaluru South,Karnataka,total_bio,29,21,8,3,0,0,0,0.0,0.7369,2,True
+Arunachal Pradesh | West Siang,Arunachal Pradesh,total_bio,29,23,6,3,0,0,0,0.0,0.735,1,True
+Bihar | Purnia,Bihar,total_demo,29,28,1,3,0,0,0,0.0,0.7319,1,False
+Rajasthan | Pratapgarh,Rajasthan,total_demo,29,28,1,3,0,0,0,0.0,0.6837,2,False
+Bihar | Kaimur (Bhabua),Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9985,1,False
+Bihar | Buxar,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.998,1,False
+Bihar | Lakhisarai,Bihar,total_enroll,29,10,19,2,0,0,0,0.0,0.9979,1,False
+Tamil Nadu | Coimbatore,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.9974,1,False
+Uttar Pradesh | Bahraich,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9964,1,False
+Maharashtra | Amravati,Maharashtra,total_enroll,29,10,19,2,0,0,0,0.0,0.9955,1,False
+Maharashtra | Wardha,Maharashtra,total_enroll,29,10,19,2,0,0,0,0.0,0.9951,1,False
+Uttar Pradesh | Kushinagar,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9945,1,False
+Punjab | Jalandhar,Punjab,total_enroll,29,11,18,2,0,0,0,0.0,0.9932,1,False
+Telangana | Karimnagar,Telangana,total_enroll,29,11,18,2,0,0,0,0.0,0.9926,1,False
+Odisha | Sundargarh,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.991,1,False
+Odisha | Puri,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.9907,1,False
+Maharashtra | Washim,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9887,1,False
+Madhya Pradesh | Narmadapuram,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9883,1,False
+Uttar Pradesh | Sonbhadra,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9883,1,False
+Tripura | Dhalai,Tripura,total_enroll,29,11,18,2,0,0,0,0.0,0.9878,1,False
+Rajasthan | Sawai Madhopur,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9876,1,False
+Maharashtra | Thane,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9872,1,False
+Rajasthan | Chittorgarh,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9869,1,False
+Chhattisgarh | Surguja,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9862,1,False
+Maharashtra | Jalna,Maharashtra,total_enroll,29,10,19,2,0,0,0,0.0,0.9859,1,False
+Karnataka | Haveri,Karnataka,total_enroll,29,11,18,2,0,0,0,0.0,0.9856,1,False
+Uttar Pradesh | Mau,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9851,1,False
+Jharkhand | Koderma,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9846,1,False
+Haryana | Gurugram,Haryana,total_enroll,29,11,18,2,0,0,0,0.0,0.9844,1,False
+Andhra Pradesh | Sri Sathya Sai,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9839,1,False
+Bihar | Banka,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9831,1,False
+Jharkhand | Lohardaga,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9828,1,False
+West Bengal | Jalpaiguri,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9822,1,False
+West Bengal | Hooghly,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.982,1,False
+Bihar | Arwal,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9819,1,False
+Tamil Nadu | Virudhunagar,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.9819,1,False
+Chandigarh | Chandigarh,Chandigarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9813,1,False
+Andhra Pradesh | Nandyal,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9811,1,False
+Chhattisgarh | Kondagaon,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9811,1,False
+Maharashtra | Nandurbar,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9811,1,False
+Madhya Pradesh | Harda,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9808,1,False
+Rajasthan | Banswara,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9806,1,False
+Telangana | Siddipet,Telangana,total_enroll,29,11,18,2,0,0,0,0.0,0.9806,1,False
+West Bengal | Darjeeling,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9803,1,False
+Maharashtra | Nashik,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9797,1,False
+Delhi | Central Delhi,Delhi,total_enroll,29,11,18,2,0,0,0,0.0,0.9787,1,False
+Jharkhand | Godda,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9784,1,False
+Andhra Pradesh | Sri Potti Sriramulu Nellore,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9782,1,False
+Chhattisgarh | Surajpur,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9777,1,False
+Karnataka | Raichur,Karnataka,total_enroll,29,11,18,2,0,0,0,0.0,0.9777,1,False
+Uttar Pradesh | Baghpat,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9774,1,False
+Uttar Pradesh | Hapur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9774,1,False
+Chhattisgarh | Janjgir-Champa,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9761,1,False
+Odisha | Nuapada,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.9761,1,False
+Chhattisgarh | Kabirdham,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9754,1,False
+Uttar Pradesh | Hathras,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9752,1,False
+Assam | Morigaon,Assam,total_enroll,29,11,18,2,0,0,0,0.0,0.9747,2,False
+Odisha | Angul,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.9744,1,False
+Uttarakhand | Pauri Garhwal,Uttarakhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9741,1,False
+Bihar | Vaishali,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9734,1,False
+Uttar Pradesh | Sambhal,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9734,1,False
+Bihar | Munger,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9733,1,False
+Odisha | Balangir,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.973,1,False
+Odisha | Jajpur,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.9726,1,False
+Telangana | Sangareddy,Telangana,total_enroll,29,11,18,2,0,0,0,0.0,0.9721,1,False
+West Bengal | Malda,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9717,1,False
+Rajasthan | Sikar,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.971,1,False
+Andhra Pradesh | West Godavari,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9705,1,False
+Uttar Pradesh | Jaunpur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9703,1,False
+Maharashtra | Ratnagiri,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9701,1,False
+Uttar Pradesh | Kheri,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9693,1,False
+Uttar Pradesh | Lucknow,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.969,1,False
+Tamil Nadu | Dharmapuri,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.968,1,False
+Bihar | Saharsa,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9674,1,False
+Maharashtra | Chandrapur,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9673,1,False
+Uttar Pradesh | Barabanki,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9666,1,False
+Assam | Chirang,Assam,total_enroll,29,11,18,2,0,0,0,0.0,0.9657,1,False
+Uttar Pradesh | Meerut,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9648,1,False
+Mizoram | Lawngtlai,Mizoram,total_enroll,29,11,18,2,0,0,0,0.0,0.9645,1,False
+Rajasthan | Jhunjhunu,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.964,1,False
+Uttar Pradesh | Mahoba,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9636,1,False
+Rajasthan | Pali,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9634,1,False
+Uttar Pradesh | Etawah,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9632,1,False
+Jammu And Kashmir | Ramban,Jammu And Kashmir,total_enroll,29,11,18,2,0,0,0,0.0,0.9627,1,False
+Chhattisgarh | Baloda Bazar,Chhattisgarh,total_enroll,29,11,18,2,0,0,0,0.0,0.9623,1,False
+Maharashtra | Mumbai,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.9617,1,False
+West Bengal | Kolkata,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9617,1,False
+Himachal Pradesh | Una,Himachal Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9611,1,False
+Uttar Pradesh | Saharanpur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9611,1,False
+Telangana | Medak,Telangana,total_enroll,29,11,18,2,0,0,0,0.0,0.96,1,False
+West Bengal | Purulia,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.96,1,False
+Uttar Pradesh | Sant Kabir Nagar,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9594,1,False
+Gujarat | Gandhinagar,Gujarat,total_enroll,29,11,18,2,0,0,0,0.0,0.9589,2,False
+Uttar Pradesh | Bulandshahr,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9578,1,False
+Bihar | Sheikhpura,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9574,1,False
+Delhi | North East Delhi,Delhi,total_enroll,29,11,18,2,0,0,0,0.0,0.9574,1,False
+Jharkhand | Giridih,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9569,1,False
+Himachal Pradesh | Kullu,Himachal Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9567,1,False
+Haryana | Kaithal,Haryana,total_enroll,29,11,18,2,0,0,0,0.0,0.9558,1,False
+Uttar Pradesh | Maharajganj,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9554,1,False
+West Bengal | Howrah,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9553,1,False
+Uttar Pradesh | Jalaun,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9546,1,False
+Jharkhand | Khunti,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9544,1,False
+Tamil Nadu | Dindigul,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.9544,1,False
+Punjab | Patiala,Punjab,total_enroll,29,11,18,2,0,0,0,0.0,0.9543,1,False
+Uttar Pradesh | Mirzapur,Uttar Pradesh,total_enroll,29,10,19,2,0,0,0,0.0,0.9543,1,False
+Maharashtra | Bhandara,Maharashtra,total_enroll,29,11,18,2,0,0,0,0.0,0.954,1,False
+Andhra Pradesh | Visakhapatnam,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9538,1,False
+Uttar Pradesh | Fatehpur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9537,1,False
+Jharkhand | Seraikela-Kharsawan,Jharkhand,total_enroll,29,10,19,2,0,0,0,0.0,0.9524,1,False
+Bihar | Nalanda,Bihar,total_enroll,29,11,18,2,0,0,0,0.0,0.9521,1,False
+Uttar Pradesh | Farrukhabad,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.952,1,False
+Odisha | Baleshwar,Odisha,total_enroll,29,11,18,2,0,0,0,0.0,0.9517,1,False
+Karnataka | Bengaluru,Karnataka,total_enroll,29,11,18,2,0,0,0,0.0,0.9514,1,False
+Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9514,1,False
+Uttar Pradesh | Varanasi,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9514,1,False
+Uttar Pradesh | Aligarh,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9511,1,False
+Andhra Pradesh | Srikakulam,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9507,1,False
+Kerala | Palakkad,Kerala,total_enroll,29,11,18,2,0,0,0,0.0,0.9506,1,False
+Gujarat | Narmada,Gujarat,total_enroll,29,11,18,2,0,0,0,0.0,0.95,1,False
+Tripura | Unakoti,Tripura,total_enroll,29,11,18,2,0,0,0,0.0,0.95,1,False
+Uttar Pradesh | Gorakhpur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.95,1,False
+Uttar Pradesh | Ghaziabad,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9497,1,False
+Uttar Pradesh | Prayagraj,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9494,1,False
+Madhya Pradesh | Khandwa,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9477,1,False
+Madhya Pradesh | Narsinghpur,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9475,1,False
+Uttar Pradesh | Gonda,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9466,1,False
+Uttar Pradesh | Ayodhya,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9463,1,False
+Kerala | Kozhikode,Kerala,total_enroll,29,11,18,2,0,0,0,0.0,0.9454,1,False
+Uttarakhand | Haridwar,Uttarakhand,total_enroll,29,11,18,2,0,0,0,0.0,0.945,1,False
+Rajasthan | Bundi,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9444,1,False
+Uttar Pradesh | Hamirpur,Uttar Pradesh,total_enroll,29,10,19,2,0,0,0,0.0,0.9442,1,False
+West Bengal | South 24 Parganas,West Bengal,total_enroll,29,11,18,2,0,0,0,0.0,0.9441,1,False
+Delhi | South Delhi,Delhi,total_enroll,29,11,18,2,0,0,0,0.0,0.9426,1,False
+Jharkhand | Garhwa,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9425,1,False
+Maharashtra | Ratnagiri,Maharashtra,total_bio,29,25,4,2,0,0,0,0.0,0.9425,1,False
+Madhya Pradesh | Vidisha,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9422,1,False
+Tamil Nadu | Thoothukkudi,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.9421,1,False
+Uttar Pradesh | Amethi,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9417,1,False
+Uttar Pradesh | Rampur,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9415,1,False
+Rajasthan | Jalore,Rajasthan,total_enroll,29,10,19,2,0,0,0,0.0,0.9413,1,False
+Madhya Pradesh | Morena,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9411,1,False
+Andhra Pradesh | East Godavari,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.941,1,False
+Chhattisgarh | Khairagarh Chhuikhadan Gandai,Chhattisgarh,total_enroll,29,9,20,2,0,0,0,0.0,0.94,1,False
+Rajasthan | Bhilwara,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.94,1,False
+Andhra Pradesh | Krishna,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9394,1,False
+Uttar Pradesh | Kannauj,Uttar Pradesh,total_enroll,29,10,19,2,0,0,0,0.0,0.9393,1,False
+Haryana | Panipat,Haryana,total_enroll,29,11,18,2,0,0,0,0.0,0.9383,1,False
+Tamil Nadu | Tirunelveli,Tamil Nadu,total_enroll,29,11,18,2,0,0,0,0.0,0.9383,1,False
+Tamil Nadu | Ramanathapuram,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.938,1,False
+Tamil Nadu | Tiruchirappalli,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.9362,1,False
+Rajasthan | Bikaner,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9361,1,False
+Madhya Pradesh | Betul,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9356,1,False
+Uttar Pradesh | Mainpuri,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9356,1,False
+Madhya Pradesh | Rewa,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9353,1,False
+Madhya Pradesh | Ratlam,Madhya Pradesh,total_enroll,29,10,19,2,0,0,0,0.0,0.935,1,False
+Uttar Pradesh | Budaun,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9345,1,False
+Andaman And Nicobar Islands | North And Middle Andaman,Andaman And Nicobar Islands,total_enroll,29,10,19,2,0,0,0,0.0,0.9333,1,False
+Andhra Pradesh | Adilabad,Andhra Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9333,1,False
+Uttar Pradesh | Agra,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9328,1,False
+Madhya Pradesh | Chhatarpur,Madhya Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9325,1,False
+Rajasthan | Udaipur,Rajasthan,total_enroll,29,11,18,2,0,0,0,0.0,0.9325,1,False
+Uttar Pradesh | Ballia,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9319,1,False
+Uttar Pradesh | Mathura,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9317,1,False
+Uttar Pradesh | Shravasti,Uttar Pradesh,total_enroll,29,11,18,2,0,0,0,0.0,0.9314,1,False
+Jharkhand | Hazaribagh,Jharkhand,total_enroll,29,11,18,2,0,0,0,0.0,0.9303,1,False
+Tamil Nadu | Cuddalore,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.9235,1,False
+Tamil Nadu | Sivaganga,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.9211,1,False
+Jammu And Kashmir | Doda,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.9183,1,False
+Jharkhand | East Singhbhum,Jharkhand,total_bio,29,25,4,2,0,0,0,0.0,0.9145,1,False
+Maharashtra | Solapur,Maharashtra,total_bio,29,25,4,2,0,0,0,0.0,0.9126,1,False
+Odisha | Kalahandi,Odisha,total_bio,29,25,4,2,0,0,0,0.0,0.911,1,False
+West Bengal | Nadia,West Bengal,total_demo,29,28,1,2,0,0,0,0.0,0.91,1,False
+Gujarat | Kachchh,Gujarat,total_bio,29,25,4,2,0,0,0,0.0,0.9094,1,False
+Uttar Pradesh | Jaunpur,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.9093,2,False
+Delhi | South West Delhi,Delhi,total_demo,29,28,1,2,0,0,0,0.0,0.9054,1,False
+West Bengal | Bankura,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8997,1,False
+Haryana | Kaithal,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8994,1,False
+Rajasthan | Baran,Rajasthan,total_bio,29,24,5,2,0,0,0,0.0,0.8972,1,False
+Tamil Nadu | Chennai,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.8956,1,False
+Tamil Nadu | Nagapattinam,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.8956,1,False
+Haryana | Jind,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8943,1,False
+Maharashtra | Mumbai Suburban,Maharashtra,total_demo,29,28,1,2,0,0,0,0.0,0.8926,1,False
+Delhi | West Delhi,Delhi,total_bio,29,24,5,2,0,0,0,0.0,0.8924,1,False
+Uttar Pradesh | Pratapgarh,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8898,1,False
+Madhya Pradesh | Guna,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8888,1,False
+Gujarat | Rajkot,Gujarat,total_bio,29,25,4,2,0,0,0,0.0,0.8879,1,False
+Jammu And Kashmir | Poonch,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.8879,2,False
+Uttarakhand | Pauri Garhwal,Uttarakhand,total_bio,29,24,5,2,0,0,0,0.0,0.8859,1,False
+Madhya Pradesh | Panna,Madhya Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8839,1,False
+Haryana | Kurukshetra,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8833,1,False
+Jammu And Kashmir | Pulwama,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.8829,1,False
+Tamil Nadu | Thanjavur,Tamil Nadu,total_bio,29,25,4,2,0,0,0,0.0,0.8818,1,False
+Jammu And Kashmir | Bandipora,Jammu And Kashmir,total_demo,29,26,3,2,0,0,0,0.0,0.881,1,True
+Uttar Pradesh | Mainpuri,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8805,1,False
+Odisha | Koraput,Odisha,total_bio,29,25,4,2,0,0,0,0.0,0.8803,1,False
+Maharashtra | Nashik,Maharashtra,total_bio,29,24,5,2,0,0,0,0.0,0.8789,1,False
+West Bengal | Nadia,West Bengal,total_bio,29,25,4,2,0,0,0,0.0,0.8788,1,False
+Madhya Pradesh | Sheopur,Madhya Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8786,1,False
+Mizoram | Saiha,Mizoram,total_bio,27,20,7,2,0,0,0,0.0,0.878,1,True
+Karnataka | Udupi,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.8773,1,False
+Madhya Pradesh | Narsinghpur,Madhya Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.877,2,False
+Uttar Pradesh | Hamirpur,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8757,1,False
+Arunachal Pradesh | East Kameng,Arunachal Pradesh,total_demo,28,24,4,2,0,0,0,0.0,0.8749,2,True
+Uttar Pradesh | Bahraich,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8736,1,False
+Odisha | Dhenkanal,Odisha,total_bio,29,24,5,2,0,0,0,0.0,0.8731,2,False
+Telangana | Hyderabad,Telangana,total_bio,29,25,4,2,0,0,0,0.0,0.8727,1,False
+Uttar Pradesh | Muzaffarnagar,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.872,1,False
+Arunachal Pradesh | Siang,Arunachal Pradesh,total_demo,27,24,3,2,0,0,0,0.0,0.8714,1,True
+Rajasthan | Jodhpur,Rajasthan,total_bio,29,25,4,2,0,0,0,0.0,0.8714,1,False
+Uttar Pradesh | Amroha,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8705,1,False
+Uttar Pradesh | Fatehpur,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8705,1,False
+West Bengal | South 24 Parganas,West Bengal,total_demo,29,28,1,2,0,0,0,0.0,0.8699,1,False
+Uttar Pradesh | Prayagraj,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8689,1,False
+Madhya Pradesh | Sagar,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8686,1,False
+Haryana | Sonipat,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8684,1,False
+Assam | Nagaon,Assam,total_bio,29,25,4,2,0,0,0,0.0,0.8672,1,False
+Haryana | Sirsa,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8669,1,False
+Andhra Pradesh | East Godavari,Andhra Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.866,1,False
+Madhya Pradesh | Barwani,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8653,1,False
+Uttar Pradesh | Sitapur,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8651,1,False
+Assam | Karbi Anglong,Assam,total_bio,29,25,4,2,0,0,0,0.0,0.8643,1,False
+Jammu And Kashmir | Jammu,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.8639,1,False
+Andhra Pradesh | Guntur,Andhra Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8636,1,False
+Madhya Pradesh | Mauganj,Madhya Pradesh,total_demo,29,27,2,2,0,0,0,0.0,0.8635,5,True
+West Bengal | North 24 Parganas,West Bengal,total_demo,29,28,1,2,0,0,0,0.0,0.8622,1,False
+Tamil Nadu | Dharmapuri,Tamil Nadu,total_demo,29,28,1,2,0,0,0,0.0,0.8616,1,False
+Uttar Pradesh | Saharanpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8614,1,False
+Telangana | Nirmal,Telangana,total_bio,29,24,5,2,0,0,0,0.0,0.8611,1,True
+Karnataka | Bengaluru,Karnataka,total_bio,29,25,4,2,0,0,0,0.0,0.8605,1,False
+Madhya Pradesh | Rewa,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.86,1,False
+Delhi | Central Delhi,Delhi,total_bio,29,24,5,2,0,0,0,0.0,0.8591,1,False
+West Bengal | Cooch Behar,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8589,2,False
+West Bengal | Purba Medinipur,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8589,1,False
+Bihar | West Champaran,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8581,1,False
+Telangana | Khammam,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.8581,1,False
+Himachal Pradesh | Kullu,Himachal Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8578,1,False
+Uttar Pradesh | Bahraich,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8576,1,False
+Uttar Pradesh | Aligarh,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8561,1,False
+Uttar Pradesh | Kushinagar,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8551,1,False
+Chhattisgarh | Gariyaband,Chhattisgarh,total_bio,29,25,4,2,0,0,0,0.0,0.8549,1,False
+Uttar Pradesh | Saharanpur,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.854,1,False
+West Bengal | Dakshin Dinajpur,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.854,1,False
+Jharkhand | Latehar,Jharkhand,total_demo,29,28,1,2,0,0,0,0.0,0.8536,2,False
+Rajasthan | Barmer,Rajasthan,total_bio,29,25,4,2,0,0,0,0.0,0.8535,1,False
+Uttarakhand | Dehradun,Uttarakhand,total_bio,29,25,4,2,0,0,0,0.0,0.8529,1,False
+Assam | Dhemaji,Assam,total_demo,29,28,1,2,0,0,0,0.0,0.851,1,False
+West Bengal | Kolkata,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8503,1,False
+Rajasthan | Jaipur,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.8502,1,False
+Madhya Pradesh | Mandsaur,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8496,1,False
+Karnataka | Ramanagara,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.8485,2,False
+Rajasthan | Jhalawar,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.8484,1,False
+West Bengal | Cooch Behar,West Bengal,total_demo,29,28,1,2,0,0,0,0.0,0.8484,1,False
+Jharkhand | Khunti,Jharkhand,total_bio,29,24,5,2,0,0,0,0.0,0.8468,1,False
+Uttar Pradesh | Balrampur,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8468,1,False
+Haryana | Bhiwani,Haryana,total_demo,29,28,1,2,0,0,0,0.0,0.8463,1,False
+Uttar Pradesh | Kheri,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.846,1,False
+Karnataka | Gadag,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.8459,1,False
+Madhya Pradesh | Sheopur,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8443,1,False
+West Bengal | Murshidabad,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8439,1,False
+Jharkhand | Sahibganj,Jharkhand,total_bio,29,24,5,2,0,0,0,0.0,0.8438,1,False
+Odisha | Nayagarh,Odisha,total_bio,29,24,5,2,0,0,0,0.0,0.8432,2,False
+Tripura | Gomati,Tripura,total_demo,29,28,1,2,0,0,0,0.0,0.8428,1,True
+Uttar Pradesh | Unnao,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8426,1,False
+Jammu And Kashmir | Kishtwar,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.8425,1,True
+Uttar Pradesh | Ghazipur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.842,1,False
+Uttar Pradesh | Mirzapur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8418,1,False
+Telangana | Nizamabad,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.8414,1,False
+Telangana | Khammam,Telangana,total_bio,29,24,5,2,0,0,0,0.0,0.8412,1,False
+Uttar Pradesh | Banda,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8412,1,False
+Uttar Pradesh | Lucknow,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8401,1,False
+Telangana | Nalgonda,Telangana,total_bio,29,25,4,2,0,0,0,0.0,0.839,1,False
+Jharkhand | East Singhbhum,Jharkhand,total_demo,29,28,1,2,0,0,0,0.0,0.8389,2,False
+Uttar Pradesh | Chandauli,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8388,1,False
+Haryana | Ambala,Haryana,total_bio,29,24,5,2,0,0,0,0.0,0.8385,1,False
+Madhya Pradesh | Agar Malwa,Madhya Pradesh,total_demo,29,27,2,2,0,0,0,0.0,0.8382,1,True
+Bihar | Bhagalpur,Bihar,total_bio,29,25,4,2,0,0,0,0.0,0.8379,1,False
+Kerala | Ernakulam,Kerala,total_demo,29,28,1,2,0,0,0,0.0,0.8373,1,False
+Telangana | Nalgonda,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.8365,1,False
+Jammu And Kashmir | Shopian,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.8364,1,True
+Telangana | Mulugu,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.8357,1,True
+Madhya Pradesh | Vidisha,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8356,1,False
+Manipur | Chandel,Manipur,total_bio,29,24,5,2,0,0,0,0.0,0.8354,1,True
+Himachal Pradesh | Bilaspur,Himachal Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8352,1,True
+Uttarakhand | Uttarkashi,Uttarakhand,total_demo,29,28,1,2,0,0,0,0.0,0.8352,1,True
+Uttar Pradesh | Budaun,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8345,1,False
+Gujarat | Jamnagar,Gujarat,total_bio,29,24,5,2,0,0,0,0.0,0.8344,1,False
+Assam | Chirang,Assam,total_demo,29,28,1,2,0,0,0,0.0,0.8341,2,True
+Tamil Nadu | Ramanathapuram,Tamil Nadu,total_demo,29,28,1,2,0,0,0,0.0,0.834,1,False
+Gujarat | Gir Somnath,Gujarat,total_demo,29,28,1,2,0,0,0,0.0,0.8338,1,True
+Rajasthan | Pratapgarh,Rajasthan,total_bio,29,25,4,2,0,0,0,0.0,0.8337,1,False
+Uttar Pradesh | Sitapur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8331,1,False
+Rajasthan | Kota,Rajasthan,total_bio,29,24,5,2,0,0,0,0.0,0.8327,1,False
+Jharkhand | Deoghar,Jharkhand,total_bio,29,24,5,2,0,0,0,0.0,0.8323,1,False
+Rajasthan | Jodhpur,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.8322,1,False
+Bihar | Saran,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.8316,1,False
+Bihar | Saran,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8303,1,False
+Madhya Pradesh | Burhanpur,Madhya Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8301,1,False
+Uttarakhand | Dehradun,Uttarakhand,total_demo,29,28,1,2,0,0,0,0.0,0.83,1,False
+Tamil Nadu | Thiruvarur,Tamil Nadu,total_demo,29,28,1,2,0,0,0,0.0,0.8295,1,False
+Telangana | Sangareddy,Telangana,total_bio,29,25,4,2,0,0,0,0.0,0.8295,1,False
+Uttar Pradesh | Jaunpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8292,1,False
+Uttar Pradesh | Raebareli,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.829,1,False
+Telangana | Rangareddy,Telangana,total_bio,29,25,4,2,0,0,0,0.0,0.8286,1,False
+Andaman And Nicobar Islands | Andamans,Andaman And Nicobar Islands,total_demo,28,25,3,2,0,0,0,0.0,0.8285,1,True
+Uttar Pradesh | Kasganj,Uttar Pradesh,total_bio,29,25,4,2,0,0,0,0.0,0.8277,1,False
+West Bengal | Hooghly,West Bengal,total_bio,29,24,5,2,0,0,0,0.0,0.8277,1,False
+West Bengal | Purulia,West Bengal,total_bio,29,25,4,2,0,0,0,0.0,0.8265,1,False
+Uttar Pradesh | Sonbhadra,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8259,1,False
+Jharkhand | Palamu,Jharkhand,total_bio,29,24,5,2,0,0,0,0.0,0.8253,1,False
+Bihar | Nawada,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8251,1,False
+Odisha | Kalahandi,Odisha,total_demo,29,28,1,2,0,0,0,0.0,0.8251,1,False
+Madhya Pradesh | Morena,Madhya Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8247,1,False
+Punjab | SAS Nagar (Mohali),Punjab,total_demo,29,28,1,2,0,0,0,0.0,0.8247,2,False
+Uttar Pradesh | Meerut,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8246,1,False
+Madhya Pradesh | Betul,Madhya Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8242,1,False
+Bihar | Samastipur,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.824,1,False
+Uttar Pradesh | Ballia,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8235,1,False
+Punjab | Sri Muktsar Sahib,Punjab,total_demo,29,28,1,2,0,0,0,0.0,0.8233,1,False
+Nagaland | Noklak,Nagaland,total_demo,25,19,6,2,0,0,0,0.0,0.8232,2,True
+Punjab | Patiala,Punjab,total_demo,29,28,1,2,0,0,0,0.0,0.8231,1,False
+Rajasthan | Barmer,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.823,1,False
+Arunachal Pradesh | Upper Subansiri,Arunachal Pradesh,total_bio,28,21,7,2,0,0,0,0.0,0.8218,2,True
+Madhya Pradesh | Khargone,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8216,1,False
+Madhya Pradesh | Chhatarpur,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8203,1,False
+Bihar | East Champaran,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8201,1,False
+Uttar Pradesh | Ghaziabad,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8201,1,False
+Uttar Pradesh | Lalitpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8201,1,False
+Uttar Pradesh | Varanasi,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8188,1,False
+Bihar | Purnia,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.8187,1,False
+Tamil Nadu | Theni,Tamil Nadu,total_demo,29,28,1,2,0,0,0,0.0,0.8186,1,False
+Madhya Pradesh | Panna,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8183,1,False
+Uttar Pradesh | Rampur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.818,1,False
+Uttar Pradesh | Moradabad,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8178,1,False
+Himachal Pradesh | Lahaul and Spiti,Himachal Pradesh,total_demo,29,27,2,2,0,0,0,0.0,0.8173,2,True
+Punjab | Barnala,Punjab,total_bio,29,24,5,2,0,0,0,0.0,0.8157,1,False
+Gujarat | Dahod,Gujarat,total_bio,29,25,4,2,0,0,0,0.0,0.815,1,False
+Uttar Pradesh | Farrukhabad,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8133,1,False
+Rajasthan | Churu,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.8127,1,False
+Bihar | Kaimur (Bhabua),Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.8126,1,False
+Bihar | Gaya,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8124,1,False
+Uttar Pradesh | Deoria,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8119,1,False
+Bihar | Vaishali,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8111,1,False
+Bihar | Gopalganj,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.811,1,False
+Jammu And Kashmir | Reasi,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.81,1,True
+Odisha | Sundargarh,Odisha,total_demo,29,28,1,2,0,0,0,0.0,0.8098,1,False
+Telangana | Jayashankar Bhupalpally,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.8093,1,True
+Uttar Pradesh | Sultanpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.809,1,False
+Chhattisgarh | Sukma,Chhattisgarh,total_demo,29,26,3,2,0,0,0,0.0,0.8089,1,False
+Bihar | Muzaffarpur,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.8087,1,False
+Uttarakhand | Bageshwar,Uttarakhand,total_bio,29,24,5,2,0,0,0,0.0,0.8083,1,False
+Himachal Pradesh | Shimla,Himachal Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8075,1,False
+Uttar Pradesh | Firozabad,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8071,1,False
+Uttar Pradesh | Gorakhpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.807,1,False
+Andhra Pradesh | Vizianagaram,Andhra Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.8066,1,False
+Jharkhand | Godda,Jharkhand,total_bio,29,24,5,2,0,0,0,0.0,0.8058,1,False
+Uttarakhand | Rudraprayag,Uttarakhand,total_bio,29,24,5,2,0,0,0,0.0,0.8055,1,False
+Uttar Pradesh | Ballia,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8053,1,False
+Andhra Pradesh | Dr. B. R. Ambedkar Konaseema,Andhra Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8037,2,True
+Uttar Pradesh | Fatehpur,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.8036,1,False
+Karnataka | Kalaburagi,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.8034,1,False
+Chhattisgarh | Koriya,Chhattisgarh,total_demo,29,28,1,2,0,0,0,0.0,0.8024,1,False
+Kerala | Ernakulam,Kerala,total_bio,29,25,4,2,0,0,0,0.0,0.7997,1,False
+Uttar Pradesh | Mathura,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.7996,1,False
+Bihar | Katihar,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.7985,1,False
+Bihar | Begusarai,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.7964,1,False
+Karnataka | Belagavi,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.7958,1,False
+Bihar | Muzaffarpur,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.7957,1,False
+Madhya Pradesh | Gwalior,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.7945,1,False
+Telangana | Mancherial,Telangana,total_demo,29,28,1,2,0,0,0,0.0,0.7943,1,False
+Mizoram | Kolasib,Mizoram,total_demo,27,22,5,2,0,0,0,0.0,0.793,1,True
+Uttar Pradesh | Ambedkar Nagar,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.7927,1,False
+Bihar | Patna,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.7913,1,False
+Haryana | Panchkula,Haryana,total_demo,29,28,1,2,0,0,0,0.0,0.7912,1,False
+Arunachal Pradesh | Namsai,Arunachal Pradesh,total_demo,29,25,4,2,0,0,0,0.0,0.7895,1,True
+Uttar Pradesh | Kannauj,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.7886,1,False
+Madhya Pradesh | Shivpuri,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.7885,1,False
+Bihar | Supaul,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.788,1,False
+Uttar Pradesh | Jhansi,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.7879,1,False
+Madhya Pradesh | Balaghat,Madhya Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.7875,1,False
+Uttarakhand | Champawat,Uttarakhand,total_demo,29,28,1,2,0,0,0,0.0,0.7866,1,True
+Assam | Tinsukia,Assam,total_demo,29,28,1,2,0,0,0,0.0,0.7851,1,False
+Bihar | Madhubani,Bihar,total_bio,29,24,5,2,0,0,0,0.0,0.7848,1,False
+Rajasthan | Dungarpur,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.7844,1,False
+Rajasthan | Alwar,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.7838,1,False
+Punjab | Jalandhar,Punjab,total_demo,29,28,1,2,0,0,0,0.0,0.7822,1,False
+Bihar | Kaimur (Bhabua),Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.7821,1,False
+Rajasthan | Udaipur,Rajasthan,total_demo,29,28,1,2,0,0,0,0.0,0.7811,1,False
+Tamil Nadu | Mayiladuthurai,Tamil Nadu,total_demo,29,27,2,2,0,0,0,0.0,0.7806,1,True
+Arunachal Pradesh | Namsai,Arunachal Pradesh,total_bio,29,23,6,2,0,0,0,0.0,0.7798,1,True
+Meghalaya | East Jaintia Hills,Meghalaya,total_demo,29,24,5,2,0,0,0,0.0,0.7796,2,True
+Odisha | Bargarh,Odisha,total_demo,29,28,1,2,0,0,0,0.0,0.7774,1,False
+Telangana | Nagarkurnool,Telangana,total_bio,29,24,5,2,0,0,0,0.0,0.7774,1,True
+Tamil Nadu | Ariyalur,Tamil Nadu,total_bio,29,24,5,2,0,0,0,0.0,0.7757,1,False
+Gujarat | Gandhinagar,Gujarat,total_bio,29,24,5,2,0,0,0,0.0,0.7749,1,False
+Meghalaya | Ri Bhoi,Meghalaya,total_demo,29,28,1,2,0,0,0,0.0,0.7733,1,True
+Telangana | Vikarabad,Telangana,total_bio,29,24,5,2,0,0,0,0.0,0.7731,1,True
+Gujarat | Amreli,Gujarat,total_bio,29,24,5,2,0,0,0,0.0,0.7729,1,False
+Jharkhand | Hazaribagh,Jharkhand,total_demo,29,28,1,2,0,0,0,0.0,0.7729,1,False
+Chhattisgarh | Raipur,Chhattisgarh,total_demo,29,28,1,2,0,0,0,0.0,0.7716,1,False
+Uttar Pradesh | Basti,Uttar Pradesh,total_bio,29,24,5,2,0,0,0,0.0,0.7712,1,False
+Bihar | Bhagalpur,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.7669,1,False
+Jammu And Kashmir | Kargil,Jammu And Kashmir,total_bio,29,24,5,2,0,0,0,0.0,0.7602,1,True
+Punjab | Ludhiana,Punjab,total_demo,29,28,1,2,0,0,0,0.0,0.7566,1,False
+Bihar | Aurangabad,Bihar,total_demo,29,28,1,2,0,0,0,0.0,0.7518,1,False
+Karnataka | Bengaluru Rural,Karnataka,total_bio,29,24,5,2,0,0,0,0.0,0.7481,1,False
+Kerala | Thiruvananthapuram,Kerala,total_bio,29,24,5,2,0,0,0,0.0,0.7423,1,False
+Karnataka | Davanagere,Karnataka,total_demo,29,28,1,2,0,0,0,0.0,0.7415,1,False
+Nagaland | Wokha,Nagaland,total_bio,29,24,5,2,0,0,0,0.0,0.7375,1,True
+Uttar Pradesh | Aligarh,Uttar Pradesh,total_demo,29,28,1,2,0,0,0,0.0,0.7149,1,False
+Arunachal Pradesh | East Kameng,Arunachal Pradesh,total_bio,28,21,7,2,0,0,0,0.0,0.7086,2,True
+Kerala | Kollam,Kerala,total_bio,29,24,5,2,0,0,0,0.0,0.7055,1,False
+Kerala | Kottayam,Kerala,total_bio,29,24,5,2,0,0,0,0.0,0.6978,1,False
+Meghalaya | Ri Bhoi,Meghalaya,total_bio,29,24,5,2,0,0,0,0.0,0.6945,1,True
+Karnataka | Mysuru,Karnataka,total_bio,29,24,5,2,0,0,0,0.0,0.6745,1,False
+Madhya Pradesh | Pandhurna,Madhya Pradesh,total_bio,29,19,10,2,0,0,0,0.0,0.6714,1,True
+Maharashtra | Sangli,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9992,1,False
+West Bengal | Alipurduar,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9984,1,False
+West Bengal | Kalimpong,West Bengal,total_enroll,29,7,22,1,0,0,0,0.0,0.9983,1,False
+Assam | Tinsukia,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9979,1,False
+Karnataka | Mysuru,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9976,1,False
+Odisha | Nabarangpur,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9971,1,False
+Telangana | Nizamabad,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.997,1,False
+Maharashtra | Dharashiv,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9951,1,False
+Meghalaya | North Garo Hills,Meghalaya,total_enroll,28,8,20,1,0,0,0,0.0,0.9948,1,False
+Karnataka | Udupi,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9945,1,False
+Punjab | Pathankot,Punjab,total_enroll,29,9,20,1,0,0,0,0.0,0.9943,1,False
+Rajasthan | Pratapgarh,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9936,1,False
+Karnataka | Koppal,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9931,1,False
+Gujarat | Rajkot,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9894,1,False
+Jammu And Kashmir | Baramulla,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9889,1,False
+Karnataka | Bagalkot,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9887,1,False
+Karnataka | Shivamogga,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9883,1,False
+Bihar | Rohtas,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9876,1,False
+Bihar | Darbhanga,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.987,1,False
+Odisha | Cuttack,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9858,1,False
+Tamil Nadu | Cuddalore,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9858,1,False
+Jammu And Kashmir | Kathua,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9854,1,False
+Jammu And Kashmir | Poonch,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9844,1,False
+Bihar | East Champaran,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9826,1,False
+Maharashtra | Nanded,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9821,1,False
+Tamil Nadu | Vellore,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9817,1,False
+Maharashtra | Jalgaon,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9816,1,False
+Bihar | Khagaria,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9815,1,False
+Maharashtra | Gondiya,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9811,1,False
+Karnataka | Vijayapura,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9808,1,False
+Maharashtra | Yavatmal,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9807,1,False
+West Bengal | Paschim Medinipur,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9806,1,False
+West Bengal | Nadia,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9803,1,False
+Punjab | Mansa,Punjab,total_enroll,29,10,19,1,0,0,0,0.0,0.98,1,False
+Madhya Pradesh | Singrauli,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9781,1,False
+Assam | Darrang,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9778,1,False
+Karnataka | Dakshina Kannada,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9769,1,False
+Telangana | Warangal,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.9761,1,False
+Jharkhand | East Singhbhum,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9757,1,False
+Jammu And Kashmir | Shopian,Jammu And Kashmir,total_enroll,29,10,19,1,0,0,0,0.0,0.9747,1,False
+Karnataka | Vijayanagara,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9743,1,False
+West Bengal | Paschim Bardhaman,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9739,1,False
+Chhattisgarh | Sarangarh-Bilaigarh,Chhattisgarh,total_enroll,29,8,21,1,0,0,0,0.0,0.9734,1,False
+Sikkim | East Sikkim,Sikkim,total_enroll,29,9,20,1,0,0,0,0.0,0.9734,1,False
+Odisha | Nayagarh,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.973,1,False
+Assam | Charaideo,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9721,1,False
+Assam | Dhubri,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9721,1,False
+Bihar | Sitamarhi,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.972,1,False
+Chhattisgarh | Mungeli,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9714,1,False
+Tamil Nadu | Madurai,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9714,1,False
+Bihar | West Champaran,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9713,1,False
+Bihar | Katihar,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.971,1,False
+Ladakh | Kargil,Ladakh,total_enroll,29,11,18,1,0,0,0,0.0,0.9708,1,False
+Punjab | Ludhiana,Punjab,total_enroll,29,11,18,1,0,0,0,0.0,0.9708,1,False
+Telangana | Bhadradri Kothagudem,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.9708,1,False
+West Bengal | North 24 Parganas,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9706,1,False
+Uttar Pradesh | Shamli,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9704,1,False
+Karnataka | Ballari,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9703,1,False
+Gujarat | Devbhumi Dwarka,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9701,1,False
+Maharashtra | Beed,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9691,1,False
+Odisha | Malkangiri,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9683,1,False
+Odisha | Rayagada,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.968,1,False
+Assam | Karimganj,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9677,1,False
+Karnataka | Chamarajanagar,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9673,1,False
+Karnataka | Uttara Kannada,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9668,1,False
+Tamil Nadu | Mayiladuthurai,Tamil Nadu,total_enroll,29,9,20,1,0,0,0,0.0,0.9668,1,False
+Telangana | Komaram Bheem,Telangana,total_enroll,29,9,20,1,0,0,0,0.0,0.9668,1,False
+Bihar | Gaya,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9661,1,False
+Odisha | Kandhamal,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9661,1,False
+Bihar | Madhubani,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9658,1,False
+Bihar | Sheohar,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9657,1,False
+Chhattisgarh | Bijapur,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9653,1,False
+Haryana | Palwal,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.9651,1,False
+Andaman And Nicobar Islands | South Andaman,Andaman And Nicobar Islands,total_enroll,29,10,19,1,0,0,0,0.0,0.9645,1,False
+Andhra Pradesh | N. T. R,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9645,1,False
+Jharkhand | West Singhbhum,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9645,1,False
+Assam | Kokrajhar,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9638,1,False
+Karnataka | Belagavi,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9638,1,False
+Bihar | Siwan,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9634,1,False
+Jammu And Kashmir | Budgam,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9632,1,False
+Maharashtra | Solapur,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9625,1,False
+Andhra Pradesh | Warangal,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9623,1,False
+West Bengal | Purba Medinipur,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9615,1,False
+Odisha | Bhadrak,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9614,1,False
+Jammu And Kashmir | Kishtwar,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9611,1,False
+Jammu And Kashmir | Kulgam,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9611,1,False
+Maharashtra | Mumbai City,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9611,1,False
+Chhattisgarh | Gariyaband,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9608,1,False
+Odisha | Jagatsinghapur,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9608,1,False
+Assam | Dhemaji,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9606,1,False
+Andhra Pradesh | Eluru,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.96,1,False
+Andhra Pradesh | Kakinada,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.96,1,False
+Maharashtra | Nagpur,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.96,1,False
+Manipur | Chandel,Manipur,total_enroll,29,10,19,1,0,0,0,0.0,0.96,1,False
+Odisha | Ganjam,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.9589,1,False
+Haryana | Karnal,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.9583,1,False
+Karnataka | Dharwad,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9574,1,False
+Chhattisgarh | Sakti,Chhattisgarh,total_enroll,29,9,20,1,0,0,0,0.0,0.9567,1,False
+Uttarakhand | Almora,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9567,1,False
+Maharashtra | Raigad,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9544,1,False
+Chhattisgarh | Dantewada,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9542,1,False
+Jammu And Kashmir | Jammu,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9538,1,False
+Gujarat | Gir Somnath,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9533,1,False
+Gujarat | Morbi,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9533,1,False
+Kerala | Pathanamthitta,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.9533,1,False
+Odisha | Khordha,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.953,1,False
+Tamil Nadu | Thiruvarur,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9522,1,False
+Madhya Pradesh | Tikamgarh,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9502,1,False
+Assam | Nalbari,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.95,1,False
+Delhi | South West Delhi,Delhi,total_enroll,29,11,18,1,0,0,0,0.0,0.95,1,False
+Gujarat | Arvalli,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.95,1,False
+Haryana | Rohtak,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.95,1,False
+Karnataka | Bengaluru South,Karnataka,total_enroll,29,9,20,1,0,0,0,0.0,0.95,1,False
+Maharashtra | Pune,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9495,1,False
+West Bengal | Jhargram,West Bengal,total_enroll,29,10,19,1,0,0,0,0.0,0.9492,1,False
+Chhattisgarh | Balod,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9483,1,False
+Odisha | Koraput,Odisha,total_enroll,29,10,19,1,0,0,0,0.0,0.948,1,False
+Gujarat | Mahisagar,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9475,1,False
+Tamil Nadu | Kallakurichi,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9475,1,False
+Jharkhand | Gumla,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9471,1,False
+Karnataka | Yadgir,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.947,1,False
+Maharashtra | Latur,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9461,1,False
+Karnataka | Mandya,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9454,1,False
+Chhattisgarh | Raigarh,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.945,1,False
+Haryana | Sirsa,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.945,1,False
+Telangana | Peddapalli,Telangana,total_enroll,29,9,20,1,0,0,0,0.0,0.945,1,False
+Tripura | West Tripura,Tripura,total_enroll,29,10,19,1,0,0,0,0.0,0.945,1,False
+Madhya Pradesh | Alirajpur,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.944,1,False
+Chhattisgarh | Dhamtari,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9433,1,False
+Tamil Nadu | Krishnagiri,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9432,1,False
+Tamil Nadu | Salem,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9431,1,False
+Assam | Biswanath,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9425,1,False
+Bihar | Supaul,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.942,1,False
+Haryana | Yamunanagar,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.9419,1,False
+Andhra Pradesh | Palnadu,Andhra Pradesh,total_enroll,29,8,21,1,0,0,0,0.0,0.94,1,False
+Assam | Baksa,Assam,total_enroll,29,10,19,1,0,0,0,0.0,0.94,1,False
+Chhattisgarh | Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Karnataka | Bengaluru Rural,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Karnataka | Chikkamagaluru,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Meghalaya | South West Khasi Hills,Meghalaya,total_enroll,29,9,20,1,0,0,0,0.0,0.94,1,False
+Odisha | Jagatsinghpur,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Odisha | Jharsuguda,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Telangana | Medchal-Malkajgiri,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.94,1,False
+Gujarat | Banaskantha,Gujarat,total_enroll,29,11,18,1,0,0,0,0.0,0.9393,1,False
+Karnataka | Bidar,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.9393,1,False
+Jammu And Kashmir | Srinagar,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9383,1,False
+Andhra Pradesh | Kurnool,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9376,1,False
+Haryana | Jind,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.9375,1,False
+Andhra Pradesh | Mahabubnagar,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9367,1,False
+Kerala | Alappuzha,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.9367,1,False
+Chhattisgarh | Jashpur,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9333,1,False
+Punjab | Fazilka,Punjab,total_enroll,29,11,18,1,0,0,0,0.0,0.9333,1,False
+Punjab | Kapurthala,Punjab,total_enroll,29,11,18,1,0,0,0,0.0,0.9333,1,False
+Telangana | Nirmal,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.9333,1,False
+Assam | Lakhimpur,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9321,1,False
+Andhra Pradesh | Anantapur,Andhra Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9319,1,False
+Assam | Sonitpur,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.9309,1,False
+Manipur | Imphal East,Manipur,total_enroll,29,11,18,1,0,0,0,0.0,0.93,1,False
+Telangana | Mancherial,Telangana,total_enroll,29,8,21,1,0,0,0,0.0,0.93,1,False
+Madhya Pradesh | Barwani,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9296,1,False
+Kerala | Ernakulam,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.9293,1,False
+Rajasthan | Ajmer,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9285,1,False
+Uttar Pradesh | Sultanpur,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.9283,1,False
+Rajasthan | Dausa,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.928,1,False
+Uttar Pradesh | Firozabad,Uttar Pradesh,total_enroll,29,10,19,1,0,0,0,0.0,0.9271,1,False
+Madhya Pradesh | Indore,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9267,1,False
+Delhi | West Delhi,Delhi,total_enroll,29,11,18,1,0,0,0,0.0,0.926,1,False
+Rajasthan | Jhalawar,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.926,1,False
+Tamil Nadu | Ariyalur,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.926,1,False
+Tripura | North Tripura,Tripura,total_enroll,29,10,19,1,0,0,0,0.0,0.926,1,False
+Rajasthan | Barmer,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9255,1,False
+Bihar | Jehanabad,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9254,1,False
+Uttar Pradesh | Bhadohi,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9253,1,False
+Uttar Pradesh | Banda,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9247,1,False
+Uttarakhand | Tehri Garhwal,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9233,1,False
+Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9226,1,False
+Rajasthan | Nagaur,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9224,1,False
+Maharashtra | Palghar,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.9216,1,False
+Uttar Pradesh | Amroha,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.921,1,False
+Rajasthan | Dungarpur,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9208,1,False
+Madhya Pradesh | Neemuch,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9207,1,False
+Uttar Pradesh | Unnao,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9204,1,False
+Madhya Pradesh | Dhar,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9203,1,False
+Jammu And Kashmir | Reasi,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9195,1,False
+Chhattisgarh | Durg,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9189,1,False
+Madhya Pradesh | Datia,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9183,1,False
+Rajasthan | Kota,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9181,1,False
+Jharkhand | Deoghar,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9175,1,False
+Jharkhand | Palamu,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9175,1,False
+Madhya Pradesh | Panna,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9161,1,False
+Uttarakhand | Chamoli,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.915,1,False
+Bihar | Saran,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9149,1,False
+Tamil Nadu | Tiruvannamalai,Tamil Nadu,total_bio,29,25,4,1,0,0,0,0.0,0.9142,1,False
+Uttar Pradesh | Chandauli,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9137,1,False
+Uttar Pradesh | Siddharthnagar,Uttar Pradesh,total_enroll,29,10,19,1,0,0,0,0.0,0.9134,1,False
+Madhya Pradesh | Satna,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9132,1,False
+Uttar Pradesh | Kasganj,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9129,1,False
+Rajasthan | Churu,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9125,1,False
+Jammu And Kashmir | Kupwara,Jammu And Kashmir,total_enroll,29,11,18,1,0,0,0,0.0,0.9118,1,False
+Tamil Nadu | Kancheepuram,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9118,1,False
+Meghalaya | East Khasi Hills,Meghalaya,total_enroll,29,11,18,1,0,0,0,0.0,0.9115,1,False
+Uttar Pradesh | Ghazipur,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9107,1,False
+Arunachal Pradesh | Kra Daadi,Arunachal Pradesh,total_demo,25,17,8,1,0,0,0,0.0,0.9104,1,True
+West Bengal | Purba Bardhaman,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.9102,1,False
+Uttar Pradesh | Gautam Buddha Nagar,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9098,1,False
+Bihar | Madhepura,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.9095,1,False
+Bihar | Araria,Bihar,total_enroll,29,11,18,1,0,0,0,0.0,0.909,1,False
+Uttar Pradesh | Ambedkar Nagar,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9077,1,False
+Madhya Pradesh | Shajapur,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9069,1,False
+Manipur | Senapati,Manipur,total_enroll,29,11,18,1,0,0,0,0.0,0.9069,1,False
+Jharkhand | Dhanbad,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9061,1,False
+Chhattisgarh | Mahasamund,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9053,1,False
+Tamil Nadu | Chennai,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.9052,1,False
+Rajasthan | Alwar,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.9046,1,False
+Telangana | Kamareddy,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.904,1,False
+Jharkhand | Sahibganj,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.9016,1,False
+Chhattisgarh | Bemetara,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.9007,1,False
+Uttar Pradesh | Moradabad,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.9007,1,False
+Madhya Pradesh | Guna,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8992,1,False
+West Bengal | Bankura,West Bengal,total_demo,29,28,1,1,0,0,0,0.0,0.8986,1,False
+Uttar Pradesh | Ghazipur,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8981,1,False
+Madhya Pradesh | Ujjain,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8963,1,False
+Madhya Pradesh | Anuppur,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8961,1,False
+Uttar Pradesh | Sitapur,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8957,1,False
+Odisha | Mayurbhanj,Odisha,total_enroll,29,11,18,1,0,0,0,0.0,0.8956,1,False
+Uttar Pradesh | Hardoi,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8945,1,False
+Madhya Pradesh | Datia,Madhya Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8943,1,False
+Telangana | Vikarabad,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.8929,1,False
+Odisha | Bhadrak,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.8919,1,False
+Tamil Nadu | Sivaganga,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.8918,1,False
+Uttar Pradesh | Muzaffarnagar,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8897,1,False
+Uttar Pradesh | Pilibhit,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8897,1,False
+Madhya Pradesh | Sidhi,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8894,1,False
+Haryana | Rohtak,Haryana,total_bio,29,24,5,1,0,0,0,0.0,0.8892,1,False
+Rajasthan | Jaisalmer,Rajasthan,total_bio,29,25,4,1,0,0,0,0.0,0.889,1,False
+Uttar Pradesh | Gautam Buddha Nagar,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8877,1,False
+Jharkhand | Gumla,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.8868,1,False
+Uttarakhand | Pauri Garhwal,Uttarakhand,total_demo,29,28,1,1,0,0,0,0.0,0.8863,1,False
+Kerala | Thrissur,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.8861,1,False
+Andhra Pradesh | Dr. B. R. Ambedkar Konaseema,Andhra Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8847,1,True
+Rajasthan | Tonk,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.8844,1,False
+Odisha | Rayagada,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.8838,1,False
+Kerala | Idukki,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.883,1,False
+Jharkhand | Bokaro,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.8821,1,False
+Haryana | Nuh,Haryana,total_enroll,29,11,18,1,0,0,0,0.0,0.8807,1,False
+Rajasthan | Karauli,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.8806,1,False
+Tamil Nadu | Perambalur,Tamil Nadu,total_bio,29,25,4,1,0,0,0,0.0,0.8803,1,False
+Maharashtra | Mumbai Suburban,Maharashtra,total_enroll,29,11,18,1,0,0,0,0.0,0.8801,1,False
+Delhi | Shahdara,Delhi,total_enroll,29,11,18,1,0,0,0,0.0,0.8775,1,False
+Jharkhand | Simdega,Jharkhand,total_enroll,29,10,19,1,0,0,0,0.0,0.8775,1,False
+Uttar Pradesh | Auraiya,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8775,1,False
+Uttar Pradesh | Azamgarh,Uttar Pradesh,total_enroll,29,10,19,1,0,0,0,0.0,0.8775,1,False
+Uttarakhand | Udham Singh Nagar,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.8775,1,False
+Madhya Pradesh | Shajapur,Madhya Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.877,1,False
+Uttar Pradesh | Raebareli,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.876,1,False
+Uttar Pradesh | Sultanpur,Uttar Pradesh,total_enroll,29,10,19,1,0,0,0,0.0,0.8755,1,False
+Gujarat | Rajkot,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.8752,1,False
+Tamil Nadu | Dindigul,Tamil Nadu,total_bio,29,25,4,1,0,0,0,0.0,0.8742,1,False
+Rajasthan | Rajsamand,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.8735,1,False
+Kerala | Kannur,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.8732,1,False
+Uttar Pradesh | Mirzapur,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8719,1,False
+Madhya Pradesh | Gwalior,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8703,1,False
+Uttar Pradesh | Pratapgarh,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8702,1,False
+Uttar Pradesh | Kannauj,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8691,1,False
+Andhra Pradesh | Vizianagaram,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8686,1,False
+Madhya Pradesh | Ashoknagar,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8685,1,False
+Rajasthan | Pali,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.8678,1,False
+Telangana | Rajanna Sircilla,Telangana,total_demo,29,28,1,1,0,0,0,0.0,0.8675,1,True
+Madhya Pradesh | Sidhi,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8674,1,False
+Jammu And Kashmir | Srinagar,Jammu And Kashmir,total_demo,29,28,1,1,0,0,0,0.0,0.8657,1,False
+Madhya Pradesh | Chhindwara,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8656,1,False
+Rajasthan | Jalore,Rajasthan,total_bio,29,24,5,1,0,0,0,0.0,0.8655,1,False
+Chhattisgarh | Raigarh,Chhattisgarh,total_bio,29,24,5,1,0,0,0,0.0,0.8647,1,False
+Uttar Pradesh | Siddharthnagar,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8646,1,False
+West Bengal | Purba Medinipur,West Bengal,total_demo,29,28,1,1,0,0,0,0.0,0.8636,1,False
+Uttar Pradesh | Gautam Buddha Nagar,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8632,1,False
+Gujarat | Sabarkantha,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.8617,1,False
+Madhya Pradesh | Harda,Madhya Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8608,1,False
+Rajasthan | Dholpur,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.8601,1,False
+Assam | Barpeta,Assam,total_bio,29,25,4,1,0,0,0,0.0,0.8591,1,False
+Madhya Pradesh | Narmadapuram,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8584,1,False
+Assam | Majuli,Assam,total_enroll,29,7,22,1,0,0,0,0.0,0.8575,1,False
+Karnataka | Chikkaballapur,Karnataka,total_enroll,29,11,18,1,0,0,0,0.0,0.8575,1,False
+Kerala | Kottayam,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.8575,1,False
+Madhya Pradesh | Agar Malwa,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8575,1,False
+Assam | Goalpara,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.8572,1,False
+Tamil Nadu | Dindigul,Tamil Nadu,total_demo,29,28,1,1,0,0,0,0.0,0.8567,1,False
+Maharashtra | Mumbai City,Maharashtra,total_demo,29,28,1,1,0,0,0,0.0,0.8564,1,False
+Uttarakhand | Dehradun,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.8561,1,False
+Punjab | Pathankot,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8556,1,True
+Maharashtra | Nandurbar,Maharashtra,total_demo,29,28,1,1,0,0,0,0.0,0.8553,1,False
+Telangana | Jogulamba Gadwal,Telangana,total_demo,29,27,2,1,0,0,0,0.0,0.8549,1,False
+Madhya Pradesh | Shahdol,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8545,1,False
+Assam | Kamrup,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.854,1,False
+Uttar Pradesh | Bareilly,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8534,1,False
+Rajasthan | Dholpur,Rajasthan,total_bio,29,25,4,1,0,0,0,0.0,0.8532,1,False
+Delhi | South West Delhi,Delhi,total_bio,29,24,5,1,0,0,0,0.0,0.8521,1,False
+Uttar Pradesh | Shahjahanpur,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8509,1,False
+Karnataka | Haveri,Karnataka,total_bio,29,24,5,1,0,0,0,0.0,0.8507,1,False
+Andhra Pradesh | Mahabubnagar,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8504,1,False
+Punjab | Malerkotla,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8501,1,True
+Andhra Pradesh | Anantapur,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8494,1,False
+Punjab | Fazilka,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8492,1,False
+Telangana | Jogulamba Gadwal,Telangana,total_enroll,29,10,19,1,0,0,0,0.0,0.8487,1,False
+Telangana | Wanaparthy,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.8487,1,False
+Uttar Pradesh | Deoria,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8475,1,False
+Haryana | Karnal,Haryana,total_bio,29,24,5,1,0,0,0,0.0,0.8472,1,False
+Madhya Pradesh | Bhopal,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8472,1,False
+Rajasthan | Karauli,Rajasthan,total_bio,29,24,5,1,0,0,0,0.0,0.8472,1,False
+Jharkhand | Giridih,Jharkhand,total_bio,29,24,5,1,0,0,0,0.0,0.8471,1,False
+West Bengal | Dakshin Dinajpur,West Bengal,total_demo,29,28,1,1,0,0,0,0.0,0.8471,1,False
+Madhya Pradesh | Dewas,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8466,1,False
+Madhya Pradesh | Alirajpur,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8463,1,False
+Maharashtra | Pune,Maharashtra,total_demo,29,28,1,1,0,0,0,0.0,0.8458,1,False
+Rajasthan | Banswara,Rajasthan,total_bio,29,24,5,1,0,0,0,0.0,0.8453,1,False
+Assam | Bongaigaon,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.8446,1,False
+Kerala | Kollam,Kerala,total_enroll,29,11,18,1,0,0,0,0.0,0.8444,1,False
+Telangana | Jogulamba Gadwal,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.8444,1,True
+Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8442,1,False
+Delhi | North Delhi,Delhi,total_demo,29,27,2,1,0,0,0,0.0,0.8432,1,False
+West Bengal | Uttar Dinajpur,West Bengal,total_enroll,29,11,18,1,0,0,0,0.0,0.843,1,False
+Uttar Pradesh | Jalaun,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8429,1,False
+Assam | Sribhumi,Assam,total_bio,29,23,6,1,0,0,0,0.0,0.8424,1,True
+Telangana | Mahabubabad,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.8424,1,True
+Haryana | Palwal,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8419,1,False
+Andhra Pradesh | Hyderabad,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8418,1,False
+West Bengal | Birbhum,West Bengal,total_demo,29,28,1,1,0,0,0,0.0,0.8418,1,False
+Tamil Nadu | Karur,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.8415,1,False
+Andhra Pradesh | Nizamabad,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8412,1,True
+Tripura | Khowai,Tripura,total_demo,29,28,1,1,0,0,0,0.0,0.8407,1,True
+Andhra Pradesh | Rangareddy,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8403,1,False
+Madhya Pradesh | Shajapur,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8402,1,False
+Rajasthan | Bikaner,Rajasthan,total_bio,29,24,5,1,0,0,0,0.0,0.8402,1,False
+Madhya Pradesh | Singrauli,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8399,1,False
+Uttar Pradesh | Sambhal,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8393,1,False
+Tamil Nadu | Tiruvannamalai,Tamil Nadu,total_demo,29,28,1,1,0,0,0,0.0,0.839,1,False
+Bihar | Siwan,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.8387,1,False
+Odisha | Dhenkanal,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.8387,1,False
+Andhra Pradesh | Kurnool,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8376,1,False
+Uttar Pradesh | Etawah,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8373,1,False
+Uttar Pradesh | Siddharthnagar,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8364,1,False
+Andhra Pradesh | Visakhapatnam,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8361,1,False
+Maharashtra | Palghar,Maharashtra,total_demo,29,28,1,1,0,0,0,0.0,0.8361,1,False
+Madhya Pradesh | Ujjain,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.836,1,False
+Sikkim | North Sikkim,Sikkim,total_demo,26,23,3,1,0,0,0,0.0,0.8356,1,True
+Haryana | Karnal,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8355,1,False
+Uttar Pradesh | Sambhal,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8353,1,False
+Assam | Morigaon,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.8352,1,False
+Madhya Pradesh | Jhabua,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8347,1,False
+Tamil Nadu | Thiruvarur,Tamil Nadu,total_bio,29,25,4,1,0,0,0,0.0,0.8344,1,False
+Madhya Pradesh | Satna,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8342,1,False
+Jharkhand | Jamtara,Jharkhand,total_bio,29,24,5,1,0,0,0,0.0,0.8341,1,False
+Madhya Pradesh | Betul,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8326,1,False
+West Bengal | Paschim Medinipur,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.8321,1,False
+Telangana | Jangaon,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.8309,1,True
+Madhya Pradesh | Maihar,Madhya Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8308,1,True
+Gujarat | Kachchh,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.8307,1,False
+Jammu And Kashmir | Udhampur,Jammu And Kashmir,total_bio,29,24,5,1,0,0,0,0.0,0.8301,1,False
+Bihar | Sheikhpura,Bihar,total_bio,29,24,5,1,0,0,0,0.0,0.83,1,False
+Chhattisgarh | Raipur,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.83,1,False
+Madhya Pradesh | Mandsaur,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.83,1,False
+Madhya Pradesh | Mauganj,Madhya Pradesh,total_enroll,29,9,20,1,0,0,0,0.0,0.83,1,False
+Odisha | Sambalpur,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.83,1,False
+Andhra Pradesh | Y.S.R. Kadapa,Andhra Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8297,1,False
+Tripura | Gomati,Tripura,total_bio,29,24,5,1,0,0,0,0.0,0.8296,1,True
+Jharkhand | Jamtara,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.8285,1,False
+Assam | Bongaigaon,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.8281,1,False
+Uttar Pradesh | Budaun,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.828,1,False
+Gujarat | Dang,Gujarat,total_demo,29,27,2,1,0,0,0,0.0,0.8279,1,True
+Maharashtra | Jalgaon,Maharashtra,total_bio,29,24,5,1,0,0,0,0.0,0.8278,1,False
+Gujarat | Narmada,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.8276,1,False
+Haryana | Sonipat,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8276,1,False
+Madhya Pradesh | Khandwa,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8275,1,False
+Uttar Pradesh | Bulandshahr,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8266,1,False
+Uttar Pradesh | Sonbhadra,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8265,1,False
+Punjab | Faridkot,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8262,1,True
+Odisha | Kandhamal,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.8239,1,False
+Uttarakhand | Bageshwar,Uttarakhand,total_demo,29,28,1,1,0,0,0,0.0,0.8238,1,True
+Delhi | East Delhi,Delhi,total_demo,29,28,1,1,0,0,0,0.0,0.8234,1,False
+Kerala | Kozhikode,Kerala,total_demo,29,28,1,1,0,0,0,0.0,0.8234,1,False
+Uttar Pradesh | Baghpat,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8233,1,False
+Assam | Sribhumi,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.8229,1,True
+Chhattisgarh | Sarangarh-Bilaigarh,Chhattisgarh,total_demo,29,28,1,1,0,0,0,0.0,0.8224,1,True
+Chandigarh | Chandigarh,Chandigarh,total_demo,29,28,1,1,0,0,0,0.0,0.8221,1,False
+Uttar Pradesh | Meerut,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8214,1,False
+Bihar | Rohtas,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.8212,1,False
+Bihar | Saharsa,Bihar,total_bio,29,24,5,1,0,0,0,0.0,0.8207,1,False
+Assam | Darrang,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.8206,1,False
+Tamil Nadu | Kanniyakumari,Tamil Nadu,total_bio,29,24,5,1,0,0,0,0.0,0.8206,1,False
+Rajasthan | Dausa,Rajasthan,total_bio,29,24,5,1,0,0,0,0.0,0.8192,1,False
+Telangana | Karimnagar,Telangana,total_demo,29,28,1,1,0,0,0,0.0,0.819,1,False
+Rajasthan | Sirohi,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.8187,1,False
+Madhya Pradesh | Rajgarh,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8186,1,False
+Haryana | Kaithal,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8181,1,False
+Haryana | Sirsa,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.818,1,False
+Uttar Pradesh | Bhadohi,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.818,1,False
+Chhattisgarh | Dantewada,Chhattisgarh,total_bio,29,24,5,1,0,0,0,0.0,0.8178,1,False
+Uttar Pradesh | Jhansi,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8172,1,False
+Punjab | Firozpur,Punjab,total_bio,29,24,5,1,0,0,0,0.0,0.8171,1,False
+Madhya Pradesh | Dindori,Madhya Pradesh,total_demo,29,27,2,1,0,0,0,0.0,0.8164,1,False
+Rajasthan | Bundi,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.8164,1,False
+Telangana | Suryapet,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.8161,1,True
+Telangana | Nagarkurnool,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.816,1,False
+Uttar Pradesh | Bulandshahr,Uttar Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8153,1,False
+Mizoram | Saiha,Mizoram,total_demo,27,20,7,1,0,0,0,0.0,0.8151,1,True
+Nagaland | Kohima,Nagaland,total_demo,29,28,1,1,0,0,0,0.0,0.8146,1,True
+Tamil Nadu | Tiruvallur,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.8142,1,False
+Andhra Pradesh | Srikakulam,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8132,1,False
+Jammu And Kashmir | Kathua,Jammu And Kashmir,total_bio,29,24,5,1,0,0,0,0.0,0.8127,1,False
+Andhra Pradesh | Chittoor,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8122,1,False
+Karnataka | Vijayapura,Karnataka,total_demo,29,28,1,1,0,0,0,0.0,0.8122,1,False
+Madhya Pradesh | Jabalpur,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8122,1,False
+Karnataka | Koppal,Karnataka,total_demo,29,28,1,1,0,0,0,0.0,0.8121,1,False
+Uttar Pradesh | Chandauli,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8121,1,False
+Punjab | Gurdaspur,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8114,1,False
+West Bengal | Darjeeling,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.8114,1,False
+Odisha | Angul,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.8108,1,False
+Bihar | Jehanabad,Bihar,total_bio,29,24,5,1,0,0,0,0.0,0.8107,1,False
+Telangana | Siddipet,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.8104,1,False
+Karnataka | Kolar,Karnataka,total_demo,29,28,1,1,0,0,0,0.0,0.8101,1,False
+West Bengal | Paschim Bardhaman,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.8098,1,True
+Bihar | Lakhisarai,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.8089,1,False
+Gujarat | Chhotaudepur,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.8084,1,True
+Haryana | Rewari,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8083,1,False
+Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8083,1,False
+Arunachal Pradesh | Siang,Arunachal Pradesh,total_bio,27,21,6,1,0,0,0,0.0,0.8082,1,True
+Nagaland | Kohima,Nagaland,total_bio,29,24,5,1,0,0,0,0.0,0.8072,1,True
+Haryana | Yamunanagar,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.8068,1,False
+Telangana | Warangal Urban,Telangana,total_demo,29,28,1,1,0,0,0,0.0,0.8068,1,True
+Odisha | Gajapati,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.8066,1,True
+Punjab | Fatehgarh Sahib,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.8066,1,True
+Tamil Nadu | Dharmapuri,Tamil Nadu,total_bio,29,25,4,1,0,0,0,0.0,0.8065,1,False
+Madhya Pradesh | Damoh,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8063,1,False
+Andhra Pradesh | Bapatla,Andhra Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8061,1,True
+Himachal Pradesh | Mandi,Himachal Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8061,1,False
+Uttar Pradesh | Chitrakoot,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.8056,1,False
+Gujarat | Devbhumi Dwarka,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.8054,1,True
+West Bengal | Birbhum,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.8048,1,False
+Rajasthan | Hanumangarh,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.8045,1,False
+Jharkhand | Ranchi,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.8042,1,False
+Andhra Pradesh | Warangal,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.8038,1,False
+Himachal Pradesh | Chamba,Himachal Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.8038,1,False
+Jharkhand | Latehar,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.8038,1,False
+Madhya Pradesh | Raisen,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8037,1,False
+Madhya Pradesh | Bhind,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8027,1,False
+Gujarat | Dang,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.8023,1,True
+Odisha | Nayagarh,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.8022,1,False
+Rajasthan | Kota,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.8018,1,False
+Uttar Pradesh | Auraiya,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.8012,1,False
+Odisha | Cuttack,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.8011,1,False
+Karnataka | Ballari,Karnataka,total_bio,29,25,4,1,0,0,0,0.0,0.8002,1,False
+Assam | Udalguri,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.8001,1,False
+Gujarat | Tapi,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.7997,1,True
+Odisha | Sundargarh,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.7983,1,False
+Uttar Pradesh | Hapur,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7975,1,False
+Odisha | Kendujhar,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.7971,1,False
+Punjab | Mansa,Punjab,total_bio,29,24,5,1,0,0,0,0.0,0.7966,1,False
+Karnataka | Chamarajanagar,Karnataka,total_bio,29,24,5,1,0,0,0,0.0,0.796,1,False
+Jharkhand | Chatra,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.7956,1,False
+Delhi | South Delhi,Delhi,total_bio,29,24,5,1,0,0,0,0.0,0.7955,1,False
+Uttarakhand | Pithoragarh,Uttarakhand,total_demo,29,28,1,1,0,0,0,0.0,0.7953,1,False
+Andhra Pradesh | Prakasam,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7947,1,False
+Uttar Pradesh | Lalitpur,Uttar Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.7946,1,False
+Bihar | Munger,Bihar,total_bio,29,24,5,1,0,0,0,0.0,0.7945,1,False
+Bihar | Banka,Bihar,total_bio,29,24,5,1,0,0,0,0.0,0.7936,1,False
+Rajasthan | Bikaner,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7934,1,False
+Gujarat | Anand,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.793,1,False
+Uttarakhand | Chamoli,Uttarakhand,total_demo,29,28,1,1,0,0,0,0.0,0.7929,1,True
+Himachal Pradesh | Chamba,Himachal Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7928,1,False
+Andhra Pradesh | Krishna,Andhra Pradesh,total_bio,29,25,4,1,0,0,0,0.0,0.7926,1,False
+Odisha | Boudh,Odisha,total_bio,29,24,5,1,0,0,0,0.0,0.7925,1,False
+Telangana | Rangareddy,Telangana,total_enroll,29,11,18,1,0,0,0,0.0,0.7924,1,False
+Jammu And Kashmir | Budgam,Jammu And Kashmir,total_bio,29,24,5,1,0,0,0,0.0,0.7916,1,False
+Assam | Majuli,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.7915,1,True
+Bihar | Banka,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.7911,1,False
+Uttar Pradesh | Jalaun,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7907,1,False
+Karnataka | Kolar,Karnataka,total_bio,29,25,4,1,0,0,0,0.0,0.7902,1,False
+Telangana | Siddipet,Telangana,total_demo,29,28,1,1,0,0,0,0.0,0.7901,1,False
+Assam | Dima Hasao,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.79,1,True
+Gujarat | Kheda,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.79,1,False
+Himachal Pradesh | Sirmaur,Himachal Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.79,1,False
+Jharkhand | Dumka,Jharkhand,total_enroll,29,11,18,1,0,0,0,0.0,0.79,1,False
+Assam | Kokrajhar,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7896,1,False
+Uttar Pradesh | Auraiya,Uttar Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7894,1,False
+Rajasthan | Bhilwara,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7892,1,False
+Madhya Pradesh | Umaria,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7875,1,True
+Uttarakhand | Rudraprayag,Uttarakhand,total_demo,29,28,1,1,0,0,0,0.0,0.7875,1,True
+Uttar Pradesh | Farrukhabad,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7874,1,False
+Gujarat | Mahisagar,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7873,1,False
+Gujarat | Patan,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.7866,1,False
+Telangana | Mancherial,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.7864,1,True
+Assam | Sonitpur,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7862,1,False
+Odisha | Kendrapara,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.7861,1,False
+Maharashtra | Raigad,Maharashtra,total_bio,29,24,5,1,0,0,0,0.0,0.786,1,False
+Bihar | Bhojpur,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.7838,1,False
+Rajasthan | Jhunjhunu,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7834,1,False
+Odisha | Boudh,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.7831,1,True
+Madhya Pradesh | Sagar,Madhya Pradesh,total_enroll,29,11,18,1,0,0,0,0.0,0.7829,1,False
+Tamil Nadu | Tiruchirappalli,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.7827,1,False
+Maharashtra | Mumbai City,Maharashtra,total_bio,29,24,5,1,0,0,0,0.0,0.7824,1,False
+Uttar Pradesh | Banda,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7819,1,False
+Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7817,1,False
+Karnataka | Gadag,Karnataka,total_bio,29,25,4,1,0,0,0,0.0,0.7803,1,False
+Assam | Karbi Anglong,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.7802,1,False
+Gujarat | Banaskantha,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.7801,1,False
+Assam | Sivasagar,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7795,1,True
+Andhra Pradesh | West Godavari,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7793,1,False
+Bihar | Saharsa,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.7789,1,False
+Haryana | Ambala,Haryana,total_demo,29,28,1,1,0,0,0,0.0,0.7787,1,False
+Rajasthan | Baran,Rajasthan,total_enroll,29,11,18,1,0,0,0,0.0,0.7785,1,False
+Bihar | Arwal,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.7782,1,False
+Rajasthan | Sirohi,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.778,1,False
+Rajasthan | Bharatpur,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7769,1,False
+Punjab | Mansa,Punjab,total_demo,29,27,2,1,0,0,0,0.0,0.7742,1,True
+Jammu And Kashmir | Kathua,Jammu And Kashmir,total_demo,29,28,1,1,0,0,0,0.0,0.7738,1,False
+Uttar Pradesh | Ambedkar Nagar,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7736,1,False
+Punjab | Sangrur,Punjab,total_demo,29,28,1,1,0,0,0,0.0,0.7728,1,False
+Gujarat | Mahesana,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7717,1,False
+Tripura | North Tripura,Tripura,total_bio,29,24,5,1,0,0,0,0.0,0.7713,1,False
+Rajasthan | Jalore,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7698,1,False
+Telangana | Medak,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.7697,1,False
+Tripura | North Tripura,Tripura,total_demo,29,28,1,1,0,0,0,0.0,0.7689,1,False
+Odisha | Balangir,Odisha,total_demo,29,28,1,1,0,0,0,0.0,0.7685,1,False
+Rajasthan | Baran,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7662,1,False
+Gujarat | Bharuch,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7657,1,False
+Assam | West Karbi Anglong,Assam,total_demo,29,28,1,1,0,0,0,0.0,0.7654,1,True
+Uttar Pradesh | Amroha,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7637,1,False
+Gujarat | Valsad,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7619,1,False
+Rajasthan | Chittorgarh,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7609,1,False
+Assam | Lakhimpur,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7599,1,False
+Gujarat | Dahod,Gujarat,total_demo,29,28,1,1,0,0,0,0.0,0.7592,1,False
+Karnataka | Kalaburagi,Karnataka,total_bio,29,24,5,1,0,0,0,0.0,0.7561,1,False
+Karnataka | Chikkaballapur,Karnataka,total_demo,29,28,1,1,0,0,0,0.0,0.7553,1,False
+West Bengal | Purba Bardhaman,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.755,1,True
+Tamil Nadu | The Nilgiris,Tamil Nadu,total_enroll,29,11,18,1,0,0,0,0.0,0.7535,1,False
+Madhya Pradesh | Morena,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.753,1,False
+Rajasthan | Dholpur,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.753,1,False
+Chhattisgarh | Rajnandgaon,Chhattisgarh,total_enroll,29,11,18,1,0,0,0,0.0,0.7524,1,False
+Jharkhand | Ranchi,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.7523,1,False
+Uttar Pradesh | Hamirpur,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7523,1,False
+Uttar Pradesh | Chitrakoot,Uttar Pradesh,total_demo,29,27,2,1,0,0,0,0.0,0.7506,1,False
+Bihar | Madhepura,Bihar,total_demo,29,28,1,1,0,0,0,0.0,0.7488,1,False
+Assam | Kamrup Metro,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7485,1,False
+Uttar Pradesh | Lalitpur,Uttar Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.746,1,False
+Karnataka | Dharwad,Karnataka,total_bio,29,24,5,1,0,0,0,0.0,0.7439,1,False
+Madhya Pradesh | Pandhurna,Madhya Pradesh,total_demo,29,27,2,1,0,0,0,0.0,0.7436,1,True
+Gujarat | Morbi,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7431,1,False
+Rajasthan | Ganganagar,Rajasthan,total_demo,29,28,1,1,0,0,0,0.0,0.7427,1,False
+Jharkhand | West Singhbhum,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.7423,1,False
+Gujarat | Bhavnagar,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7414,1,False
+Maharashtra | Wardha,Maharashtra,total_bio,29,24,5,1,0,0,0,0.0,0.7409,1,False
+Himachal Pradesh | Kinnaur,Himachal Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7402,1,True
+Assam | South Salmara Mankachar,Assam,total_bio,29,24,5,1,0,0,0,0.0,0.7397,1,True
+Chhattisgarh | Gariyaband,Chhattisgarh,total_demo,29,28,1,1,0,0,0,0.0,0.7376,1,False
+Jammu And Kashmir | Kupwara,Jammu And Kashmir,total_demo,29,28,1,1,0,0,0,0.0,0.7376,1,False
+Andhra Pradesh | Nandyal,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7355,1,True
+Kerala | Kollam,Kerala,total_demo,29,28,1,1,0,0,0,0.0,0.7322,1,False
+Meghalaya | South West Khasi Hills,Meghalaya,total_demo,29,24,5,1,0,0,0,0.0,0.7314,1,True
+Madhya Pradesh | Datia,Madhya Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7286,1,False
+Gujarat | Navsari,Gujarat,total_bio,29,24,5,1,0,0,0,0.0,0.7273,1,False
+Assam | Sivasagar,Assam,total_enroll,29,11,18,1,0,0,0,0.0,0.7238,1,False
+Jharkhand | Ramgarh,Jharkhand,total_demo,29,28,1,1,0,0,0,0.0,0.7229,1,False
+Andhra Pradesh | N. T. R,Andhra Pradesh,total_bio,29,24,5,1,0,0,0,0.0,0.7215,1,True
+Kerala | Pathanamthitta,Kerala,total_bio,29,24,5,1,0,0,0,0.0,0.716,1,False
+Meghalaya | North Garo Hills,Meghalaya,total_bio,28,19,9,1,0,0,0,0.0,0.7117,1,True
+Karnataka | Vijayanagara,Karnataka,total_bio,29,24,5,1,0,0,0,0.0,0.7096,1,True
+Lakshadweep | Lakshadweep,Lakshadweep,total_bio,29,24,5,1,0,0,0,0.0,0.7095,1,True
+Himachal Pradesh | Sirmaur,Himachal Pradesh,total_demo,29,28,1,1,0,0,0,0.0,0.7045,1,True
+Uttarakhand | Nainital,Uttarakhand,total_enroll,29,11,18,1,0,0,0,0.0,0.6992,1,False
+Telangana | Wanaparthy,Telangana,total_bio,29,24,5,1,0,0,0,0.0,0.6943,1,True
+West Bengal | Kalimpong,West Bengal,total_bio,29,23,6,1,0,0,0,0.0,0.6743,1,True
+Kerala | Wayanad,Kerala,total_enroll,29,10,19,1,0,0,0,0.0,0.64,1,False
+West Bengal | Jhargram,West Bengal,total_bio,29,24,5,1,0,0,0,0.0,0.6247,1,True
+Maharashtra | Parbhani,Maharashtra,total_enroll,29,11,18,0,0,0,0,0.0,0.9296,0,False
+Tamil Nadu | Chengalpattu,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.9287,0,False
+Punjab | Shaheed Bhagat Singh Nagar,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.928,0,False
+Chhattisgarh | Kanker,Chhattisgarh,total_enroll,29,10,19,0,0,0,0,0.0,0.9278,0,False
+Assam | Cachar,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9276,0,False
+Jammu And Kashmir | Rajouri,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.9273,0,False
+Karnataka | Hassan,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.9269,0,False
+Andhra Pradesh | Dr. B. R. Ambedkar Konaseema,Andhra Pradesh,total_enroll,29,9,20,0,0,0,0,0.0,0.926,0,False
+Odisha | Bargarh,Odisha,total_enroll,29,10,19,0,0,0,0,0.0,0.926,0,False
+Tamil Nadu | Nagapattinam,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.926,0,False
+Telangana | Warangal Rural,Telangana,total_enroll,29,10,19,0,0,0,0,0.0,0.926,0,False
+Haryana | Kurukshetra,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.9249,0,False
+Mizoram | Aizawl,Mizoram,total_enroll,29,11,18,0,0,0,0,0.0,0.9233,0,False
+Haryana | Bhiwani,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.923,0,False
+Uttarakhand | Pithoragarh,Uttarakhand,total_enroll,29,11,18,0,0,0,0,0.0,0.922,0,False
+Delhi | North West Delhi,Delhi,total_enroll,29,11,18,0,0,0,0,0.0,0.9219,0,False
+Puducherry | Puducherry,Puducherry,total_enroll,29,11,18,0,0,0,0,0.0,0.9207,0,False
+Chhattisgarh | Bilaspur,Chhattisgarh,total_enroll,29,11,18,0,0,0,0,0.0,0.9201,0,False
+Punjab | Tarn Taran,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.9195,0,False
+Andhra Pradesh | Karimnagar,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Chhattisgarh | Korba,Chhattisgarh,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Chhattisgarh | Mohla-Manpur-Ambagarh Chowki,Chhattisgarh,total_enroll,29,8,21,0,0,0,0,0.0,0.9175,0,False
+Goa | South Goa,Goa,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Gujarat | Navsari,Gujarat,total_enroll,29,10,19,0,0,0,0,0.0,0.9175,0,False
+Himachal Pradesh | Mandi,Himachal Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Jammu And Kashmir | Kargil,Jammu And Kashmir,total_enroll,29,10,19,0,0,0,0,0.0,0.9175,0,False
+Manipur | Ukhrul,Manipur,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Odisha | Boudh,Odisha,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Tamil Nadu | Perambalur,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Telangana | Mahabubnagar,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.9175,0,False
+Assam | Golaghat,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9158,0,False
+Andhra Pradesh | Prakasam,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.9119,0,False
+West Bengal | Cooch Behar,West Bengal,total_enroll,29,11,18,0,0,0,0,0.0,0.9115,0,False
+Assam | Dibrugarh,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9108,0,False
+Tamil Nadu | Ramanathapuram,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.9102,0,False
+Andhra Pradesh | Y.S.R. Kadapa,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.91,0,False
+Jammu And Kashmir | Udhampur,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.9097,0,False
+Gujarat | Valsad,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.9089,0,False
+Haryana | Mahendragarh,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.9087,0,False
+Assam | Nagaon,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9074,0,False
+Assam | Karbi Anglong,Assam,total_enroll,29,10,19,0,0,0,0,0.0,0.9069,0,False
+Assam | South Salmara Mankachar,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Karnataka | Kodagu,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Karnataka | Tumakuru,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Maharashtra | Sindhudurg,Maharashtra,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Mizoram | Lunglei,Mizoram,total_enroll,29,10,19,0,0,0,0,0.0,0.9069,0,False
+Odisha | Subarnapur,Odisha,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Punjab | Gurdaspur,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Telangana | Adilabad,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Telangana | Jangaon,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.9069,0,False
+Telangana | Jayashankar Bhupalpally,Telangana,total_enroll,29,9,20,0,0,0,0,0.0,0.9069,0,False
+Punjab | Malerkotla,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.9053,0,False
+Bihar | Nawada,Bihar,total_enroll,29,11,18,0,0,0,0,0.0,0.905,0,False
+Assam | Bongaigaon,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9048,0,False
+Tripura | South Tripura,Tripura,total_enroll,29,10,19,0,0,0,0,0.0,0.9028,0,False
+Assam | Barpeta,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.9019,0,False
+Haryana | Ambala,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.9019,0,False
+Punjab | Sri Muktsar Sahib,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.9019,0,False
+Karnataka | Gadag,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.9001,0,False
+Punjab | Faridkot,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8997,0,False
+Gujarat | Kachchh,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8995,0,False
+Gujarat | Mahesana,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8986,0,False
+Telangana | Khammam,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.8969,0,False
+Madhya Pradesh | Tikamgarh,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8964,0,False
+Telangana | Hyderabad,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.8961,0,False
+Telangana | Jagitial,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.8956,0,False
+Andhra Pradesh | Anakapalli,Andhra Pradesh,total_enroll,29,9,20,0,0,0,0,0.0,0.8929,0,False
+Andhra Pradesh | Nizamabad,Andhra Pradesh,total_enroll,29,9,20,0,0,0,0,0.0,0.8929,0,False
+Andhra Pradesh | Rangareddy,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Andhra Pradesh | Vizianagaram,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Assam | Kamrup,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Goa | North Goa,Goa,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Gujarat | Amreli,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Meghalaya | West Garo Hills,Meghalaya,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Meghalaya | West Khasi Hills,Meghalaya,total_enroll,29,10,19,0,0,0,0,0.0,0.8929,0,False
+Telangana | Nalgonda,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.8929,0,False
+Haryana | Hisar,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.8897,0,False
+Andhra Pradesh | Parvathipuram Manyam,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8878,0,False
+Maharashtra | Akola,Maharashtra,total_enroll,29,11,18,0,0,0,0,0.0,0.8878,0,False
+Madhya Pradesh | Neemuch,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8869,0,False
+Gujarat | Chhotaudepur,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8868,0,False
+Delhi | North Delhi,Delhi,total_enroll,29,11,18,0,0,0,0,0.0,0.8861,0,False
+Madhya Pradesh | Mandla,Madhya Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8859,0,False
+Gujarat | Botad,Gujarat,total_enroll,29,10,19,0,0,0,0,0.0,0.8854,0,False
+Telangana | Mahabubabad,Telangana,total_enroll,29,10,19,0,0,0,0,0.0,0.8854,0,False
+Delhi | East Delhi,Delhi,total_enroll,29,11,18,0,0,0,0,0.0,0.8845,0,False
+West Bengal | Birbhum,West Bengal,total_enroll,29,10,19,0,0,0,0,0.0,0.8837,0,False
+Gujarat | Junagadh,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8833,0,False
+Tripura | Gomati,Tripura,total_enroll,29,10,19,0,0,0,0,0.0,0.883,0,False
+Himachal Pradesh | Bilaspur,Himachal Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8811,0,False
+Punjab | SAS Nagar (Mohali),Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8806,0,False
+Gujarat | Vadodara,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8804,0,False
+Andhra Pradesh | Alluri Sitharama Raju,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Andhra Pradesh | Khammam,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Assam | West Karbi Anglong,Assam,total_enroll,29,9,20,0,0,0,0,0.0,0.8775,0,False
+Haryana | Jhajjar,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Himachal Pradesh | Hamirpur,Himachal Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Jammu And Kashmir | Samba,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Odisha | Gajapati,Odisha,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Odisha | Sambalpur,Odisha,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Punjab | Firozpur,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8775,0,False
+Sikkim | West Sikkim,Sikkim,total_enroll,29,7,22,0,0,0,0,0.0,0.8775,0,False
+Odisha | Baleshwar,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.8772,0,False
+Madhya Pradesh | Chhindwara,Madhya Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8769,0,False
+Andhra Pradesh | Chittoor,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8767,0,False
+Gujarat | Ahmedabad,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8758,0,False
+Haryana | Fatehabad,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.8758,0,False
+Punjab | Bathinda,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8755,0,False
+Assam | Hojai,Assam,total_enroll,29,10,19,0,0,0,0,0.0,0.875,0,False
+Punjab | Barnala,Punjab,total_enroll,29,10,19,0,0,0,0,0.0,0.8725,0,False
+Jharkhand | Ramgarh,Jharkhand,total_enroll,29,11,18,0,0,0,0,0.0,0.8708,0,False
+Tamil Nadu | Viluppuram,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.8707,0,False
+West Bengal | Dakshin Dinajpur,West Bengal,total_enroll,29,11,18,0,0,0,0,0.0,0.8704,0,False
+Maharashtra | Satara,Maharashtra,total_enroll,29,11,18,0,0,0,0,0.0,0.87,0,False
+Gujarat | Dang,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8695,0,False
+Jammu And Kashmir | Anantnag,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.8676,0,False
+Punjab | Rupnagar,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8676,0,False
+Uttarakhand | Rudraprayag,Uttarakhand,total_enroll,29,11,18,0,0,0,0,0.0,0.8676,0,False
+Madhya Pradesh | Ashoknagar,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8674,0,False
+Jammu And Kashmir | Doda,Jammu And Kashmir,total_demo,29,28,1,0,0,0,0,0.0,0.8661,0,True
+Andhra Pradesh | Tirupati,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8658,0,False
+Uttar Pradesh | Ayodhya,Uttar Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8627,0,False
+Punjab | Fatehgarh Sahib,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.862,0,False
+Andhra Pradesh | Nizamabad,Andhra Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8603,0,True
+Andhra Pradesh | Bapatla,Andhra Pradesh,total_enroll,29,9,20,0,0,0,0,0.0,0.8575,0,False
+Andhra Pradesh | Medak,Andhra Pradesh,total_enroll,29,10,19,0,0,0,0,0.0,0.8575,0,False
+Arunachal Pradesh | Changlang,Arunachal Pradesh,total_enroll,29,8,21,0,0,0,0,0.0,0.8575,0,False
+Arunachal Pradesh | Namsai,Arunachal Pradesh,total_enroll,29,8,21,0,0,0,0,0.0,0.8575,0,False
+Chhattisgarh | Gaurela-Pendra-Marwahi,Chhattisgarh,total_enroll,28,7,21,0,0,0,0,0.0,0.8575,0,False
+Gujarat | Jamnagar,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8575,0,False
+Gujarat | Sabarkantha,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8575,0,False
+Jammu And Kashmir | Leh,Jammu And Kashmir,total_enroll,29,5,24,0,0,0,0,0.0,0.8575,0,False
+Ladakh | Leh,Ladakh,total_enroll,29,8,21,0,0,0,0,0.0,0.8575,0,False
+Lakshadweep | Lakshadweep,Lakshadweep,total_enroll,29,8,21,0,0,0,0,0.0,0.8575,0,False
+Manipur | Tamenglong,Manipur,total_enroll,29,10,19,0,0,0,0,0.0,0.8575,0,False
+Meghalaya | South West Garo Hills,Meghalaya,total_enroll,28,10,18,0,0,0,0,0.0,0.8575,0,False
+Mizoram | Saiha,Mizoram,total_enroll,27,6,21,0,0,0,0,0.0,0.8575,0,False
+Telangana | Rajanna Sircilla,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.8575,0,False
+Rajasthan | Dausa,Rajasthan,total_demo,29,28,1,0,0,0,0,0.0,0.8557,0,False
+West Bengal | Barddhaman,West Bengal,total_demo,29,28,1,0,0,0,0,0.0,0.8554,0,False
+Karnataka | Kalaburagi,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.8549,0,False
+Karnataka | Raichur,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.8541,0,False
+Assam | Udalguri,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.8538,0,False
+Gujarat | Bharuch,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8538,0,False
+Gujarat | Jamnagar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.8533,0,False
+Karnataka | Ramanagara,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.8503,0,False
+Punjab | Hoshiarpur,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.85,0,False
+West Bengal | Barddhaman,West Bengal,total_enroll,29,11,18,0,0,0,0,0.0,0.85,0,False
+West Bengal | Uttar Dinajpur,West Bengal,total_demo,29,28,1,0,0,0,0,0.0,0.8497,0,False
+Bihar | Kishanganj,Bihar,total_enroll,29,11,18,0,0,0,0,0.0,0.8484,0,False
+Bihar | Jamui,Bihar,total_enroll,29,11,18,0,0,0,0,0.0,0.8483,0,False
+Haryana | Faridabad,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.8483,0,False
+Gujarat | Anand,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8475,0,False
+Haryana | Jhajjar,Haryana,total_bio,29,24,5,0,0,0,0,0.0,0.8473,0,False
+Telangana | Jagitial,Telangana,total_demo,29,28,1,0,0,0,0,0.0,0.8465,0,True
+Jammu And Kashmir | Bandipora,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.8444,0,False
+Madhya Pradesh | Maihar,Madhya Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8444,0,False
+Manipur | Bishnupur,Manipur,total_enroll,29,10,19,0,0,0,0,0.0,0.8444,0,False
+Telangana | Kamareddy,Telangana,total_enroll,29,10,19,0,0,0,0,0.0,0.8444,0,False
+Telangana | Narayanpet,Telangana,total_enroll,29,10,19,0,0,0,0,0.0,0.8444,0,False
+Odisha | Baleshwar,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.8437,0,False
+Tamil Nadu | Namakkal,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.8436,0,False
+Jammu And Kashmir | Doda,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.8425,0,False
+Assam | Dibrugarh,Assam,total_bio,29,24,5,0,0,0,0,0.0,0.8423,0,True
+Telangana | Warangal,Telangana,total_demo,29,28,1,0,0,0,0,0.0,0.8421,0,False
+Gujarat | Bhavnagar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.8411,0,False
+Punjab | Sangrur,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8408,0,False
+West Bengal | Barddhaman,West Bengal,total_bio,29,24,5,0,0,0,0,0.0,0.8405,0,False
+Uttarakhand | Almora,Uttarakhand,total_demo,29,28,1,0,0,0,0,0.0,0.8403,0,False
+Gujarat | Porbandar,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.84,0,False
+West Bengal | Murshidabad,West Bengal,total_enroll,29,11,18,0,0,0,0,0.0,0.84,0,False
+Karnataka | Mysuru,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.8365,0,False
+Madhya Pradesh | Maihar,Madhya Pradesh,total_demo,29,27,2,0,0,0,0,0.0,0.8365,0,True
+Karnataka | Kolar,Karnataka,total_enroll,29,11,18,0,0,0,0,0.0,0.8364,0,False
+Andhra Pradesh | Nalgonda,Andhra Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8359,0,False
+Rajasthan | Rajsamand,Rajasthan,total_bio,29,24,5,0,0,0,0,0.0,0.8354,0,False
+Odisha | Mayurbhanj,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.8351,0,False
+Arunachal Pradesh | Lower Subansiri,Arunachal Pradesh,total_demo,28,20,8,0,0,0,0,0.0,0.835,0,True
+Gujarat | Surat,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8345,0,False
+Uttar Pradesh | Baghpat,Uttar Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.834,0,False
+Jammu And Kashmir | Pulwama,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.8338,0,False
+Himachal Pradesh | Hamirpur,Himachal Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.8336,0,False
+Dadra And Nagar Haveli And Daman And Diu | Dadra and Nagar Haveli,Dadra And Nagar Haveli And Daman And Diu,total_enroll,29,10,19,0,0,0,0,0.0,0.83,0,False
+Delhi | New Delhi,Delhi,total_enroll,29,5,24,0,0,0,0,0.0,0.83,0,False
+Haryana | Sonipat,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.83,0,False
+Madhya Pradesh | Niwari,Madhya Pradesh,total_enroll,29,6,23,0,0,0,0,0.0,0.83,0,False
+Sikkim | South Sikkim,Sikkim,total_enroll,27,6,21,0,0,0,0,0.0,0.83,0,False
+Tripura | Sepahijala,Tripura,total_enroll,29,10,19,0,0,0,0,0.0,0.83,0,False
+Assam | Nalbari,Assam,total_bio,29,24,5,0,0,0,0,0.0,0.8263,0,False
+Assam | Kamrup Metro,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.8258,0,False
+Meghalaya | East Garo Hills,Meghalaya,total_demo,29,25,4,0,0,0,0,0.0,0.8249,0,True
+Andhra Pradesh | Hyderabad,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.8239,0,False
+Andhra Pradesh | Annamayya,Andhra Pradesh,total_enroll,29,10,19,0,0,0,0,0.0,0.8236,0,False
+Punjab | Moga,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.8236,0,False
+Odisha | Balangir,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.8229,0,False
+Rajasthan | Sawai Madhopur,Rajasthan,total_bio,29,24,5,0,0,0,0,0.0,0.8223,0,False
+Bihar | Munger,Bihar,total_demo,29,28,1,0,0,0,0,0.0,0.8219,0,False
+Himachal Pradesh | Kullu,Himachal Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.8218,0,True
+Odisha | Angul,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.8215,0,False
+West Bengal | Bankura,West Bengal,total_enroll,29,11,18,0,0,0,0,0.0,0.8215,0,False
+Kerala | Thrissur,Kerala,total_bio,29,24,5,0,0,0,0,0.0,0.8213,0,False
+Gujarat | Dahod,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.821,0,False
+Kerala | Alappuzha,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.8202,0,False
+Nagaland | Kiphire,Nagaland,total_bio,28,24,4,0,0,0,0,0.0,0.8198,0,True
+Bihar | Sheikhpura,Bihar,total_demo,29,28,1,0,0,0,0,0.0,0.8191,0,False
+Gujarat | Gandhinagar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.819,0,False
+Odisha | Mayurbhanj,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.8178,0,False
+West Bengal | Purba Bardhaman,West Bengal,total_demo,29,28,1,0,0,0,0,0.0,0.8177,0,False
+Karnataka | Dharwad,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.8173,0,False
+Maharashtra | Bhandara,Maharashtra,total_demo,29,28,1,0,0,0,0,0.0,0.8163,0,False
+Manipur | Churachandpur,Manipur,total_enroll,29,11,18,0,0,0,0,0.0,0.816,0,False
+Manipur | Imphal West,Manipur,total_enroll,29,11,18,0,0,0,0,0.0,0.816,0,False
+Odisha | Kendujhar,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.815,0,False
+Haryana | Charkhi Dadri,Haryana,total_demo,29,28,1,0,0,0,0,0.0,0.8143,0,True
+Delhi | New Delhi,Delhi,total_bio,29,24,5,0,0,0,0,0.0,0.8122,0,True
+Jharkhand | Khunti,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.8118,0,False
+Haryana | Panchkula,Haryana,total_bio,29,24,5,0,0,0,0,0.0,0.8113,0,False
+Assam | Charaideo,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.8112,0,True
+Puducherry | Karaikal,Puducherry,total_enroll,29,11,18,0,0,0,0,0.0,0.81,0,False
+Tamil Nadu | Tenkasi,Tamil Nadu,total_enroll,29,10,19,0,0,0,0,0.0,0.81,0,False
+Karnataka | Kodagu,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.8098,0,True
+Assam | Dibrugarh,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.809,0,False
+Manipur | Thoubal,Manipur,total_enroll,29,10,19,0,0,0,0,0.0,0.8086,0,False
+Rajasthan | Sawai Madhopur,Rajasthan,total_demo,29,28,1,0,0,0,0,0.0,0.8067,0,False
+Gujarat | Anand,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.8066,0,False
+Odisha | Khordha,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.8059,0,False
+Jharkhand | Ramgarh,Jharkhand,total_bio,29,24,5,0,0,0,0,0.0,0.8058,0,False
+Kerala | Kannur,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.8052,0,False
+Kerala | Palakkad,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.8051,0,False
+Kerala | Thiruvananthapuram,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.804,0,False
+Chhattisgarh | Koriya,Chhattisgarh,total_enroll,29,10,19,0,0,0,0,0.0,0.8038,0,False
+Gujarat | Patan,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.8038,0,False
+Haryana | Charkhi Dadri,Haryana,total_enroll,29,10,19,0,0,0,0,0.0,0.8038,0,False
+Telangana | Yadadri Bhuvanagiri,Telangana,total_enroll,29,10,19,0,0,0,0,0.0,0.8038,0,False
+Gujarat | Vadodara,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.8003,0,False
+Gujarat | Amreli,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.8,0,False
+Karnataka | Bagalkot,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7995,0,False
+Odisha | Jagatsinghpur,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.7991,0,True
+Jharkhand | Seraikela-Kharsawan,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.799,0,False
+Gujarat | Junagadh,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7982,0,False
+Gujarat | Panchmahals,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.7981,0,False
+Kerala | Idukki,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.7977,0,False
+Gujarat | Mahesana,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7974,0,False
+Karnataka | Chamarajanagar,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7964,0,False
+Gujarat | Botad,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7959,0,True
+Odisha | Jajpur,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.7959,0,False
+Punjab | Faridkot,Punjab,total_bio,29,24,5,0,0,0,0,0.0,0.7959,0,False
+Haryana | Panchkula,Haryana,total_enroll,29,11,18,0,0,0,0,0.0,0.7958,0,False
+Madhya Pradesh | Narsinghpur,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7955,0,False
+Assam | Majuli,Assam,total_bio,29,24,5,0,0,0,0,0.0,0.7954,0,True
+Odisha | Jharsuguda,Odisha,total_bio,29,24,5,0,0,0,0,0.0,0.7949,0,False
+Uttar Pradesh | Etah,Uttar Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7947,0,False
+Gujarat | Bharuch,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.793,0,False
+Arunachal Pradesh | Longding,Arunachal Pradesh,total_demo,27,22,5,0,0,0,0,0.0,0.7926,0,True
+Uttar Pradesh | Ayodhya,Uttar Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7922,0,False
+Jammu And Kashmir | Jammu,Jammu And Kashmir,total_demo,29,28,1,0,0,0,0,0.0,0.7901,0,False
+Arunachal Pradesh | Papum Pare,Arunachal Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.79,0,False
+Arunachal Pradesh | West Siang,Arunachal Pradesh,total_enroll,29,5,24,0,0,0,0,0.0,0.79,0,False
+Assam | Hailakandi,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.79,0,False
+Himachal Pradesh | Kinnaur,Himachal Pradesh,total_enroll,29,8,21,0,0,0,0,0.0,0.79,0,False
+Meghalaya | West Jaintia Hills,Meghalaya,total_enroll,29,11,18,0,0,0,0,0.0,0.79,0,False
+Mizoram | Kolasib,Mizoram,total_enroll,27,5,22,0,0,0,0,0.0,0.79,0,False
+Nagaland | Dimapur,Nagaland,total_enroll,29,8,21,0,0,0,0,0.0,0.79,0,False
+Nagaland | Kiphire,Nagaland,total_enroll,28,8,20,0,0,0,0,0.0,0.79,0,False
+Nagaland | Kohima,Nagaland,total_enroll,29,6,23,0,0,0,0,0.0,0.79,0,False
+Nagaland | Mon,Nagaland,total_enroll,29,9,20,0,0,0,0,0.0,0.79,0,False
+Nagaland | Noklak,Nagaland,total_enroll,25,5,20,0,0,0,0,0.0,0.79,0,False
+Manipur | Chandel,Manipur,total_demo,29,28,1,0,0,0,0,0.0,0.7871,0,True
+Assam | Lakhimpur,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.7865,0,False
+Tamil Nadu | Theni,Tamil Nadu,total_enroll,29,11,18,0,0,0,0,0.0,0.7865,0,False
+Andhra Pradesh | Khammam,Andhra Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7857,0,False
+Karnataka | Tumakuru,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7854,0,False
+Assam | Sivasagar,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.785,0,True
+Odisha | Khordha,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.7849,0,False
+Himachal Pradesh | Solan,Himachal Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7848,0,True
+Assam | West Karbi Anglong,Assam,total_bio,29,23,6,0,0,0,0,0.0,0.7844,0,True
+Assam | Jorhat,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.7841,0,False
+Uttar Pradesh | Etah,Uttar Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7838,0,False
+Gujarat | Narmada,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7832,0,True
+Chhattisgarh | Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,total_demo,29,28,1,0,0,0,0,0.0,0.783,0,True
+Gujarat | Porbandar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7826,0,True
+Manipur | Jiribam,Manipur,total_demo,28,24,4,0,0,0,0,0.0,0.7826,0,True
+Gujarat | Mahisagar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7825,0,True
+Gujarat | Kheda,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.782,0,False
+Uttar Pradesh | Hapur,Uttar Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7805,0,False
+Karnataka | Kodagu,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.78,0,True
+Telangana | Narayanpet,Telangana,total_demo,29,28,1,0,0,0,0,0.0,0.7782,0,True
+Andhra Pradesh | Bapatla,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.778,0,True
+Jharkhand | Koderma,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.778,0,False
+Bihar | Katihar,Bihar,total_demo,29,28,1,0,0,0,0,0.0,0.7779,0,False
+Gujarat | Valsad,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7778,0,False
+Telangana | Hanumakonda,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.7776,0,False
+Karnataka | Uttara Kannada,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7773,0,False
+Gujarat | Surendranagar,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.7766,0,False
+Madhya Pradesh | Anuppur,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7762,0,False
+Karnataka | Bengaluru Rural,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7761,0,False
+Jammu And Kashmir | Samba,Jammu And Kashmir,total_bio,29,24,5,0,0,0,0,0.0,0.7752,0,True
+Karnataka | Yadgir,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7752,0,False
+Maharashtra | Mumbai,Maharashtra,total_bio,29,24,5,0,0,0,0,0.0,0.774,0,False
+Himachal Pradesh | Kinnaur,Himachal Pradesh,total_demo,29,27,2,0,0,0,0,0.0,0.7736,0,True
+Andhra Pradesh | Khammam,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7731,0,False
+Gujarat | Arvalli,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7719,0,True
+Rajasthan | Sikar,Rajasthan,total_demo,29,28,1,0,0,0,0,0.0,0.7713,0,False
+Andhra Pradesh | Annamayya,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7704,0,True
+Karnataka | Dakshina Kannada,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7691,0,False
+Telangana | Narayanpet,Telangana,total_bio,29,23,6,0,0,0,0,0.0,0.769,0,True
+Assam | Cachar,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.7687,0,False
+Jammu And Kashmir | Samba,Jammu And Kashmir,total_demo,29,27,2,0,0,0,0,0.0,0.7677,0,True
+Telangana | Adilabad,Telangana,total_demo,29,28,1,0,0,0,0,0.0,0.7675,0,False
+Arunachal Pradesh | Tirap,Arunachal Pradesh,total_demo,28,27,1,0,0,0,0,0.0,0.7671,0,True
+Odisha | Subarnapur,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.7668,0,True
+Punjab | Amritsar,Punjab,total_enroll,29,11,18,0,0,0,0,0.0,0.7654,0,False
+Uttarakhand | Champawat,Uttarakhand,total_enroll,29,9,20,0,0,0,0,0.0,0.7627,0,False
+Jammu And Kashmir | Kargil,Jammu And Kashmir,total_demo,29,28,1,0,0,0,0,0.0,0.7626,0,True
+Assam | Golaghat,Assam,total_bio,29,24,5,0,0,0,0,0.0,0.7624,0,False
+Punjab | Kapurthala,Punjab,total_demo,29,28,1,0,0,0,0,0.0,0.7617,0,False
+Andhra Pradesh | Karimnagar,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7614,0,True
+Andhra Pradesh | Palnadu,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7605,0,True
+Andhra Pradesh | Karimnagar,Andhra Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7599,0,True
+Karnataka | Shivamogga,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7592,0,False
+Jammu And Kashmir | Leh,Jammu And Kashmir,total_demo,29,27,2,0,0,0,0,0.0,0.7574,0,True
+Karnataka | Mandya,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7572,0,False
+Assam | Jorhat,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.7571,0,False
+Chhattisgarh | Narayanpur,Chhattisgarh,total_enroll,29,9,20,0,0,0,0,0.0,0.7571,0,False
+Chhattisgarh | Sakti,Chhattisgarh,total_bio,29,23,6,0,0,0,0,0.0,0.7566,0,True
+Punjab | Tarn Taran,Punjab,total_demo,29,28,1,0,0,0,0,0.0,0.7564,0,False
+Telangana | Warangal,Telangana,total_bio,29,24,5,0,0,0,0,0.0,0.7564,0,False
+Karnataka | Chikkamagaluru,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7552,0,False
+West Bengal | Uttar Dinajpur,West Bengal,total_bio,29,24,5,0,0,0,0,0.0,0.7549,0,False
+Andhra Pradesh | Alluri Sitharama Raju,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7537,0,True
+Arunachal Pradesh | Lower Subansiri,Arunachal Pradesh,total_bio,28,22,6,0,0,0,0,0.0,0.7518,0,True
+Jharkhand | Palamu,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.7516,0,False
+Rajasthan | Rajsamand,Rajasthan,total_demo,29,28,1,0,0,0,0,0.0,0.7514,0,False
+Kerala | Thrissur,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.7506,0,False
+Odisha | Sambalpur,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.7503,0,False
+Karnataka | Hassan,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7502,0,False
+Andhra Pradesh | Eluru,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.75,0,True
+Himachal Pradesh | Una,Himachal Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7494,0,True
+Assam | Golaghat,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.7493,0,False
+Jammu And Kashmir | Ganderbal,Jammu And Kashmir,total_enroll,29,11,18,0,0,0,0,0.0,0.7492,0,False
+Telangana | Adilabad,Telangana,total_bio,29,24,5,0,0,0,0,0.0,0.7492,0,False
+Karnataka | Chikkaballapur,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7488,0,False
+Arunachal Pradesh | Kra Daadi,Arunachal Pradesh,total_bio,25,19,6,0,0,0,0,0.0,0.7477,0,True
+Chhattisgarh | Dantewada,Chhattisgarh,total_demo,29,28,1,0,0,0,0,0.0,0.7475,0,True
+Lakshadweep | Lakshadweep,Lakshadweep,total_demo,29,27,2,0,0,0,0,0.0,0.7472,0,True
+Arunachal Pradesh | Anjaw,Arunachal Pradesh,total_demo,27,19,8,0,0,0,0,0.0,0.7459,0,True
+Punjab | Hoshiarpur,Punjab,total_demo,29,28,1,0,0,0,0,0.0,0.7459,0,False
+Rajasthan | Karauli,Rajasthan,total_demo,29,28,1,0,0,0,0,0.0,0.7454,0,False
+Gujarat | Bhavnagar,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.745,0,False
+Gujarat | Surendranagar,Gujarat,total_demo,29,28,1,0,0,0,0,0.0,0.7449,0,False
+Assam | Goalpara,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.7419,0,False
+Bihar | Buxar,Bihar,total_demo,29,28,1,0,0,0,0,0.0,0.7419,0,False
+Mizoram | Serchhip,Mizoram,total_demo,27,21,6,0,0,0,0,0.0,0.7419,0,True
+Tamil Nadu | Ranipet,Tamil Nadu,total_demo,29,28,1,0,0,0,0,0.0,0.7413,0,True
+Karnataka | Raichur,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7403,0,False
+Karnataka | Bagalkot,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7399,0,False
+Telangana | Komaram Bheem,Telangana,total_bio,29,24,5,0,0,0,0,0.0,0.7378,0,True
+Tamil Nadu | Mayiladuthurai,Tamil Nadu,total_bio,29,24,5,0,0,0,0,0.0,0.7375,0,True
+Karnataka | Dakshina Kannada,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7338,0,False
+Andhra Pradesh | Sri Potti Sriramulu Nellore,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7335,0,False
+Meghalaya | South West Khasi Hills,Meghalaya,total_bio,29,22,7,0,0,0,0,0.0,0.7328,0,True
+Jharkhand | Giridih,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.7304,0,False
+Andhra Pradesh | Nalgonda,Andhra Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.73,0,False
+Arunachal Pradesh | East Siang,Arunachal Pradesh,total_enroll,28,6,22,0,0,0,0,0.0,0.73,0,False
+Arunachal Pradesh | Tirap,Arunachal Pradesh,total_enroll,28,3,25,0,0,0,0,0.0,0.73,0,False
+Assam | Sribhumi,Assam,total_enroll,29,7,22,0,0,0,0,0.0,0.73,0,False
+Madhya Pradesh | Pandhurna,Madhya Pradesh,total_enroll,29,4,25,0,0,0,0,0.0,0.73,0,False
+Mizoram | Mamit,Mizoram,total_enroll,29,9,20,0,0,0,0,0.0,0.73,0,False
+Nagaland | Tuensang,Nagaland,total_enroll,29,8,21,0,0,0,0,0.0,0.73,0,False
+Nagaland | Zunheboto,Nagaland,total_enroll,29,6,23,0,0,0,0,0.0,0.73,0,False
+Telangana | Suryapet,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.73,0,False
+Telangana | Warangal Urban,Telangana,total_enroll,29,9,20,0,0,0,0,0.0,0.73,0,False
+Uttarakhand | Bageshwar,Uttarakhand,total_enroll,29,11,18,0,0,0,0,0.0,0.73,0,False
+Arunachal Pradesh | Longding,Arunachal Pradesh,total_bio,27,20,7,0,0,0,0,0.0,0.7294,0,True
+Jammu And Kashmir | Reasi,Jammu And Kashmir,total_demo,29,28,1,0,0,0,0,0.0,0.7269,0,True
+Kerala | Pathanamthitta,Kerala,total_demo,29,28,1,0,0,0,0,0.0,0.7267,0,False
+Andhra Pradesh | Parvathipuram Manyam,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7258,0,True
+Andhra Pradesh | Adilabad,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.7243,0,False
+Jammu And Kashmir | Udhampur,Jammu And Kashmir,total_demo,29,28,1,0,0,0,0,0.0,0.7224,0,True
+Karnataka | Davanagere,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7212,0,False
+Madhya Pradesh | Sehore,Madhya Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7203,0,False
+Jharkhand | Dhanbad,Jharkhand,total_demo,29,28,1,0,0,0,0,0.0,0.7178,0,False
+Karnataka | Koppal,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7174,0,False
+Meghalaya | North Garo Hills,Meghalaya,total_demo,28,26,2,0,0,0,0,0.0,0.7171,0,True
+Meghalaya | South Garo Hills,Meghalaya,total_enroll,26,6,20,0,0,0,0,0.0,0.7162,0,False
+Himachal Pradesh | Shimla,Himachal Pradesh,total_enroll,29,11,18,0,0,0,0,0.0,0.7144,0,False
+Himachal Pradesh | Hamirpur,Himachal Pradesh,total_demo,29,28,1,0,0,0,0,0.0,0.7132,0,True
+Karnataka | Uttara Kannada,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7119,0,False
+Assam | Hailakandi,Assam,total_demo,29,28,1,0,0,0,0,0.0,0.7117,0,False
+Sikkim | North Sikkim,Sikkim,total_bio,26,18,8,0,0,0,0,0.0,0.7112,0,True
+Tripura | Khowai,Tripura,total_enroll,29,10,19,0,0,0,0,0.0,0.709,0,False
+Odisha | Jagatsinghpur,Odisha,total_demo,29,28,1,0,0,0,0,0.0,0.7081,0,True
+Karnataka | Chitradurga,Karnataka,total_demo,29,28,1,0,0,0,0,0.0,0.7059,0,False
+Karnataka | Tumakuru,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7045,0,False
+West Bengal | Alipurduar,West Bengal,total_bio,29,24,5,0,0,0,0,0.0,0.7036,0,True
+Karnataka | Vijayapura,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.7028,0,False
+Jharkhand | Jamtara,Jharkhand,total_enroll,29,10,19,0,0,0,0,0.0,0.7025,0,False
+Meghalaya | East Garo Hills,Meghalaya,total_bio,29,16,13,0,0,0,0,0.0,0.7014,0,True
+Meghalaya | East Jaintia Hills,Meghalaya,total_bio,29,19,10,0,0,0,0,0.0,0.701,0,True
+Arunachal Pradesh | Tirap,Arunachal Pradesh,total_bio,28,19,9,0,0,0,0,0.0,0.6999,0,True
+Karnataka | Chikkamagaluru,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6973,0,False
+Karnataka | Chitradurga,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6972,0,False
+Arunachal Pradesh | Tawang,Arunachal Pradesh,total_enroll,29,4,25,0,0,0,0,0.0,0.6958,0,False
+Madhya Pradesh | Mauganj,Madhya Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.6952,0,True
+Karnataka | Shivamogga,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6951,0,False
+Assam | Kamrup Metro,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.6917,0,False
+Andhra Pradesh | Nalgonda,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.6911,0,False
+Jharkhand | Pakur,Jharkhand,total_enroll,29,11,18,0,0,0,0,0.0,0.6877,0,False
+Karnataka | Mandya,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6834,0,False
+Karnataka | Udupi,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.683,0,False
+West Bengal | Paschim Bardhaman,West Bengal,total_demo,29,27,2,0,0,0,0,0.0,0.6808,0,False
+Madhya Pradesh | Niwari,Madhya Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.68,0,True
+Andhra Pradesh | Medak,Andhra Pradesh,total_bio,29,24,5,0,0,0,0,0.0,0.6771,0,False
+Manipur | Jiribam,Manipur,total_bio,28,21,7,0,0,0,0,0.0,0.6759,0,True
+Karnataka | Yadgir,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6745,0,False
+Gujarat | Kheda,Gujarat,total_enroll,29,11,18,0,0,0,0,0.0,0.6712,0,False
+Meghalaya | South Garo Hills,Meghalaya,total_bio,26,15,11,0,0,0,0,0.0,0.6694,0,True
+Karnataka | Ramanagara,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6692,0,False
+Jammu And Kashmir | Leh,Jammu And Kashmir,total_bio,29,24,5,0,0,0,0,0.0,0.6674,0,True
+Chhattisgarh | Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,total_bio,29,22,7,0,0,0,0,0.0,0.6639,0,True
+Karnataka | Hassan,Karnataka,total_bio,29,24,5,0,0,0,0,0.0,0.6414,0,False
+Arunachal Pradesh | East Kameng,Arunachal Pradesh,total_enroll,28,2,26,0,0,0,0,0.0,0.64,0,False
+Arunachal Pradesh | Longding,Arunachal Pradesh,total_enroll,27,4,23,0,0,0,0,0.0,0.64,0,False
+Arunachal Pradesh | Lower Subansiri,Arunachal Pradesh,total_enroll,28,4,24,0,0,0,0,0.0,0.64,0,False
+Dadra And Nagar Haveli And Daman And Diu | Diu,Dadra And Nagar Haveli And Daman And Diu,total_enroll,29,6,23,0,0,0,0,0.0,0.64,0,False
+Manipur | Jiribam,Manipur,total_enroll,28,7,21,0,0,0,0,0.0,0.64,0,False
+Manipur | Kakching,Manipur,total_enroll,28,3,25,0,0,0,0,0.0,0.64,0,False
+Meghalaya | East Jaintia Hills,Meghalaya,total_enroll,29,8,21,0,0,0,0,0.0,0.64,0,False
+Mizoram | Champhai,Mizoram,total_enroll,29,9,20,0,0,0,0,0.0,0.64,0,False
+Telangana | Mulugu,Telangana,total_enroll,29,11,18,0,0,0,0,0.0,0.6392,0,False
+Gujarat | Tapi,Gujarat,total_enroll,29,10,19,0,0,0,0,0.0,0.6324,0,False
+Arunachal Pradesh | Anjaw,Arunachal Pradesh,total_bio,27,18,9,0,0,0,0,0.0,0.6183,0,True
+West Bengal | Jhargram,West Bengal,total_demo,29,27,2,0,0,0,0,0.0,0.6078,0,True
+Assam | Charaideo,Assam,total_bio,29,24,5,0,0,0,0,0.0,0.6075,0,True
+Arunachal Pradesh | West Kameng,Arunachal Pradesh,total_enroll,29,9,20,0,0,0,0,0.0,0.59,0,False
+Meghalaya | East Garo Hills,Meghalaya,total_enroll,29,6,23,0,0,0,0,0.0,0.5767,0,False
+Himachal Pradesh | Lahaul and Spiti,Himachal Pradesh,total_enroll,29,3,26,0,0,0,0,0.0,0.5686,0,False
+Nagaland | Wokha,Nagaland,total_enroll,29,6,23,0,0,0,0,0.0,0.5686,0,False
+Assam | Dima Hasao,Assam,total_enroll,29,11,18,0,0,0,0,0.0,0.5358,0,False
+Arunachal Pradesh | Kra Daadi,Arunachal Pradesh,total_enroll,25,2,23,0,0,0,0,0.0,0.51,0,False
+Arunachal Pradesh | Upper Subansiri,Arunachal Pradesh,total_enroll,28,3,25,0,0,0,0,0.0,0.51,0,False
+Dadra And Nagar Haveli And Daman And Diu | Daman,Dadra And Nagar Haveli And Daman And Diu,total_enroll,29,7,22,0,0,0,0,0.0,0.51,0,False
+Nagaland | Mokokchung,Nagaland,total_enroll,29,5,24,0,0,0,0,0.0,0.51,0,False
+Arunachal Pradesh | Lohit,Arunachal Pradesh,total_enroll,29,4,25,0,0,0,0,0.0,0.4823,0,False
+Nagaland | Phek,Nagaland,total_enroll,27,2,25,0,0,0,0,0.0,0.3974,0,False
+Andaman And Nicobar Islands | Andamans,Andaman And Nicobar Islands,total_enroll,28,2,26,0,0,0,0,0.0,0.29,0,False
+Arunachal Pradesh | Anjaw,Arunachal Pradesh,total_enroll,27,1,26,0,0,0,0,0.0,0.29,0,False
+Mizoram | Serchhip,Mizoram,total_enroll,27,2,25,0,0,0,0,0.0,0.29,0,False
+Nagaland | Longleng,Nagaland,total_enroll,28,3,25,0,0,0,0,0.0,0.29,0,False
+Nagaland | Peren,Nagaland,total_enroll,29,2,27,0,0,0,0,0.0,0.29,0,False
+Sikkim | North Sikkim,Sikkim,total_enroll,26,2,24,0,0,0,0,0.0,0.29,0,False
+Tamil Nadu | Ranipet,Tamil Nadu,total_enroll,29,8,21,0,0,0,0,0.0,0.29,0,False
+Arunachal Pradesh | Siang,Arunachal Pradesh,total_enroll,27,0,27,0,0,0,0,0.0,,0,False
+Arunachal Pradesh | Upper Siang,Arunachal Pradesh,total_enroll,28,0,28,0,0,0,0,0.0,,0,False

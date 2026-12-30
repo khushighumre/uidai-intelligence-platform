@@ -1,0 +1,544 @@
+{
+  "phase": "6.6",
+  "inv1_missing_enrolment_20_days": {
+    "district_dec_missing_enrolment_rows": 13830,
+    "district_dec_enrolment_false_alerts": 0,
+    "district_dec_enrolment_zero_coercions": 0,
+    "dec_unobserved_cross_to_enroll_non_nan": 0,
+    "state_dec_missing_enrolment_calendar_days": 20
+  },
+  "inv2_state_iforest": {
+    "model_version": "state__state_dual_update__iforest_c0p02_s42_v1",
+    "frozen_offset": -0.5916,
+    "frozen_anomaly_score_threshold": 0.5916,
+    "dec_scorable_rows": 899,
+    "dec_unscorable_rows": 145,
+    "dec_binary_flagged_count": 82,
+    "dec_q50": 0.3976,
+    "dec_q95": 0.6189,
+    "dec_q98": 0.6385,
+    "dec_max": 0.6718,
+    "dec_min_decision_function": -0.0801,
+    "top_dec_state_if_rows": [
+      {
+        "geography_id": "Rajasthan",
+        "observation_date": "2025-12-18",
+        "anomaly_score": 0.6717666387557983,
+        "decision_function_score": -0.08014494925737381,
+        "binary_anomaly_indicator": true
+      },
+      {
+        "geography_id": "Arunachal Pradesh",
+        "observation_date": "2025-12-18",
+        "anomaly_score": 0.6667619943618774,
+        "decision_function_score": -0.07514028996229172,
+        "binary_anomaly_indicator": true
+      },
+      {
+        "geography_id": "Chandigarh",
+        "observation_date": "2025-12-18",
+        "anomaly_score": 0.6662569046020508,
+        "decision_function_score": -0.07463521510362625,
+        "binary_anomaly_indicator": true
+      },
+      {
+        "geography_id": "Bihar",
+        "observation_date": "2025-12-18",
+        "anomaly_score": 0.6628207564353943,
+        "decision_function_score": -0.07119905203580856,
+        "binary_anomaly_indicator": true
+      },
+      {
+        "geography_id": "Chhattisgarh",
+        "observation_date": "2025-12-18",
+        "anomaly_score": 0.6606531739234924,
+        "decision_function_score": -0.06903146207332611,
+        "binary_anomaly_indicator": true
+      }
+    ]
+  },
+  "inv3_two_window_detector": {
+    "total_bio": {
+      "tw_scorable": 15948,
+      "tw_triggered": 1233,
+      "tw_solo_triggered_without_other": 1082,
+      "tw_corroborated_with_other": 151,
+      "tw_in_high_or_critical": 23
+    },
+    "total_demo": {
+      "tw_scorable": 21003,
+      "tw_triggered": 378,
+      "tw_solo_triggered_without_other": 257,
+      "tw_corroborated_with_other": 121,
+      "tw_in_high_or_critical": 9
+    },
+    "total_enroll": {
+      "tw_scorable": 684,
+      "tw_triggered": 0,
+      "tw_solo_triggered_without_other": 0,
+      "tw_corroborated_with_other": 0,
+      "tw_in_high_or_critical": 0
+    }
+  },
+  "inv4_nov_vs_dec_hc_rates": [
+    {
+      "period": "nov_val",
+      "geography_level": "district",
+      "target_name": "total_bio",
+      "scorable_rows": 8313,
+      "watch_count": 515,
+      "high_count": 11,
+      "critical_count": 8,
+      "high_critical_rate_pct": 0.23
+    },
+    {
+      "period": "nov_val",
+      "geography_level": "district",
+      "target_name": "total_demo",
+      "scorable_rows": 11301,
+      "watch_count": 757,
+      "high_count": 14,
+      "critical_count": 9,
+      "high_critical_rate_pct": 0.2
+    },
+    {
+      "period": "nov_val",
+      "geography_level": "district",
+      "target_name": "total_enroll",
+      "scorable_rows": 8171,
+      "watch_count": 722,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    },
+    {
+      "period": "nov_val",
+      "geography_level": "state",
+      "target_name": "total_bio",
+      "scorable_rows": 396,
+      "watch_count": 19,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    },
+    {
+      "period": "nov_val",
+      "geography_level": "state",
+      "target_name": "total_demo",
+      "scorable_rows": 540,
+      "watch_count": 33,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    },
+    {
+      "period": "nov_val",
+      "geography_level": "state",
+      "target_name": "total_enroll",
+      "scorable_rows": 395,
+      "watch_count": 47,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "district",
+      "target_name": "total_bio",
+      "scorable_rows": 18297,
+      "watch_count": 2493,
+      "high_count": 26,
+      "critical_count": 35,
+      "high_critical_rate_pct": 0.33
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "district",
+      "target_name": "total_demo",
+      "scorable_rows": 21013,
+      "watch_count": 3757,
+      "high_count": 21,
+      "critical_count": 16,
+      "high_critical_rate_pct": 0.18
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "district",
+      "target_name": "total_enroll",
+      "scorable_rows": 7913,
+      "watch_count": 827,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "state",
+      "target_name": "total_bio",
+      "scorable_rows": 900,
+      "watch_count": 182,
+      "high_count": 4,
+      "critical_count": 14,
+      "high_critical_rate_pct": 2.0
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "state",
+      "target_name": "total_demo",
+      "scorable_rows": 1007,
+      "watch_count": 191,
+      "high_count": 3,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.3
+    },
+    {
+      "period": "dec_holdout",
+      "geography_level": "state",
+      "target_name": "total_enroll",
+      "scorable_rows": 391,
+      "watch_count": 34,
+      "high_count": 0,
+      "critical_count": 0,
+      "high_critical_rate_pct": 0.0
+    }
+  ],
+  "inv5_low_volume_share": {
+    "total_bio": {
+      "scorable_low_vol_rows": 3788,
+      "scorable_standard_vol_rows": 14509,
+      "hc_in_low_vol": 8,
+      "hc_rate_low_vol_pct": 0.21,
+      "hc_in_standard_vol": 53,
+      "hc_rate_standard_vol_pct": 0.37
+    },
+    "total_demo": {
+      "scorable_low_vol_rows": 4849,
+      "scorable_standard_vol_rows": 16164,
+      "hc_in_low_vol": 15,
+      "hc_rate_low_vol_pct": 0.31,
+      "hc_in_standard_vol": 22,
+      "hc_rate_standard_vol_pct": 0.14
+    },
+    "total_enroll": {
+      "scorable_low_vol_rows": 518,
+      "scorable_standard_vol_rows": 7395,
+      "hc_in_low_vol": 0,
+      "hc_rate_low_vol_pct": 0.0,
+      "hc_in_standard_vol": 0,
+      "hc_rate_standard_vol_pct": 0.0
+    }
+  },
+  "inv6_quality_and_geo": {
+    "dec_district_directional_conflicts": 15,
+    "dec_district_hc_with_multi_state_pincode_flag": 10,
+    "dec_multi_district_state_events_count": 3,
+    "dec_persistent_regional_shift_rows": 117,
+    "top_multi_district_events": [
+      {
+        "observation_date": "2025-12-23",
+        "state": "Bihar",
+        "target_name": "total_bio",
+        "scorable_district_count": 8,
+        "high_or_critical_district_count": 3,
+        "high_critical_district_share": 0.375,
+        "state_direct_severity_tier": "CRITICAL"
+      },
+      {
+        "observation_date": "2025-12-23",
+        "state": "Maharashtra",
+        "target_name": "total_bio",
+        "scorable_district_count": 12,
+        "high_or_critical_district_count": 8,
+        "high_critical_district_share": 0.6667,
+        "state_direct_severity_tier": "CRITICAL"
+      },
+      {
+        "observation_date": "2025-12-23",
+        "state": "Tamil Nadu",
+        "target_name": "total_bio",
+        "scorable_district_count": 29,
+        "high_or_critical_district_count": 10,
+        "high_critical_district_share": 0.3448,
+        "state_direct_severity_tier": "CRITICAL"
+      }
+    ],
+    "top_districts_bio_demo": [
+      {
+        "geography_id": "Mizoram | Aizawl",
+        "parent_state": "Mizoram",
+        "target_name": "total_demo",
+        "total_rows": 29,
+        "scorable_rows": 28,
+        "not_scorable_rows": 1,
+        "watch_count": 7,
+        "high_count": 1,
+        "critical_count": 3,
+        "high_or_critical_count": 4,
+        "high_critical_rate_pct": 14.29,
+        "max_combined_score": 0.9161,
+        "max_persistence_streak_days": 6,
+        "low_volume_district": true
+      },
+      {
+        "geography_id": "Jammu And Kashmir | Anantnag",
+        "parent_state": "Jammu And Kashmir",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 25,
+        "not_scorable_rows": 4,
+        "watch_count": 5,
+        "high_count": 0,
+        "critical_count": 4,
+        "high_or_critical_count": 4,
+        "high_critical_rate_pct": 16.0,
+        "max_combined_score": 0.9592,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Nagaland | Tuensang",
+        "parent_state": "Nagaland",
+        "target_name": "total_demo",
+        "total_rows": 29,
+        "scorable_rows": 26,
+        "not_scorable_rows": 3,
+        "watch_count": 6,
+        "high_count": 1,
+        "critical_count": 2,
+        "high_or_critical_count": 3,
+        "high_critical_rate_pct": 11.54,
+        "max_combined_score": 0.9126,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": true
+      },
+      {
+        "geography_id": "Tamil Nadu | Madurai",
+        "parent_state": "Tamil Nadu",
+        "target_name": "total_demo",
+        "total_rows": 29,
+        "scorable_rows": 28,
+        "not_scorable_rows": 1,
+        "watch_count": 20,
+        "high_count": 1,
+        "critical_count": 1,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 7.14,
+        "max_combined_score": 0.9671,
+        "max_persistence_streak_days": 20,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Mizoram | Lawngtlai",
+        "parent_state": "Mizoram",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 24,
+        "not_scorable_rows": 5,
+        "watch_count": 12,
+        "high_count": 1,
+        "critical_count": 1,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 8.33,
+        "max_combined_score": 0.9151,
+        "max_persistence_streak_days": 4,
+        "low_volume_district": true
+      },
+      {
+        "geography_id": "Tripura | West Tripura",
+        "parent_state": "Tripura",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 25,
+        "not_scorable_rows": 4,
+        "watch_count": 10,
+        "high_count": 2,
+        "critical_count": 0,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 8.0,
+        "max_combined_score": 0.9632,
+        "max_persistence_streak_days": 6,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Madhya Pradesh | Indore",
+        "parent_state": "Madhya Pradesh",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 25,
+        "not_scorable_rows": 4,
+        "watch_count": 9,
+        "high_count": 0,
+        "critical_count": 2,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 8.0,
+        "max_combined_score": 0.955,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Nagaland | Zunheboto",
+        "parent_state": "Nagaland",
+        "target_name": "total_demo",
+        "total_rows": 29,
+        "scorable_rows": 25,
+        "not_scorable_rows": 4,
+        "watch_count": 8,
+        "high_count": 2,
+        "critical_count": 0,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 8.0,
+        "max_combined_score": 0.903,
+        "max_persistence_streak_days": 3,
+        "low_volume_district": true
+      },
+      {
+        "geography_id": "Rajasthan | Ajmer",
+        "parent_state": "Rajasthan",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 26,
+        "not_scorable_rows": 3,
+        "watch_count": 7,
+        "high_count": 1,
+        "critical_count": 1,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 7.69,
+        "max_combined_score": 0.9291,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Tamil Nadu | Tiruvallur",
+        "parent_state": "Tamil Nadu",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 26,
+        "not_scorable_rows": 3,
+        "watch_count": 6,
+        "high_count": 1,
+        "critical_count": 1,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 7.69,
+        "max_combined_score": 0.9532,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Maharashtra | Satara",
+        "parent_state": "Maharashtra",
+        "target_name": "total_bio",
+        "total_rows": 29,
+        "scorable_rows": 26,
+        "not_scorable_rows": 3,
+        "watch_count": 6,
+        "high_count": 1,
+        "critical_count": 1,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 7.69,
+        "max_combined_score": 0.9322,
+        "max_persistence_streak_days": 5,
+        "low_volume_district": false
+      },
+      {
+        "geography_id": "Meghalaya | West Garo Hills",
+        "parent_state": "Meghalaya",
+        "target_name": "total_demo",
+        "total_rows": 29,
+        "scorable_rows": 28,
+        "not_scorable_rows": 1,
+        "watch_count": 6,
+        "high_count": 2,
+        "critical_count": 0,
+        "high_or_critical_count": 2,
+        "high_critical_rate_pct": 7.14,
+        "max_combined_score": 0.8582,
+        "max_persistence_streak_days": 6,
+        "low_volume_district": true
+      }
+    ]
+  },
+  "december_spearman_agreement": {
+    "total_bio": {
+      "n_common": 15787,
+      "spearman": {
+        "rolling_mad_score": {
+          "rolling_mad_score": 1.0,
+          "weekday_mad_score": 0.4154,
+          "cusum_score": 0.4514,
+          "two_window_score": -0.0141,
+          "iforest_anomaly_score": 0.4678
+        },
+        "weekday_mad_score": {
+          "rolling_mad_score": 0.4154,
+          "weekday_mad_score": 1.0,
+          "cusum_score": 0.2094,
+          "two_window_score": 0.0463,
+          "iforest_anomaly_score": 0.1735
+        },
+        "cusum_score": {
+          "rolling_mad_score": 0.4514,
+          "weekday_mad_score": 0.2094,
+          "cusum_score": 1.0,
+          "two_window_score": 0.0918,
+          "iforest_anomaly_score": 0.3662
+        },
+        "two_window_score": {
+          "rolling_mad_score": -0.0141,
+          "weekday_mad_score": 0.0463,
+          "cusum_score": 0.0918,
+          "two_window_score": 1.0,
+          "iforest_anomaly_score": 0.206
+        },
+        "iforest_anomaly_score": {
+          "rolling_mad_score": 0.4678,
+          "weekday_mad_score": 0.1735,
+          "cusum_score": 0.3662,
+          "two_window_score": 0.206,
+          "iforest_anomaly_score": 1.0
+        }
+      }
+    },
+    "total_demo": {
+      "n_common": 18104,
+      "spearman": {
+        "rolling_mad_score": {
+          "rolling_mad_score": 1.0,
+          "weekday_mad_score": 0.4387,
+          "cusum_score": 0.2047,
+          "two_window_score": -0.0011,
+          "iforest_anomaly_score": 0.245
+        },
+        "weekday_mad_score": {
+          "rolling_mad_score": 0.4387,
+          "weekday_mad_score": 1.0,
+          "cusum_score": 0.0525,
+          "two_window_score": -0.009,
+          "iforest_anomaly_score": 0.1591
+        },
+        "cusum_score": {
+          "rolling_mad_score": 0.2047,
+          "weekday_mad_score": 0.0525,
+          "cusum_score": 1.0,
+          "two_window_score": 0.2283,
+          "iforest_anomaly_score": 0.3177
+        },
+        "two_window_score": {
+          "rolling_mad_score": -0.0011,
+          "weekday_mad_score": -0.009,
+          "cusum_score": 0.2283,
+          "two_window_score": 1.0,
+          "iforest_anomaly_score": 0.1871
+        },
+        "iforest_anomaly_score": {
+          "rolling_mad_score": 0.245,
+          "weekday_mad_score": 0.1591,
+          "cusum_score": 0.3177,
+          "two_window_score": 0.1871,
+          "iforest_anomaly_score": 1.0
+        }
+      }
+    }
+  },
+  "runtime_seconds": 132.1,
+  "peak_traced_mb": 507.76
+}

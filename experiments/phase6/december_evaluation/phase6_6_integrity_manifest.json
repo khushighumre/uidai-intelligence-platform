@@ -1,0 +1,49 @@
+{
+  "phase": "6.6",
+  "generated_utc": "2026-12-30T18:37:34.402232+00:00",
+  "preflight_status": "PASSED",
+  "no_refit_verified": true,
+  "frozen_policy_version": "1.0.0",
+  "evaluation_window": [
+    "2025-12-01",
+    "2025-12-31"
+  ],
+  "causal_history_context_window": [
+    "2025-09-01",
+    "2025-11-30"
+  ],
+  "artifact_checksums": {
+    "configs/phase6/phase6_5_anomaly_calibration.yaml": "c42ff55d141df3e93bd4fc305510a0175e52da0ca8e3ce02cac81d767445113b",
+    "experiments/phase6/calibration/phase6_5_calibration_reference.json": "8c529616530d0fef37870569346b79706d389ebbc0a4aa9b694f08695ee6e228",
+    "experiments/phase6/anomaly_models/anomaly_model_experiment_manifest.json": "66a6604cf82210f11f7223cfb6da5501520b16a4a062a25bbf41fa6977ba34ed",
+    "experiments/phase6/anomaly_models/district__dual_update_core__iforest_c0p02_s42_v1.joblib": "d9718a9093e529a46953c1f70c146c40aff5ac54631f06f6bd8922e99214fe91",
+    "experiments/phase6/anomaly_models/state__state_dual_update__iforest_c0p02_s42_v1.joblib": "ae0385385ef17f59284099a607ff1a2b05cfb6c394dd7147eb1c06b93cea0f2d",
+    "configs/phase5_5_decision_policy.yaml": "379e23fac4441dbe23cc96acb587a9bd03555fc5c0a5d41af81f731edaed514d",
+    "experiments/phase5/ml/ml_validation_selection_manifest.json": "5bb71db6c823f35d6009daf65d3715c69e1b25a5c43414d3b785f8d3c4ac9d5b"
+  },
+  "protected_phase6_source_hashes": {
+    "src/anomaly_detection/__init__.py": "eaaa89f45833479677e324131f97caf51104f03b8dc851616a9eba08df32edf9",
+    "src/anomaly_detection/data_prep.py": "104fc0adfe3dab1f072512e4ce094246431392201fb0c16854f57e76866aee9b",
+    "src/anomaly_detection/feature_builder.py": "ea78457dca78fb6f4bd75dfef0dc22d0117cccfa8fe4edc6b08136b8726bead3",
+    "src/anomaly_detection/statistical_detectors.py": "b3d731c30eb72050961101ab2f9d5c2f2ae68b0de6ba4f87ca746f7e050e78c0",
+    "src/anomaly_detection/ml_detectors.py": "47ced20b8422e505392124d1eeecfbca727369714e1558bc4113bda33136191d",
+    "src/anomaly_detection/calibration.py": "513cc98dc1acfec3e76e528f3261ae535e23e38a447c5ac65f77cc7fdbea30e9",
+    "src/anomaly_detection/scoring.py": "9d8b3354ae827528f9997f71c339ec16896695cef2aa2243bdb4eca9e03fd8fd",
+    "src/anomaly_detection/severity.py": "3b304d9a379c38f2cba757e47976351ab94586c8bc7b761877883e1aa087ad6f",
+    "src/anomaly_detection/geo_aggregator.py": "50caf3012e0dc22537537276d08733604065395b98cb62f2c6849d73784cc449"
+  },
+  "execution_runtime_seconds": 132.1,
+  "peak_traced_mb": 507.76,
+  "outputs_generated": [
+    "phase6_6_integrity_manifest.json",
+    "phase6_6_source_coverage.csv",
+    "phase6_6_detector_summary.csv",
+    "phase6_6_severity_summary.csv",
+    "phase6_6_geographic_rollup.csv",
+    "phase6_6_district_geographic_rollup.csv",
+    "phase6_6_december_daily_pattern.csv",
+    "phase6_6_special_investigations.json"
+  ],
+  "production_active": false,
+  "ground_truth_labels_available": false
+}

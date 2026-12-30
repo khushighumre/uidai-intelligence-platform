@@ -1,0 +1,13 @@
+period,geography_level,target_name,total_rows,scorable_rows,scorable_pct,not_scorable_rows,normal_count,watch_count,high_count,critical_count,high_critical_combined_count,high_critical_rate_pct
+nov_val,district,total_bio,11365,8313,73.15,3052,7779,515,11,8,19,0.23
+nov_val,district,total_demo,11365,11301,99.44,64,10521,757,14,9,23,0.2
+nov_val,district,total_enroll,11365,8171,71.9,3194,7449,722,0,0,0,0.0
+nov_val,state,total_bio,540,396,73.33,144,377,19,0,0,0,0.0
+nov_val,state,total_demo,540,540,100.0,0,507,33,0,0,0,0.0
+nov_val,state,total_enroll,540,395,73.15,145,348,47,0,0,0,0.0
+dec_holdout,district,total_bio,21967,18297,83.29,3670,15743,2493,26,35,61,0.33
+dec_holdout,district,total_demo,21967,21013,95.66,954,17219,3757,21,16,37,0.18
+dec_holdout,district,total_enroll,21967,7913,36.02,14054,7086,827,0,0,0,0.0
+dec_holdout,state,total_bio,1044,900,86.21,144,700,182,4,14,18,2.0
+dec_holdout,state,total_demo,1044,1007,96.46,37,813,191,3,0,3,0.3
+dec_holdout,state,total_enroll,1044,391,37.45,653,357,34,0,0,0,0.0
