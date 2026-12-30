@@ -1,0 +1,86 @@
+phase: '6.5'
+version: 1.0.0
+december_data_accessed: false
+held_out_december_protocol:
+  window:
+  - '2025-12-01'
+  - '2025-12-31'
+  calibration_locked: true
+  enrolment_december_safeguard: Mask total_enroll and cross_to_enroll detectors whenever
+    enrolment_observed == False (20/31 missing Dec days); never coerce unobserved
+    enrolment to 0.0.
+  frozen_models:
+    district: district__dual_update_core__iforest_c0p02_s42_v1.joblib
+    district_sha256: d9718a9093e529a46953c1f70c146c40aff5ac54631f06f6bd8922e99214fe91
+    state: state__state_dual_update__iforest_c0p02_s42_v1.joblib
+    state_sha256: ae0385385ef17f59284099a607ff1a2b05cfb6c394dd7147eb1c06b93cea0f2d
+chronological_splits:
+  calibration_train:
+  - '2025-09-01'
+  - '2025-11-09'
+  calibration_settled_ref:
+  - '2025-10-01'
+  - '2025-11-09'
+  validation:
+  - '2025-11-10'
+  - '2025-11-29'
+  held_out_locked:
+  - '2025-12-01'
+  - '2025-12-31'
+detector_thresholds:
+  watch_percentile: 0.95
+  high_percentile: 0.98
+  critical_percentile: 0.99
+  watch_min_abs_floors:
+    rolling_median_mad: 3.0
+    weekday_stratified_mad: 5.0
+    cusum_persistent_shift: 4.5
+    two_window_median_shift: 1.25
+  high_min_abs_floors:
+    rolling_median_mad: 4.0
+    weekday_stratified_mad: 10.0
+    cusum_persistent_shift: 7.0
+    two_window_median_shift: 1.65
+  critical_min_abs_floors:
+    rolling_median_mad: 5.5
+    weekday_stratified_mad: 20.0
+    cusum_persistent_shift: 12.0
+    two_window_median_shift: 2.25
+  iforest_high_respects_frozen_offset: true
+pillar_fusion:
+  weights:
+    point: 0.4
+    shift: 0.3
+    multivariate: 0.3
+  point_subweights:
+    rolling_median_mad: 0.7
+    weekday_stratified_mad: 0.3
+  shift_subweights:
+    cusum_persistent_shift: 0.65
+    two_window_median_shift: 0.35
+  pillar_trigger_percentile: 0.95
+severity_rules:
+  tiers:
+  - NOT_SCORABLE
+  - NORMAL
+  - WATCH
+  - HIGH
+  - CRITICAL
+  watch_combined_threshold: 0.93
+  high_combined_threshold: 0.96
+  high_single_pillar_combined_threshold: 0.985
+  critical_combined_threshold: 0.98
+  critical_min_corroborating_pillars: 2
+  critical_min_history_days: 14
+  low_volume_median_floor: 100.0
+  anti_single_detector_critical_rule: true
+geographic_aggregation:
+  min_concurrent_districts: 3
+  min_concurrent_district_share: 0.25
+  min_persistent_days: 3
+  physical_adjacency_inferred: false
+state_iforest_investigation_summary:
+  validation_alerts_at_c0p02: 0
+  threshold_forced: false
+  conclusion: Calm Nov 10-29 state dispersion vs Sep-Oct transition variance + early-Sep
+    missing dow indicators; do not alter cutoff blindly.
