@@ -1,0 +1,6 @@
+detector_name,cusum_persistent_shift,rolling_median_mad,two_window_median_shift,weekday_stratified_mad,isolation_forest
+cusum_persistent_shift,1.0,0.3382,0.3401,0.1612,0.3076
+rolling_median_mad,0.3382,1.0,0.1779,0.4857,0.339
+two_window_median_shift,0.3401,0.1779,1.0,0.0744,0.2127
+weekday_stratified_mad,0.1612,0.4857,0.0744,1.0,0.1714
+isolation_forest,0.3076,0.339,0.2127,0.1714,1.0

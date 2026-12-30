@@ -1,0 +1,7 @@
+geography_level,target_name,total_rows,scorable_rows,scorable_pct,not_scorable_rows,normal_count,watch_count,high_count,critical_count,high_critical_combined_count,high_critical_rate_pct
+district,total_bio,11365,8313,73.15,3052,7779,515,11,8,19,0.23
+district,total_demo,11365,11301,99.44,64,10521,757,14,9,23,0.2
+district,total_enroll,11365,8171,71.9,3194,7449,722,0,0,0,0.0
+state,total_bio,540,396,73.33,144,377,19,0,0,0,0.0
+state,total_demo,540,540,100.0,0,507,33,0,0,0,0.0
+state,total_enroll,540,395,73.15,145,348,47,0,0,0,0.0

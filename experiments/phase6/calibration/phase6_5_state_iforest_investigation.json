@@ -1,0 +1,116 @@
+{
+  "model_version": "state__state_dual_update__iforest_c0p02_s42_v1",
+  "train_scorable_rows": 956,
+  "val_scorable_rows": 396,
+  "train_flagged_count": 20,
+  "train_flagged_rate_pct": 2.09,
+  "train_flagged_months": {
+    "2025-09": 12,
+    "2025-11": 6,
+    "2025-10": 2
+  },
+  "train_flagged_with_missing_dow": 9,
+  "iforest_offset": -0.5916,
+  "anomaly_score_threshold": 0.5916,
+  "val_min_decision_function": 0.0195,
+  "val_max_anomaly_score": 0.5721,
+  "val_flagged_count": 0,
+  "val_above_cal_q95_watch": 2,
+  "top_validation_rows": [
+    {
+      "geography_id": "Maharashtra",
+      "observation_date": "2025-11-10",
+      "anomaly_score": 0.5721297860145569,
+      "decision_function_score": 0.01949191465973854
+    },
+    {
+      "geography_id": "Mizoram",
+      "observation_date": "2025-11-25",
+      "anomaly_score": 0.5654833912849426,
+      "decision_function_score": 0.0261383056640625
+    },
+    {
+      "geography_id": "Manipur",
+      "observation_date": "2025-11-25",
+      "anomaly_score": 0.5578671097755432,
+      "decision_function_score": 0.03375457972288132
+    },
+    {
+      "geography_id": "Punjab",
+      "observation_date": "2025-11-25",
+      "anomaly_score": 0.5561597347259521,
+      "decision_function_score": 0.035461973398923874
+    },
+    {
+      "geography_id": "Arunachal Pradesh",
+      "observation_date": "2025-11-25",
+      "anomaly_score": 0.5457095503807068,
+      "decision_function_score": 0.04591217264533043
+    }
+  ],
+  "feature_tail_compression": [
+    {
+      "predictor": "bio_log1p_dev_28d",
+      "train_abs_q98": 2.2015,
+      "val_abs_q98": 1.2677,
+      "train_nan_count": 0,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "demo_log1p_dev_28d",
+      "train_abs_q98": 2.0523,
+      "val_abs_q98": 1.5072,
+      "train_nan_count": 0,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "bio_log1p_dev_dow",
+      "train_abs_q98": 2.6478,
+      "val_abs_q98": 1.475,
+      "train_nan_count": 139,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "demo_log1p_dev_dow",
+      "train_abs_q98": 1.9396,
+      "val_abs_q98": 1.59,
+      "train_nan_count": 139,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "bio_short_vs_long_log1p_trend",
+      "train_abs_q98": 2.6001,
+      "val_abs_q98": 0.5192,
+      "train_nan_count": 0,
+      "val_nan_count": 36
+    },
+    {
+      "predictor": "demo_short_vs_long_log1p_trend",
+      "train_abs_q98": 1.0268,
+      "val_abs_q98": 0.7628,
+      "train_nan_count": 0,
+      "val_nan_count": 36
+    },
+    {
+      "predictor": "bio_per_active_pincode_log1p_dev_28d",
+      "train_abs_q98": 1.5505,
+      "val_abs_q98": 1.0322,
+      "train_nan_count": 0,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "demo_per_active_pincode_log1p_dev_28d",
+      "train_abs_q98": 1.3367,
+      "val_abs_q98": 1.2907,
+      "train_nan_count": 0,
+      "val_nan_count": 0
+    },
+    {
+      "predictor": "cross_bio_to_demo_log_ratio_dev_28d",
+      "train_abs_q98": 1.7235,
+      "val_abs_q98": 2.2985,
+      "train_nan_count": 0,
+      "val_nan_count": 0
+    }
+  ]
+}
