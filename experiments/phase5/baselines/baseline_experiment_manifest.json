@@ -1,0 +1,35 @@
+{
+  "phase": "5.3.2",
+  "created_utc": "2026-12-29T18:09:35.959254+00:00",
+  "random_seed": 42,
+  "ml_models_trained": false,
+  "python_version": "3.13.1",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 12,
+  "package_versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.6.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "psutil": "6.1.1"
+  },
+  "dataset_fingerprint_sha256": "53816c37c9c028146337cdcfdfe79ee3eb6400114c2716116f88c763ba53b1b8",
+  "dataset_source_bytes": 8496706,
+  "dataset_shape": [
+    388448,
+    36
+  ],
+  "frozen_selection_manifest_sha256": "863e67e7206737e0682c559f288b4d47bdf6214134d794be355415cba69e2809",
+  "validation_eval_rows": 28474,
+  "test_eval_rows": 69893,
+  "runtime_seconds": 1852.392,
+  "peak_traced_memory_mb": 467.86,
+  "process_rss_mb": 288.96,
+  "plots": [
+    "01_validation_wape_comparison.png",
+    "02_validation_mae_comparison.png",
+    "03_test_wape_comparison.png",
+    "04_test_mae_comparison.png",
+    "05_coverage_comparison.png"
+  ]
+}

@@ -1,0 +1,169 @@
+# UIDAI Intelligence Platform — Phase 5.4 Supervised ML Forecasting Configuration
+# Architecture & audit specification only (Phase 5.4.1); consumed by Phase 5.4.2 training runner.
+
+phase: "5.4"
+architecture_audit_version: "5.4.1"
+random_seed: 42
+ml_models_trained_in_5_4_1: false
+
+scope:
+  targets:
+    - total_bio
+    - total_demo
+  horizons:
+    - 1
+    - 7
+  primary_ml_grains:
+    - district
+    - state
+  diagnostic_only_grains:
+    - national  # n_train<=19 pre-validation; benchmark via bottom-up district sum & Phase 5.3.2 baselines
+  metrics:
+    primary: micro_wape
+    secondary:
+      - micro_mae
+      - micro_rmse
+      - macro_geo_mae
+      - macro_geo_rmse
+      - forecast_coverage_rate_pct
+      - mean_bias
+
+data_sources:
+  feature_store_dir: "data/processed/feature_store"
+  selective_parquets:
+    national: "national_daily_features.parquet"
+    state: "state_daily_features.parquet"
+    district: "district_daily_features.parquet"
+    district_summary: "district_summary_features.parquet"
+  benchmark_manifest_path: "experiments/phase5/baselines/baseline_validation_selection_manifest.json"
+  benchmark_test_metrics_path: "experiments/phase5/baselines/baseline_test_metrics.csv"
+
+splits:
+  study_start: "2025-09-01"
+  study_end: "2025-12-31"
+  train_initial_origins: ["2025-09-01", "2025-11-09"]
+  validation_origins_h1: ["2025-11-10", "2025-11-29"]
+  validation_origins_h7: ["2025-11-10", "2025-11-23"]
+  purged_validation_origins_h7: ["2025-11-24", "2025-11-29"]
+  boundary_gap_date: "2025-11-30"
+  test_origins: ["2025-12-01", "2025-12-31"]
+  test_target_window: ["2025-12-01", "2025-12-31"]
+  expanding_refit_schedule:
+    policy: "weekly_cutoff_batching_via_get_expanding_training_mask"
+    validation_cutoffs:
+      - "2025-11-09"
+      - "2025-11-16"
+      - "2025-11-23"
+    test_cutoffs:
+      - "2025-11-30"
+      - "2025-12-07"
+      - "2025-12-14"
+      - "2025-12-21"
+      - "2025-12-28"
+    strict_invariant: "For every prediction batch [cutoff+1d .. next_cutoff], training uses strictly target_date <= cutoff."
+
+features:
+  # All features computed strictly at origin t (or deterministic calendar of target_date = t + h)
+  core_origin_numeric:
+    - hist_at_t
+    - hist_at_t_minus_1
+    - hist_at_t_minus_7
+    - hist_at_t_minus_14
+    - trailing_7d_mean
+    - trailing_7d_median
+    - trailing_7d_std
+    - trailing_7d_obs_count
+    - trailing_14d_mean
+    - trailing_14d_median
+    - trailing_14d_obs_count
+    - trailing_30d_obs_count
+    - last_obs_value
+    - days_since_last_obs
+  core_origin_boolean_or_int:
+    - origin_day_of_week
+    - origin_is_weekend
+  core_target_calendar:
+    - target_day_of_week
+    - target_is_weekend
+  derived_causal_features_5_4_2:
+    - parent_state               # geography_id.split(' | ')[0] for district grain
+    - hist_at_t_is_observed      # ~isna(hist_at_t); separates outage from genuine zero
+    - hist_at_t_minus_7_is_observed
+    - trailing_7d_vs_14d_ratio   # trailing_7d_mean / (trailing_14d_mean + 1.0)
+    - target_day_of_month        # 1..31, cyclical across months
+    - target_is_month_start
+    - target_is_month_end
+  geography_identifier:
+    - geography_id
+  excluded_leaky_or_unsafe:
+    - target_value
+    - target_observed
+    - origin_month               # Sep-Nov only in train/val; Dec=12 unseen -> unsafe monotonic extrapolation
+    - target_month               # Sep-Nov only in train/val; Dec=12 unseen -> unsafe monotonic extrapolation
+    - target_window
+    - origin_split
+    - effective_split
+    - validation_purged_dec_overlap
+    - district_reporting_days    # Full-period Mar-Dec 2025 static leakage
+    - district_active_days       # Full-period Mar-Dec 2025 static leakage
+    - active_pincodes            # Contemporaneous t+h target-day leakage unless origin-shifted
+    - total_operations           # Contemporaneous t+h target-day leakage
+
+models:
+  tier1_required:
+    ridge_log1p:
+      estimator: "sklearn.linear_model.Ridge"
+      target_transform: "log1p_expm1_clipped_nonneg"
+      missing_handling: "SimpleImputer(strategy='median', add_indicator=True) + StandardScaler"
+      geography_encoding: "OneHotEncoder(parent_state) + TargetEncoder(geography_id, cv=5, smooth='auto')"
+      param_grid:
+        alpha: [1.0, 10.0, 100.0]
+    hist_gbr:
+      estimator: "sklearn.ensemble.HistGradientBoostingRegressor"
+      target_transform: "raw_or_log1p_validated"
+      missing_handling: "native_nan"
+      geography_encoding: "OrdinalEncoder(parent_state) categorical + TargetEncoder(geography_id, cv=5)"
+      param_grid:
+        loss: ["absolute_error", "squared_error"]
+        max_depth: [4, 6]
+        learning_rate: [0.05, 0.1]
+        min_samples_leaf: [20, 50]
+        max_iter: [250]
+        early_stopping: [true]
+    random_forest:
+      estimator: "sklearn.ensemble.RandomForestRegressor"
+      target_transform: "raw"
+      missing_handling: "native_nan_sklearn_1_8"
+      geography_encoding: "OrdinalEncoder(parent_state) + TargetEncoder(geography_id, cv=5)"
+      param_grid:
+        n_estimators: [150]
+        max_depth: [10, 14]
+        min_samples_leaf: [10, 25]
+        max_features: [0.7]
+  tier2_conditional:
+    xgboost_hist:
+      estimator: "xgboost.XGBRegressor"
+      enabled_if_available: true
+      missing_handling: "native_nan"
+      geography_encoding: "OrdinalEncoder(parent_state) categorical + TargetEncoder(geography_id, cv=5)"
+      param_grid:
+        objective: ["reg:absoluteerror", "reg:squarederror"]
+        max_depth: [4, 6]
+        learning_rate: [0.05, 0.1]
+        n_estimators: [250]
+        subsample: [0.8]
+        colsample_bytree: [0.8]
+        tree_method: ["hist"]
+        device: ["cpu"]
+  explicitly_excluded:
+    - lightgbm   # Not installed in local Windows environment (verify Colab parity unnecessary for Tier 1)
+    - deep_learning_lstm_tft
+    - per_district_isolated_models
+
+resource_budget:
+  local_windows_ram_gb: 7.68
+  colab_cpu_ram_gb: 12.67
+  local_n_jobs: 2
+  colab_n_jobs: 2
+  float_dtype: "float32"
+  max_expected_ml_peak_ram_mb: 1200

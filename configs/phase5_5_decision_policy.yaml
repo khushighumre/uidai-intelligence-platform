@@ -1,0 +1,411 @@
+# UIDAI Intelligence Platform — Phase 5.5.1 Proposed Forecasting Decision Policy
+# STATUS: PROPOSED_DESIGN_ONLY (NOT AN ACTIVE PRODUCTION CONFIGURATION)
+# Derived exclusively from frozen Phase 5.3.2 baselines and Phase 5.4.2 Batch 2/3 evidence.
+# No retraining, model alteration, or production API integration is authorized by this file.
+
+policy_metadata:
+  phase: "5.5.1"
+  status: "proposed_design_only"
+  is_production_active: false
+  created_date: "2026-12-30"
+  random_seed: 42
+  requires_phase_5_5_2_implementation_and_review: true
+  weekly_rolling_refits_validated: false
+  uncertainty_intervals_calibrated: false
+
+evidence_sources:
+  consolidated_report: "reports/PHASE_5_CONSOLIDATED_FORECASTING_RESEARCH_REPORT.md"
+  baseline_selection_manifest: "experiments/phase5/baselines/baseline_validation_selection_manifest.json"
+  baseline_selection_manifest_sha256: "863e67e7206737e0682c559f288b4d47bdf6214134d794be355415cba69e2809"
+  baseline_test_metrics_csv: "experiments/phase5/baselines/baseline_test_metrics.csv"
+  ml_selection_manifest: "experiments/phase5/ml/ml_validation_selection_manifest.json"
+  ml_selection_manifest_sha256: "5bb71db6c823f35d6009daf65d3715c69e1b25a5c43414d3b785f8d3c4ac9d5b"
+  ml_artifacts_dir: "experiments/phase5/ml/artifacts"
+  batch3_comparison_csv: "reports/phase5_4_2_batch3_ml_vs_baseline_comparison.csv"
+  batch3_geography_error_csv: "reports/phase5_4_2_batch3_geography_error_analysis.csv"
+  batch3_test_manifest: "reports/phase5_4_2_batch3_test_manifest.json"
+  eligibility_cohort_csv: "data/processed/forecasting/forecast_eligibility_summary.csv"
+
+supported_scope:
+  approved_targets:
+    - total_bio
+    - total_demo
+  approved_horizons:
+    - 1
+    - 7
+  approved_ml_or_hybrid_grains:
+    - district
+    - state
+  baseline_only_grains:
+    - national
+  district_cohort_rule:
+    required_cohort_tier: "eligible_state_pooled | sufficient_759"
+    eligible_district_count: 759
+    total_canonical_districts: 807
+    excluded_district_count: 48
+    min_sep_dec_union_days: 80
+    min_sep_dec_bio_days: 60
+    min_sep_dec_demo_days: 60
+  origin_history_gate:
+    min_observed_target_days_in_trailing_30d: 14
+    lookback_calendar_days: 30
+  forbidden_ml_features:
+    - origin_month
+    - target_month
+    - district_reporting_days
+    - district_active_days
+    - active_pincodes
+    - total_operations
+
+routing_status_enums:
+  - ML_CANDIDATE
+  - BASELINE_PREFERRED
+  - CONDITIONAL_CANDIDATE
+  - INSUFFICIENT_EVIDENCE
+
+forecast_status_enums:
+  - GENERATED_ML
+  - GENERATED_BASELINE
+  - ABSTAINED
+
+eligibility_status_enums:
+  - ELIGIBLE
+  - INELIGIBLE_UNSUPPORTED_SCOPE
+  - INELIGIBLE_GEOGRAPHY_COHORT
+  - INELIGIBLE_INSUFFICIENT_HISTORY
+  - INELIGIBLE_MISSING_OR_INVALID_FEATURES
+  - INELIGIBLE_UNAVAILABLE_TARGET_OR_PREDICTION
+  - INELIGIBLE_ARTIFACT_INTEGRITY_FAILURE
+
+uncertainty_status_enums:
+  - UNAVAILABLE_NOT_CALIBRATED
+
+abstention_reason_codes:
+  UNKNOWN_TARGET: "Requested target_name is outside supported_scope.approved_targets (total_bio, total_demo)."
+  UNKNOWN_HORIZON: "Requested forecast_horizon is outside supported_scope.approved_horizons (1, 7)."
+  UNKNOWN_GRAIN: "Requested geography_level is not in {district, state, national}."
+  UNSUPPORTED_NATIONAL_ML: "Standalone ML is prohibited at national grain (n_train<=19 pre-val); must route to statistical baseline."
+  UNKNOWN_GEOGRAPHY_ID: "Requested geography_id is absent from canonical 36 states, 807 districts, or ALL_INDIA."
+  EXCLUDED_DISTRICT_COHORT: "District is one of 48 non-eligible districts outside the 759 sufficiently_observed cohort."
+  INSUFFICIENT_ORIGIN_HISTORY: "Unit has fewer than 14 observed target values in the trailing 30 calendar days [t-29, t]."
+  INSUFFICIENT_BASELINE_HISTORY: "Statistical baseline lacks minimum required pre-origin history without substitution."
+  MISSING_REQUIRED_FEATURES: "Required causal predictor column is absent from input schema."
+  UNOBSERVED_REQUIRED_LAG_NO_SUBSTITUTION: "Baseline requiring exact lag-7 anchor cannot predict when target_date - 7d is unobserved."
+  NON_FINITE_FEATURE_VALUE: "Input contains +inf or -inf in numeric predictors (legitimate NaN gaps are permitted for tree models)."
+  NEGATIVE_OR_INVALID_OBSERVED_TARGET: "Target metadata violates missing-vs-zero integrity rules."
+  MISSING_MODEL_ARTIFACT: "Frozen .joblib artifact or .metadata.json file cannot be located on disk."
+  ARTIFACT_HASH_MISMATCH: "Computed artifact SHA-256 or manifest hash does not match frozen Batch 2 manifest."
+  UNSUPPORTED_MODEL_CONFIG: "Requested model configuration differs from frozen validation-selected manifest entry."
+  FEATURE_SCHEMA_MISMATCH: "Artifact predictor_columns mismatch audited 26-predictor ML_ALL_PREDICTOR_COLUMNS contract."
+
+decision_policy_rules:
+  tie_breaking_and_guardrails:
+    - "Selection relies strictly on frozen Phase 5.3.2 and Phase 5.4.2 Batch 2/3 comparisons on identical observed December targets."
+    - "Never silently promote retrospective Phase 5.3.2 baselines (e.g., dow_median where expanding_mean was frozen) into the frozen benchmark denominator."
+    - "Conditional candidates default operationally to the frozen baseline winner in conservative mode while remaining authorized only for controlled ML shadow/candidate evaluation."
+    - "Unvalidated dynamic switching rules (e.g., runtime threshold switching based on untested regime detectors) are prohibited."
+
+  combinations:
+    total_demo__h1__district:
+      geography_level: "district"
+      target_name: "total_demo"
+      forecast_horizon: 1
+      routing_status: "ML_CANDIDATE"
+      recommended_active_method: "ml"
+      recommended_active_model: "random_forest__d10"
+      frozen_ml:
+        config_id: "random_forest__d10"
+        model_family: "random_forest"
+        cutoff_date: "2025-11-23"
+        artifact_filename: "total_demo__h1__district__random_forest__d10__cutoff_2025-11-23.joblib"
+        artifact_sha256: "35205ff9842eeb724929f886ce2f1771a71a7f197a6aad5cf54d4df9c873867e"
+      frozen_baseline:
+        baseline_name: "expanding_mean"
+      metrics_summary:
+        ml_val_wape: 40.282934
+        baseline_val_wape: 47.162596
+        ml_dec_wape: 37.716229
+        baseline_dec_wape: 43.275758
+        dec_wape_delta_pp: -5.559529
+        ml_dec_mae: 127.645720
+        baseline_dec_mae: 146.461231
+        ml_dec_bias: 7.693578
+        baseline_dec_bias: 23.805215
+        ml_dec_macro_geo_mae: 126.397334
+        baseline_dec_macro_geo_mae: 145.045391
+        scored_dec_rows: 20271
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 39.577381
+
+    total_demo__h1__state:
+      geography_level: "state"
+      target_name: "total_demo"
+      forecast_horizon: 1
+      routing_status: "ML_CANDIDATE"
+      recommended_active_method: "ml"
+      recommended_active_model: "xgb_hist__l2_d4"
+      frozen_ml:
+        config_id: "xgb_hist__l2_d4"
+        model_family: "xgb_hist"
+        cutoff_date: "2025-11-23"
+        artifact_filename: "total_demo__h1__state__xgb_hist__l2_d4__cutoff_2025-11-23.joblib"
+        artifact_sha256: "5a4daeda2b668b0431441a4935e0ed7c3660f3cbb52ee5c4a6c31acaf005a62f"
+      frozen_baseline:
+        baseline_name: "expanding_mean"
+      metrics_summary:
+        ml_val_wape: 36.252052
+        baseline_val_wape: 41.862362
+        ml_dec_wape: 34.411422
+        baseline_dec_wape: 37.274046
+        dec_wape_delta_pp: -2.862624
+        ml_dec_mae: 2430.539618
+        baseline_dec_mae: 2632.731822
+        ml_dec_bias: 537.590170
+        baseline_dec_bias: 493.696593
+        ml_dec_macro_geo_mae: 2430.539618
+        baseline_dec_macro_geo_mae: 2632.731822
+        scored_dec_rows: 972
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 34.235809
+      caution_note: "Monitor positive bias (+537.59) and small-state WAPE spikes (e.g., Lakshadweep); retrospective dow_median virtually ties at 34.24%."
+
+    total_bio__h1__district:
+      geography_level: "district"
+      target_name: "total_bio"
+      forecast_horizon: 1
+      routing_status: "CONDITIONAL_CANDIDATE"
+      recommended_active_method: "baseline_safe_default"
+      recommended_active_model: "expanding_mean"
+      shadow_candidate_ml_model: "xgb_hist__l2_d4"
+      frozen_ml:
+        config_id: "xgb_hist__l2_d4"
+        model_family: "xgb_hist"
+        cutoff_date: "2025-11-23"
+        artifact_filename: "total_bio__h1__district__xgb_hist__l2_d4__cutoff_2025-11-23.joblib"
+        artifact_sha256: "396819f64b844543e87d09991666b18a23d1fc193cb4125c41847f57826ba2fc"
+      frozen_baseline:
+        baseline_name: "expanding_mean"
+      metrics_summary:
+        ml_val_wape: 35.654195
+        baseline_val_wape: 37.476701
+        ml_dec_wape: 43.322940
+        baseline_dec_wape: 43.558100
+        dec_wape_delta_pp: -0.235160
+        ml_dec_mae: 192.415981
+        baseline_dec_mae: 193.460427
+        ml_dec_bias: 56.212563
+        baseline_dec_bias: -24.335785
+        ml_dec_macro_geo_mae: 189.498005
+        baseline_dec_macro_geo_mae: 190.290219
+        scored_dec_rows: 17538
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 42.241341
+      caution_note: "Only -0.24 pp frozen WAPE advantage with higher RMSE (330.74 vs 320.46), +56.21 bias, and retrospective dow_median superiority (42.24%)."
+
+    total_demo__h7__state:
+      geography_level: "state"
+      target_name: "total_demo"
+      forecast_horizon: 7
+      routing_status: "CONDITIONAL_CANDIDATE"
+      recommended_active_method: "baseline_safe_default"
+      recommended_active_model: "expanding_mean"
+      shadow_candidate_ml_model: "random_forest__d14"
+      frozen_ml:
+        config_id: "random_forest__d14"
+        model_family: "random_forest"
+        cutoff_date: "2025-11-16"
+        artifact_filename: "total_demo__h7__state__random_forest__d14__cutoff_2025-11-16.joblib"
+        artifact_sha256: "dfe0c6885550d78520dad1c0dc353d4bfed426d09a7f3d04f1476536c9e19a20"
+      frozen_baseline:
+        baseline_name: "expanding_mean"
+      metrics_summary:
+        ml_val_wape: 46.908392
+        baseline_val_wape: 41.280852
+        ml_dec_wape: 37.351151
+        baseline_dec_wape: 39.074179
+        dec_wape_delta_pp: -1.723028
+        ml_dec_mae: 2563.258776
+        baseline_dec_mae: 2681.503246
+        ml_dec_bias: 544.259994
+        baseline_dec_bias: 728.502895
+        ml_dec_macro_geo_mae: 2563.258776
+        baseline_dec_macro_geo_mae: 2681.503246
+        scored_dec_rows: 756
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 35.248490
+      caution_note: "Failed Stage 1 validation (+5.63 pp worse), higher Dec RMSE (5671.87 vs 5602.86), small train set (536 rows), beaten by retrospective dow_median (35.25%)."
+
+    total_bio__h1__state:
+      geography_level: "state"
+      target_name: "total_bio"
+      forecast_horizon: 1
+      routing_status: "BASELINE_PREFERRED"
+      recommended_active_method: "baseline"
+      recommended_active_model: "dow_median"
+      frozen_ml:
+        config_id: "random_forest__d10"
+        model_family: "random_forest"
+        cutoff_date: "2025-11-23"
+        artifact_filename: "total_bio__h1__state__random_forest__d10__cutoff_2025-11-23.joblib"
+        artifact_sha256: "4e46d09a8d9c659aff497ad779f256607617706684bd194f3ba33bfa45120f20"
+      frozen_baseline:
+        baseline_name: "dow_median"
+      metrics_summary:
+        ml_val_wape: 33.911851
+        baseline_val_wape: 33.301727
+        ml_dec_wape: 46.084003
+        baseline_dec_wape: 43.703564
+        dec_wape_delta_pp: 2.380439
+        ml_dec_mae: 4155.503350
+        baseline_dec_mae: 3940.853588
+        ml_dec_bias: 959.904770
+        baseline_dec_bias: -247.167245
+        ml_dec_macro_geo_mae: 4027.532206
+        baseline_dec_macro_geo_mae: 3820.015873
+        scored_dec_rows: 864
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 43.703564
+
+    total_bio__h7__district:
+      geography_level: "district"
+      target_name: "total_bio"
+      forecast_horizon: 7
+      routing_status: "BASELINE_PREFERRED"
+      recommended_active_method: "baseline"
+      recommended_active_model: "dow_median"
+      frozen_ml:
+        config_id: "xgb_hist__l2_d4"
+        model_family: "xgb_hist"
+        cutoff_date: "2025-11-16"
+        artifact_filename: "total_bio__h7__district__xgb_hist__l2_d4__cutoff_2025-11-16.joblib"
+        artifact_sha256: "375a529ac08ea269f81b5b87ca8da323131a2cf5404d3d96efbb10e803e5ee14"
+      frozen_baseline:
+        baseline_name: "dow_median"
+      metrics_summary:
+        ml_val_wape: 39.717291
+        baseline_val_wape: 38.828668
+        ml_dec_wape: 47.843697
+        baseline_dec_wape: 46.134443
+        dec_wape_delta_pp: 1.709253
+        ml_dec_mae: 205.673590
+        baseline_dec_mae: 198.325741
+        ml_dec_bias: 33.035097
+        baseline_dec_bias: -18.807849
+        ml_dec_macro_geo_mae: 201.254121
+        baseline_dec_macro_geo_mae: 194.040259
+        scored_dec_rows: 12995
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 46.134443
+
+    total_bio__h7__state:
+      geography_level: "state"
+      target_name: "total_bio"
+      forecast_horizon: 7
+      routing_status: "BASELINE_PREFERRED"
+      recommended_active_method: "baseline"
+      recommended_active_model: "dow_median"
+      frozen_ml:
+        config_id: "hist_gbr__l2_d6"
+        model_family: "hist_gbr"
+        cutoff_date: "2025-11-16"
+        artifact_filename: "total_bio__h7__state__hist_gbr__l2_d6__cutoff_2025-11-16.joblib"
+        artifact_sha256: "fc6271e2235d807c9e18c7058f6946368c2b9d320f998c88eaaccc8add6a3f6e"
+      frozen_baseline:
+        baseline_name: "dow_median"
+      metrics_summary:
+        ml_val_wape: 37.550356
+        baseline_val_wape: 34.008443
+        ml_dec_wape: 54.407725
+        baseline_dec_wape: 49.814329
+        dec_wape_delta_pp: 4.593396
+        ml_dec_mae: 4691.242250
+        baseline_dec_mae: 4295.182099
+        ml_dec_bias: 1139.705225
+        baseline_dec_bias: 362.746914
+        ml_dec_macro_geo_mae: 4522.472819
+        baseline_dec_macro_geo_mae: 4119.892604
+        scored_dec_rows: 648
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 49.814329
+
+    total_demo__h7__district:
+      geography_level: "district"
+      target_name: "total_demo"
+      forecast_horizon: 7
+      routing_status: "BASELINE_PREFERRED"
+      recommended_active_method: "baseline"
+      recommended_active_model: "expanding_mean"
+      frozen_ml:
+        config_id: "xgb_hist__l1_d4"
+        model_family: "xgb_hist"
+        cutoff_date: "2025-11-16"
+        artifact_filename: "total_demo__h7__district__xgb_hist__l1_d4__cutoff_2025-11-16.joblib"
+        artifact_sha256: "b3436dbce75ad8c32ee9cebd7ca9bcc78caf2f8699727d80e5b7c6db005ee7d0"
+      frozen_baseline:
+        baseline_name: "expanding_mean"
+      metrics_summary:
+        ml_val_wape: 48.082677
+        baseline_val_wape: 46.815159
+        ml_dec_wape: 48.561834
+        baseline_dec_wape: 45.209132
+        dec_wape_delta_pp: 3.352702
+        ml_dec_mae: 159.774998
+        baseline_dec_mae: 148.744155
+        ml_dec_bias: 29.436771
+        baseline_dec_bias: 35.052083
+        ml_dec_macro_geo_mae: 158.147455
+        baseline_dec_macro_geo_mae: 147.244743
+        scored_dec_rows: 15757
+        coverage_pct: 100.0
+        retrospective_best_baseline_dec: "dow_median"
+        retrospective_best_baseline_dec_wape: 40.308946
+
+national_reference_only:
+  standalone_ml_allowed: false
+  combinations:
+    total_bio__h1__national:
+      routing_status: "BASELINE_PREFERRED"
+      baseline_name: "expanding_mean"
+      dec_test_wape: 41.245489
+    total_bio__h7__national:
+      routing_status: "BASELINE_PREFERRED"
+      baseline_name: "last_observation"
+      dec_test_wape: 54.147206
+    total_demo__h1__national:
+      routing_status: "BASELINE_PREFERRED"
+      baseline_name: "dow_median"
+      dec_test_wape: 26.274018
+    total_demo__h7__national:
+      routing_status: "BASELINE_PREFERRED"
+      baseline_name: "expanding_median"
+      dec_test_wape: 31.861639
+
+metric_and_geographic_safeguards:
+  primary_metrics_required:
+    - "micro_wape"
+    - "micro_mae"
+    - "mean_bias"
+    - "macro_geo_mae"
+  low_volume_wape_warning_actual_sum_threshold: 500.0
+  prohibited_interpretations:
+    - "Do not interpret operational volume as unique Aadhaar individuals or resident population."
+    - "Do not equate low operational count with underserved population or lack of access."
+    - "Do not claim fraud detection or causal attribution."
+
+future_monitoring_specification:
+  implemented: false
+  categories:
+    - "rolling_wape_and_mae"
+    - "rolling_prediction_bias"
+    - "reporting_completeness"
+    - "feature_distribution_drift"
+    - "prediction_distribution_shift"
+    - "ml_vs_baseline_champion_challenger"
+    - "artifact_sha256_integrity"

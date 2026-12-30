@@ -1,0 +1,117 @@
+{
+  "phase": "5.4.2_batch3",
+  "created_utc": "2026-12-30T05:31:30.016781+00:00",
+  "random_seed": 42,
+  "retrained_or_tuned_on_december": false,
+  "python_version": "3.13.1",
+  "os": "Windows-11-10.0.26200-SP0",
+  "sklearn_version": "1.8.0",
+  "predictor_columns": [
+    "hist_at_t",
+    "hist_at_t_minus_1",
+    "hist_at_t_minus_7",
+    "hist_at_t_minus_14",
+    "trailing_7d_mean",
+    "trailing_7d_median",
+    "trailing_7d_std",
+    "trailing_7d_obs_count",
+    "trailing_14d_mean",
+    "trailing_14d_median",
+    "trailing_14d_obs_count",
+    "trailing_30d_obs_count",
+    "last_obs_value",
+    "days_since_last_obs",
+    "origin_day_of_week",
+    "origin_is_weekend",
+    "target_day_of_week",
+    "target_is_weekend",
+    "hist_at_t_is_observed",
+    "hist_at_t_minus_7_is_observed",
+    "trailing_7d_vs_14d_ratio",
+    "target_day_of_month",
+    "target_is_month_start",
+    "target_is_month_end",
+    "parent_state",
+    "geography_id"
+  ],
+  "observed_targets_only": true,
+  "dataset_fingerprint_sha256": "53816c37c9c028146337cdcfdfe79ee3eb6400114c2716116f88c763ba53b1b8",
+  "frozen_selection_manifest_sha256": "5bb71db6c823f35d6009daf65d3715c69e1b25a5c43414d3b785f8d3c4ac9d5b",
+  "baseline_test_predictions_sha256": "4ec99b7e18c6e7da42c91613356e04624bfc1a51514ee72e5a97b1d06e1dee58",
+  "loaded_artifacts": [
+    {
+      "combination_key": "total_bio__h1__district",
+      "ml_config_id": "xgb_hist__l2_d4",
+      "loaded_cutoff": "2025-11-23",
+      "artifact_filename": "total_bio__h1__district__xgb_hist__l2_d4__cutoff_2025-11-23.joblib",
+      "artifact_sha256": "396819f64b844543e87d09991666b18a23d1fc193cb4125c41847f57826ba2fc",
+      "train_rows": 20914
+    },
+    {
+      "combination_key": "total_bio__h7__district",
+      "ml_config_id": "xgb_hist__l2_d4",
+      "loaded_cutoff": "2025-11-16",
+      "artifact_filename": "total_bio__h7__district__xgb_hist__l2_d4__cutoff_2025-11-16.joblib",
+      "artifact_sha256": "375a529ac08ea269f81b5b87ca8da323131a2cf5404d3d96efbb10e803e5ee14",
+      "train_rows": 10259
+    },
+    {
+      "combination_key": "total_demo__h1__district",
+      "ml_config_id": "random_forest__d10",
+      "loaded_cutoff": "2025-11-23",
+      "artifact_filename": "total_demo__h1__district__random_forest__d10__cutoff_2025-11-23.joblib",
+      "artifact_sha256": "35205ff9842eeb724929f886ce2f1771a71a7f197a6aad5cf54d4df9c873867e",
+      "train_rows": 21561
+    },
+    {
+      "combination_key": "total_demo__h7__district",
+      "ml_config_id": "xgb_hist__l1_d4",
+      "loaded_cutoff": "2025-11-16",
+      "artifact_filename": "total_demo__h7__district__xgb_hist__l1_d4__cutoff_2025-11-16.joblib",
+      "artifact_sha256": "b3436dbce75ad8c32ee9cebd7ca9bcc78caf2f8699727d80e5b7c6db005ee7d0",
+      "train_rows": 11029
+    },
+    {
+      "combination_key": "total_bio__h1__state",
+      "ml_config_id": "random_forest__d10",
+      "loaded_cutoff": "2025-11-23",
+      "artifact_filename": "total_bio__h1__state__random_forest__d10__cutoff_2025-11-23.joblib",
+      "artifact_sha256": "4e46d09a8d9c659aff497ad779f256607617706684bd194f3ba33bfa45120f20",
+      "train_rows": 1031
+    },
+    {
+      "combination_key": "total_bio__h7__state",
+      "ml_config_id": "hist_gbr__l2_d6",
+      "loaded_cutoff": "2025-11-16",
+      "artifact_filename": "total_bio__h7__state__hist_gbr__l2_d6__cutoff_2025-11-16.joblib",
+      "artifact_sha256": "fc6271e2235d807c9e18c7058f6946368c2b9d320f998c88eaaccc8add6a3f6e",
+      "train_rows": 526
+    },
+    {
+      "combination_key": "total_demo__h1__state",
+      "ml_config_id": "xgb_hist__l2_d4",
+      "loaded_cutoff": "2025-11-23",
+      "artifact_filename": "total_demo__h1__state__xgb_hist__l2_d4__cutoff_2025-11-23.joblib",
+      "artifact_sha256": "5a4daeda2b668b0431441a4935e0ed7c3660f3cbb52ee5c4a6c31acaf005a62f",
+      "train_rows": 1039
+    },
+    {
+      "combination_key": "total_demo__h7__state",
+      "ml_config_id": "random_forest__d14",
+      "loaded_cutoff": "2025-11-16",
+      "artifact_filename": "total_demo__h7__state__random_forest__d14__cutoff_2025-11-16.joblib",
+      "artifact_sha256": "dfe0c6885550d78520dad1c0dc353d4bfed426d09a7f3d04f1476536c9e19a20",
+      "train_rows": 536
+    }
+  ],
+  "total_scored_rows": 69801,
+  "runtime_seconds": 33.647,
+  "max_process_rss_mb": 194.15,
+  "outputs": {
+    "heldout_predictions_parquet": "experiments/phase5/ml/heldout_december/ml_heldout_december_predictions.parquet",
+    "heldout_test_results_csv": "reports/phase5_4_2_batch3_heldout_test_results.csv",
+    "ml_vs_baseline_comparison_csv": "reports/phase5_4_2_batch3_ml_vs_baseline_comparison.csv",
+    "geography_error_analysis_csv": "reports/phase5_4_2_batch3_geography_error_analysis.csv",
+    "implementation_report_md": "reports/phase5_4_2_batch3_implementation_report.md"
+  }
+}

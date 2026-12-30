@@ -1,0 +1,333 @@
+{
+  "phase": "5.4.2_batch2_frozen_validation_selection",
+  "created_utc": "2026-12-29T20:16:52.729632+00:00",
+  "random_seed": 42,
+  "december_test_accessed": false,
+  "december_test_evaluated": false,
+  "validation_cutoffs": [
+    "2025-11-09",
+    "2025-11-16",
+    "2025-11-23"
+  ],
+  "selection_policy": "min_pooled_validation_wape_then_mae_then_rmse_with_90pct_coverage_gate",
+  "selections": {
+    "total_bio__h1__district": {
+      "target_name": "total_bio",
+      "forecast_horizon": 1,
+      "geography_level": "district",
+      "selected_config_id": "xgb_hist__l2_d4",
+      "model_family": "xgb_hist",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "objective": "reg:squarederror",
+        "subsample": 0.8
+      },
+      "ml_val_wape": 35.65419516151198,
+      "ml_val_mae": 159.31187994109507,
+      "ml_val_rmse": 267.91870706922924,
+      "ml_val_bias": -60.94383112881744,
+      "baseline_selected_model": "expanding_mean",
+      "baseline_val_wape": 37.476701390182896,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_bio__h1__district__xgb_hist__l2_d4__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "af0454357204a0051dd4099c8289584d5a0617dc95b02400ffa837d037da4362",
+          "train_rows": 13360,
+          "val_rows": 5291
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_bio__h1__district__xgb_hist__l2_d4__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "0b1f2a3b2663a585aaf7ffcd54de528c6ce13be9510234ec158290df0f7f2d93",
+          "train_rows": 18651,
+          "val_rows": 1507
+        },
+        {
+          "validation_cutoff": "2025-11-23",
+          "artifact_filename": "total_bio__h1__district__xgb_hist__l2_d4__cutoff_2025-11-23.joblib",
+          "artifact_sha256": "396819f64b844543e87d09991666b18a23d1fc193cb4125c41847f57826ba2fc",
+          "train_rows": 20914,
+          "val_rows": 759
+        }
+      ]
+    },
+    "total_bio__h1__state": {
+      "target_name": "total_bio",
+      "forecast_horizon": 1,
+      "geography_level": "state",
+      "selected_config_id": "random_forest__d10",
+      "model_family": "random_forest",
+      "params": {
+        "max_depth": 10,
+        "max_features": 0.7,
+        "min_samples_leaf": 5,
+        "n_estimators": 100
+      },
+      "ml_val_wape": 33.91185121393856,
+      "ml_val_mae": 3182.038489011225,
+      "ml_val_rmse": 6408.548857783541,
+      "ml_val_bias": -83.46469544072308,
+      "baseline_selected_model": "dow_median",
+      "baseline_val_wape": 33.30172662615916,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_bio__h1__state__random_forest__d10__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "c82370031bd4b8aa7954366aea72ed8eb972a14876099f2e612ae90633e5c519",
+          "train_rows": 671,
+          "val_rows": 252
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_bio__h1__state__random_forest__d10__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "37b4ffabc110abd2277f1b825bc1c9aaa46274b93f2481b063d5cd7a0f5be6dc",
+          "train_rows": 923,
+          "val_rows": 72
+        },
+        {
+          "validation_cutoff": "2025-11-23",
+          "artifact_filename": "total_bio__h1__state__random_forest__d10__cutoff_2025-11-23.joblib",
+          "artifact_sha256": "4e46d09a8d9c659aff497ad779f256607617706684bd194f3ba33bfa45120f20",
+          "train_rows": 1031,
+          "val_rows": 36
+        }
+      ]
+    },
+    "total_bio__h7__district": {
+      "target_name": "total_bio",
+      "forecast_horizon": 7,
+      "geography_level": "district",
+      "selected_config_id": "xgb_hist__l2_d4",
+      "model_family": "xgb_hist",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "objective": "reg:squarederror",
+        "subsample": 0.8
+      },
+      "ml_val_wape": 39.71729100606435,
+      "ml_val_mae": 193.58197122182102,
+      "ml_val_rmse": 333.3994498480995,
+      "ml_val_bias": 21.495708991041806,
+      "baseline_selected_model": "dow_median",
+      "baseline_val_wape": 38.82866845630658,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_bio__h7__district__xgb_hist__l2_d4__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "3a6051bb097e413ea2c4d0e17221c850f70a2e7941501a3e6a36f525b1405bae",
+          "train_rows": 4973,
+          "val_rows": 2263
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_bio__h7__district__xgb_hist__l2_d4__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "375a529ac08ea269f81b5b87ca8da323131a2cf5404d3d96efbb10e803e5ee14",
+          "train_rows": 10259,
+          "val_rows": 759
+        }
+      ]
+    },
+    "total_bio__h7__state": {
+      "target_name": "total_bio",
+      "forecast_horizon": 7,
+      "geography_level": "state",
+      "selected_config_id": "hist_gbr__l2_d6",
+      "model_family": "hist_gbr",
+      "params": {
+        "early_stopping": true,
+        "learning_rate": 0.08,
+        "loss": "squared_error",
+        "max_depth": 6,
+        "max_iter": 200,
+        "min_samples_leaf": 15
+      },
+      "ml_val_wape": 37.550356154982026,
+      "ml_val_mae": 3842.04031224202,
+      "ml_val_rmse": 7028.171877507422,
+      "ml_val_bias": -546.395157847984,
+      "baseline_selected_model": "dow_median",
+      "baseline_val_wape": 34.0084432574413,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_bio__h7__state__hist_gbr__l2_d6__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "ec37759efedaf6a2c5bf14fd7b54f35fd39f7aeb0ea9c3e955c49c61b5ac5993",
+          "train_rows": 274,
+          "val_rows": 108
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_bio__h7__state__hist_gbr__l2_d6__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "fc6271e2235d807c9e18c7058f6946368c2b9d320f998c88eaaccc8add6a3f6e",
+          "train_rows": 526,
+          "val_rows": 36
+        }
+      ]
+    },
+    "total_demo__h1__district": {
+      "target_name": "total_demo",
+      "forecast_horizon": 1,
+      "geography_level": "district",
+      "selected_config_id": "random_forest__d10",
+      "model_family": "random_forest",
+      "params": {
+        "max_depth": 10,
+        "max_features": 0.7,
+        "min_samples_leaf": 15,
+        "n_estimators": 100
+      },
+      "ml_val_wape": 40.28293373427895,
+      "ml_val_mae": 151.7969367771836,
+      "ml_val_rmse": 331.18107689604267,
+      "ml_val_bias": 17.36804327501783,
+      "baseline_selected_model": "expanding_mean",
+      "baseline_val_wape": 47.16259612752829,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_demo__h1__district__random_forest__d10__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "fbc6dfce2ef192a4664a8ad53d6e81a7aff2ba4a268bec653a5fa807eb1ada05",
+          "train_rows": 14015,
+          "val_rows": 5279
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_demo__h1__district__random_forest__d10__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "5d6900bf3a0456c0931dd288ea4fb042d7f84e27547c6ec160ac729d31b790ea",
+          "train_rows": 19297,
+          "val_rows": 1510
+        },
+        {
+          "validation_cutoff": "2025-11-23",
+          "artifact_filename": "total_demo__h1__district__random_forest__d10__cutoff_2025-11-23.joblib",
+          "artifact_sha256": "35205ff9842eeb724929f886ce2f1771a71a7f197a6aad5cf54d4df9c873867e",
+          "train_rows": 21561,
+          "val_rows": 3755
+        }
+      ]
+    },
+    "total_demo__h1__state": {
+      "target_name": "total_demo",
+      "forecast_horizon": 1,
+      "geography_level": "state",
+      "selected_config_id": "xgb_hist__l2_d4",
+      "model_family": "xgb_hist",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "objective": "reg:squarederror",
+        "subsample": 0.8
+      },
+      "ml_val_wape": 36.25205222126383,
+      "ml_val_mae": 2859.1303071630377,
+      "ml_val_rmse": 7306.381334151671,
+      "ml_val_bias": 38.696807668795664,
+      "baseline_selected_model": "expanding_mean",
+      "baseline_val_wape": 41.86236225447792,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_demo__h1__state__xgb_hist__l2_d4__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "d661910893c4c82ba1999782e66f486aa71f20f3b558bbbcbeeb8ddf2268e6df",
+          "train_rows": 679,
+          "val_rows": 252
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_demo__h1__state__xgb_hist__l2_d4__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "7b93880367765d8b8850bf9bc64634ba5a8f1f8906c916801b387ac339b4eada",
+          "train_rows": 931,
+          "val_rows": 72
+        },
+        {
+          "validation_cutoff": "2025-11-23",
+          "artifact_filename": "total_demo__h1__state__xgb_hist__l2_d4__cutoff_2025-11-23.joblib",
+          "artifact_sha256": "5a4daeda2b668b0431441a4935e0ed7c3660f3cbb52ee5c4a6c31acaf005a62f",
+          "train_rows": 1039,
+          "val_rows": 180
+        }
+      ]
+    },
+    "total_demo__h7__district": {
+      "target_name": "total_demo",
+      "forecast_horizon": 7,
+      "geography_level": "district",
+      "selected_config_id": "xgb_hist__l1_d4",
+      "model_family": "xgb_hist",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "objective": "reg:absoluteerror",
+        "subsample": 0.8
+      },
+      "ml_val_wape": 48.082676855989185,
+      "ml_val_mae": 183.12765591287953,
+      "ml_val_rmse": 389.9857360086806,
+      "ml_val_bias": -32.0224448027732,
+      "baseline_selected_model": "expanding_mean",
+      "baseline_val_wape": 46.81515854501803,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_demo__h7__district__xgb_hist__l1_d4__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "ad54bb5e67221f38c342db918e6e90261a04b5c8b8184af2c9d8a9292bb3b7d1",
+          "train_rows": 5751,
+          "val_rows": 2264
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_demo__h7__district__xgb_hist__l1_d4__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "b3436dbce75ad8c32ee9cebd7ca9bcc78caf2f8699727d80e5b7c6db005ee7d0",
+          "train_rows": 11029,
+          "val_rows": 3755
+        }
+      ]
+    },
+    "total_demo__h7__state": {
+      "target_name": "total_demo",
+      "forecast_horizon": 7,
+      "geography_level": "state",
+      "selected_config_id": "random_forest__d14",
+      "model_family": "random_forest",
+      "params": {
+        "max_depth": 14,
+        "max_features": 0.7,
+        "min_samples_leaf": 10,
+        "n_estimators": 100
+      },
+      "ml_val_wape": 46.90839248357912,
+      "ml_val_mae": 3735.557979247963,
+      "ml_val_rmse": 8714.914916078704,
+      "ml_val_bias": 555.3296539411608,
+      "baseline_selected_model": "expanding_mean",
+      "baseline_val_wape": 41.2808519917842,
+      "cutoff_artifacts": [
+        {
+          "validation_cutoff": "2025-11-09",
+          "artifact_filename": "total_demo__h7__state__random_forest__d14__cutoff_2025-11-09.joblib",
+          "artifact_sha256": "dc0cf9350b7a804ab330e128d97bf8b3e086af220bbe93f769805f6bbda54c60",
+          "train_rows": 284,
+          "val_rows": 108
+        },
+        {
+          "validation_cutoff": "2025-11-16",
+          "artifact_filename": "total_demo__h7__state__random_forest__d14__cutoff_2025-11-16.joblib",
+          "artifact_sha256": "dfe0c6885550d78520dad1c0dc353d4bfed426d09a7f3d04f1476536c9e19a20",
+          "train_rows": 536,
+          "val_rows": 180
+        }
+      ]
+    }
+  }
+}

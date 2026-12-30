@@ -1,0 +1,21 @@
+# UIDAI Intelligence Platform — Phase 5.3.1.2 Google Colab Pinned Dependencies
+# Verified local reference runtime: Windows 11, Python 3.13.1 (CPU-only)
+# Install in Colab CPU runtime with: pip install -r requirements-colab.txt
+
+pandas==2.3.3
+pyarrow==21.0.0
+joblib==1.5.3
+PyYAML==6.0.3
+seaborn==0.13.2
+psutil==6.1.1
+pytest==9.1.1
+nbformat==5.10.4
+xgboost==3.2.0
+
+# Python-version-constrained pins observed locally (scikit-learn 1.8.0 requires >=3.11; numpy 2.6.0 requires >=3.12)
+numpy==2.6.0 ; python_version >= "3.12"
+numpy>=2.0.0,<2.6.0 ; python_version < "3.12"
+scikit-learn==1.8.0 ; python_version >= "3.11"
+scikit-learn>=1.5.0,<1.8.0 ; python_version < "3.11"
+matplotlib==3.11.2 ; python_version >= "3.11"
+matplotlib>=3.8.0,<3.11.2 ; python_version < "3.11"
